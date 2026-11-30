@@ -2732,8 +2732,8 @@
     "total": 7,
     "distributor": 5,
     "applicant": 7,
-    "showing": 2,
-    "scheduled": 1,
+    "showing": 1,
+    "scheduled": 2,
     "rated": 1,
     "intake": 1,
     "released": 2
@@ -2749,7 +2749,7 @@
     },
     {
      "id": "r2599288",
-     "status": "showing",
+     "status": "scheduled",
      "roles": [
       "applicant",
       "distributor"
@@ -3844,47 +3844,6 @@
    ]
   },
   {
-   "id": "c20123217",
-   "name": "(주)시네마달",
-   "spellings": [
-    "(주)시네마달 Cinema DAL"
-   ],
-   "kobis_codes": [
-    "20123217"
-   ],
-   "counts": {
-    "active": 3,
-    "total": 3,
-    "distributor": 3,
-    "applicant": 1,
-    "showing": 3
-   },
-   "films": [
-    {
-     "id": "k20256583",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2590201",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2603852",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n미디어나무",
    "name": "미디어나무주식회사",
    "spellings": [],
@@ -4036,6 +3995,48 @@
     {
      "id": "k20236357",
      "status": "dormant",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20123217",
+   "name": "(주)시네마달",
+   "spellings": [
+    "(주)시네마달 Cinema DAL"
+   ],
+   "kobis_codes": [
+    "20123217"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 3,
+    "distributor": 3,
+    "applicant": 1,
+    "showing": 2,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "k20256583",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2603852",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2590201",
+     "status": "released",
      "roles": [
       "distributor"
      ]
@@ -5973,34 +5974,6 @@
    ]
   },
   {
-   "id": "c20154728",
-   "name": "(주)씨엠닉스",
-   "spellings": [
-    "주식회사 씨엠닉스",
-    "주식회사 씨엠닉스 CMNIX"
-   ],
-   "kobis_codes": [
-    "20154728"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2593680",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "c20230124",
    "name": "(주)에스비엠엔이",
    "spellings": [
@@ -6890,33 +6863,6 @@
      "status": "rated",
      "roles": [
       "applicant"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20188342",
-   "name": "쌍마픽처스",
-   "spellings": [
-    "쌍마픽처스 Shangma Pictures"
-   ],
-   "kobis_codes": [
-    "20188342"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2590201",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
      ]
     }
    ]
@@ -9062,6 +9008,34 @@
    ]
   },
   {
+   "id": "c20154728",
+   "name": "(주)씨엠닉스",
+   "spellings": [
+    "주식회사 씨엠닉스",
+    "주식회사 씨엠닉스 CMNIX"
+   ],
+   "kobis_codes": [
+    "20154728"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2593680",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20122499",
    "name": "(주)아바엔터테인먼트",
    "spellings": [],
@@ -9297,6 +9271,33 @@
      "id": "k20134361",
      "status": "dormant",
      "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20188342",
+   "name": "쌍마픽처스",
+   "spellings": [
+    "쌍마픽처스 Shangma Pictures"
+   ],
+   "kobis_codes": [
+    "20188342"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2590201",
+     "status": "released",
+     "roles": [
+      "applicant",
       "distributor"
      ]
     }
