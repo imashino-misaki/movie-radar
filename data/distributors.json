@@ -733,8 +733,8 @@
     "distributor": 5,
     "applicant": 18,
     "showing": 2,
-    "scheduled": 4,
-    "rated": 11,
+    "scheduled": 3,
+    "rated": 12,
     "released": 3,
     "dormant": 1
    },
@@ -770,13 +770,6 @@
     },
     {
      "id": "r2589604",
-     "status": "scheduled",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "r2592884",
      "status": "scheduled",
      "roles": [
       "applicant"
@@ -840,6 +833,13 @@
     },
     {
      "id": "r2592880",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2592884",
      "status": "rated",
      "roles": [
       "applicant"
@@ -1750,11 +1750,11 @@
    "counts": {
     "active": 7,
     "total": 13,
-    "distributor": 10,
+    "distributor": 11,
     "applicant": 11,
     "showing": 2,
-    "scheduled": 2,
-    "rated": 2,
+    "scheduled": 3,
+    "rated": 1,
     "intake": 1,
     "released": 6
    },
@@ -1790,14 +1790,15 @@
      ]
     },
     {
-     "id": "r2591375",
-     "status": "rated",
+     "id": "r2603401",
+     "status": "scheduled",
      "roles": [
-      "applicant"
+      "applicant",
+      "distributor"
      ]
     },
     {
-     "id": "r2603401",
+     "id": "r2591375",
      "status": "rated",
      "roles": [
       "applicant"
@@ -5531,13 +5532,13 @@
     "total": 2,
     "distributor": 2,
     "applicant": 1,
-    "scheduled": 1,
+    "showing": 1,
     "released": 1
    },
    "films": [
     {
      "id": "k20265201",
-     "status": "scheduled",
+     "status": "showing",
      "roles": [
       "distributor"
      ]
@@ -8532,6 +8533,30 @@
    ]
   },
   {
+   "id": "c20266821",
+   "name": "포레스트 필름 porestfilm",
+   "spellings": [],
+   "kobis_codes": [
+    "20266821"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 0,
+    "showing": 1
+   },
+   "films": [
+    {
+     "id": "mb50abe043ece",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
    "id": "n포지드필름스",
    "name": "포지드필름스",
    "spellings": [],
@@ -9629,30 +9654,6 @@
      "status": "released",
      "roles": [
       "applicant"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20266821",
-   "name": "포레스트 필름 porestfilm",
-   "spellings": [],
-   "kobis_codes": [
-    "20266821"
-   ],
-   "counts": {
-    "active": 0,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 0,
-    "released": 1
-   },
-   "films": [
-    {
-     "id": "mb50abe043ece",
-     "status": "released",
-     "roles": [
-      "distributor"
      ]
     }
    ]
