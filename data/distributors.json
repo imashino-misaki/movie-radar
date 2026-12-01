@@ -3149,7 +3149,8 @@
     "total": 6,
     "distributor": 6,
     "applicant": 1,
-    "showing": 4,
+    "showing": 3,
+    "scheduled": 1,
     "released": 2
    },
    "films": [
@@ -3169,15 +3170,15 @@
      ]
     },
     {
-     "id": "r2602296",
+     "id": "r2602727",
      "status": "showing",
      "roles": [
       "distributor"
      ]
     },
     {
-     "id": "r2602727",
-     "status": "showing",
+     "id": "r2602296",
+     "status": "scheduled",
      "roles": [
       "distributor"
      ]
@@ -3249,56 +3250,6 @@
      "status": "released",
      "roles": [
       "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20265156",
-   "name": "(주)모비데이즈",
-   "spellings": [
-    "주식회사 모비데이즈"
-   ],
-   "kobis_codes": [
-    "20265156"
-   ],
-   "counts": {
-    "active": 4,
-    "total": 4,
-    "distributor": 4,
-    "applicant": 2,
-    "showing": 3,
-    "announced": 1
-   },
-   "films": [
-    {
-     "id": "r2597956",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2600772",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2601123",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20269406",
-     "status": "announced",
-     "roles": [
       "distributor"
      ]
     }
@@ -3591,6 +3542,57 @@
     },
     {
      "id": "r2591789",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20265156",
+   "name": "(주)모비데이즈",
+   "spellings": [
+    "주식회사 모비데이즈"
+   ],
+   "kobis_codes": [
+    "20265156"
+   ],
+   "counts": {
+    "active": 3,
+    "total": 4,
+    "distributor": 4,
+    "applicant": 2,
+    "showing": 2,
+    "announced": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2597956",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2601123",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20269406",
+     "status": "announced",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2600772",
      "status": "released",
      "roles": [
       "applicant",
@@ -4719,35 +4721,6 @@
    ]
   },
   {
-   "id": "n영화사벌집",
-   "name": "(주)영화사벌집",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 2,
-    "total": 2,
-    "distributor": 0,
-    "applicant": 2,
-    "showing": 2
-   },
-   "films": [
-    {
-     "id": "r2593426",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "r2602697",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n영화사조아",
    "name": "(주)영화사조아",
    "spellings": [],
@@ -4818,19 +4791,18 @@
     "total": 2,
     "distributor": 0,
     "applicant": 2,
-    "showing": 1,
-    "scheduled": 1
+    "scheduled": 2
    },
    "films": [
     {
-     "id": "ab5fbf93a4b1d",
-     "status": "showing",
+     "id": "a76da61a58023",
+     "status": "scheduled",
      "roles": [
       "applicant"
      ]
     },
     {
-     "id": "a76da61a58023",
+     "id": "ab5fbf93a4b1d",
      "status": "scheduled",
      "roles": [
       "applicant"
@@ -4989,38 +4961,6 @@
      "id": "k20267708",
      "status": "scheduled",
      "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20230781",
-   "name": "영화로운 형제",
-   "spellings": [],
-   "kobis_codes": [
-    "20230781"
-   ],
-   "counts": {
-    "active": 2,
-    "total": 2,
-    "distributor": 2,
-    "applicant": 1,
-    "showing": 2
-   },
-   "films": [
-    {
-     "id": "r2593426",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2597564",
-     "status": "showing",
-     "roles": [
-      "applicant",
       "distributor"
      ]
     }
@@ -5523,6 +5463,36 @@
    ]
   },
   {
+   "id": "n영화사벌집",
+   "name": "(주)영화사벌집",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 1,
+    "total": 2,
+    "distributor": 0,
+    "applicant": 2,
+    "showing": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2602697",
+     "status": "showing",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2593426",
+     "status": "released",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20191561",
    "name": "(주)영화특별시에스엠씨",
    "spellings": [
@@ -5606,13 +5576,13 @@
     "total": 2,
     "distributor": 2,
     "applicant": 1,
-    "showing": 1,
+    "scheduled": 1,
     "released": 1
    },
    "films": [
     {
      "id": "k20265201",
-     "status": "showing",
+     "status": "scheduled",
      "roles": [
       "distributor"
      ]
@@ -5622,6 +5592,39 @@
      "status": "released",
      "roles": [
       "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20230781",
+   "name": "영화로운 형제",
+   "spellings": [],
+   "kobis_codes": [
+    "20230781"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 1,
+    "showing": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2597564",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2593426",
+     "status": "released",
+     "roles": [
       "distributor"
      ]
     }
@@ -7930,12 +7933,12 @@
     "total": 1,
     "distributor": 0,
     "applicant": 1,
-    "showing": 1
+    "scheduled": 1
    },
    "films": [
     {
      "id": "r2602296",
-     "status": "showing",
+     "status": "scheduled",
      "roles": [
       "applicant"
      ]
@@ -8470,34 +8473,6 @@
      "status": "showing",
      "roles": [
       "applicant"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20063240",
-   "name": "파이오니아21",
-   "spellings": [
-    "주식회사 파이오니아21",
-    "파이오니아21 PIONEER21"
-   ],
-   "kobis_codes": [
-    "20063240"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2590796",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
      ]
     }
    ]
@@ -9759,6 +9734,34 @@
      "id": "k20196656",
      "status": "dormant",
      "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20063240",
+   "name": "파이오니아21",
+   "spellings": [
+    "주식회사 파이오니아21",
+    "파이오니아21 PIONEER21"
+   ],
+   "kobis_codes": [
+    "20063240"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2590796",
+     "status": "released",
+     "roles": [
+      "applicant",
       "distributor"
      ]
     }
