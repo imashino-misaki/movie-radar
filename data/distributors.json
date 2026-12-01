@@ -727,8 +727,8 @@
     "applicant": 15,
     "showing": 6,
     "scheduled": 6,
-    "rated": 1,
-    "intake": 2,
+    "rated": 2,
+    "intake": 1,
     "announced": 2,
     "released": 5
    },
@@ -824,15 +824,15 @@
      ]
     },
     {
-     "id": "r2600978",
+     "id": "a096f88ea23ba",
      "status": "rated",
      "roles": [
       "applicant"
      ]
     },
     {
-     "id": "a096f88ea23ba",
-     "status": "intake",
+     "id": "r2600978",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -2832,8 +2832,7 @@
     "distributor": 6,
     "applicant": 7,
     "scheduled": 2,
-    "rated": 1,
-    "intake": 1,
+    "rated": 2,
     "released": 4
    },
    "films": [
@@ -2861,7 +2860,7 @@
     },
     {
      "id": "r2607670",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -3710,49 +3709,6 @@
    ]
   },
   {
-   "id": "c20063009",
-   "name": "(주)티캐스트",
-   "spellings": [
-    "(주)티캐스트 TCast"
-   ],
-   "kobis_codes": [
-    "20063009"
-   ],
-   "counts": {
-    "active": 3,
-    "total": 3,
-    "distributor": 2,
-    "applicant": 2,
-    "showing": 1,
-    "scheduled": 1,
-    "announced": 1
-   },
-   "films": [
-    {
-     "id": "r2590831",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20266767",
-     "status": "scheduled",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "a3757b6223a81",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n미디어나무",
    "name": "미디어나무주식회사",
    "spellings": [],
@@ -3862,6 +3818,43 @@
     {
      "id": "r2592978",
      "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n유어매니아스튜디오",
+   "name": "유어매니아스튜디오",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 3,
+    "total": 3,
+    "distributor": 0,
+    "applicant": 3,
+    "rated": 1,
+    "intake": 2
+   },
+   "films": [
+    {
+     "id": "r2608420",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2608310",
+     "status": "intake",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2608325",
+     "status": "intake",
      "roles": [
       "applicant"
      ]
@@ -4240,6 +4233,49 @@
      "id": "r2588845",
      "status": "released",
      "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20063009",
+   "name": "(주)티캐스트",
+   "spellings": [
+    "(주)티캐스트 TCast"
+   ],
+   "kobis_codes": [
+    "20063009"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 3,
+    "distributor": 2,
+    "applicant": 2,
+    "scheduled": 1,
+    "announced": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "k20266767",
+     "status": "scheduled",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "a3757b6223a81",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2590831",
+     "status": "released",
+     "roles": [
+      "applicant",
       "distributor"
      ]
     }
@@ -7711,12 +7747,12 @@
     "total": 1,
     "distributor": 0,
     "applicant": 1,
-    "intake": 1
+    "rated": 1
    },
    "films": [
     {
      "id": "r2606308",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
