@@ -2071,8 +2071,8 @@
     "total": 9,
     "distributor": 7,
     "applicant": 4,
-    "showing": 3,
-    "scheduled": 2,
+    "showing": 4,
+    "scheduled": 1,
     "intake": 1,
     "released": 1,
     "dormant": 2
@@ -2083,6 +2083,13 @@
      "status": "showing",
      "roles": [
       "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "p0b3360e66509",
+     "status": "showing",
+     "roles": [
       "distributor"
      ]
     },
@@ -2098,13 +2105,6 @@
      "status": "showing",
      "roles": [
       "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "p0b3360e66509",
-     "status": "scheduled",
-     "roles": [
       "distributor"
      ]
     },
@@ -4378,21 +4378,20 @@
     "total": 4,
     "distributor": 0,
     "applicant": 4,
-    "showing": 1,
-    "scheduled": 1,
+    "showing": 2,
     "released": 2
    },
    "films": [
     {
-     "id": "p0be8313a482c",
+     "id": "p0b3360e66509",
      "status": "showing",
      "roles": [
       "applicant"
      ]
     },
     {
-     "id": "p0b3360e66509",
-     "status": "scheduled",
+     "id": "p0be8313a482c",
+     "status": "showing",
      "roles": [
       "applicant"
      ]
@@ -6793,12 +6792,12 @@
     "total": 1,
     "distributor": 1,
     "applicant": 0,
-    "scheduled": 1
+    "showing": 1
    },
    "films": [
     {
      "id": "p0b3360e66509",
-     "status": "scheduled",
+     "status": "showing",
      "roles": [
       "distributor"
      ]
