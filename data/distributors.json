@@ -1105,14 +1105,13 @@
     "20110854"
    ],
    "counts": {
-    "active": 12,
+    "active": 13,
     "total": 13,
     "distributor": 9,
     "applicant": 7,
-    "showing": 7,
+    "showing": 8,
     "scheduled": 3,
-    "rated": 2,
-    "released": 1
+    "rated": 2
    },
    "films": [
     {
@@ -1131,6 +1130,13 @@
     },
     {
      "id": "r2588118",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2589448",
      "status": "showing",
      "roles": [
       "distributor"
@@ -1200,13 +1206,6 @@
      "status": "rated",
      "roles": [
       "applicant"
-     ]
-    },
-    {
-     "id": "r2589448",
-     "status": "released",
-     "roles": [
-      "distributor"
      ]
     }
    ]
@@ -3314,8 +3313,8 @@
     "total": 7,
     "distributor": 7,
     "applicant": 0,
-    "showing": 1,
-    "scheduled": 2,
+    "showing": 2,
+    "scheduled": 1,
     "announced": 1,
     "released": 2,
     "dormant": 1
@@ -3329,14 +3328,14 @@
      ]
     },
     {
-     "id": "k20264916",
-     "status": "scheduled",
+     "id": "r2608538",
+     "status": "showing",
      "roles": [
       "distributor"
      ]
     },
     {
-     "id": "r2608538",
+     "id": "k20264916",
      "status": "scheduled",
      "roles": [
       "distributor"
@@ -3778,14 +3777,14 @@
     "total": 5,
     "distributor": 1,
     "applicant": 5,
-    "scheduled": 1,
+    "showing": 1,
     "rated": 2,
     "released": 2
    },
    "films": [
     {
      "id": "r2608538",
-     "status": "scheduled",
+     "status": "showing",
      "roles": [
       "applicant"
      ]
@@ -5346,6 +5345,48 @@
    ]
   },
   {
+   "id": "c20100123",
+   "name": "(주)싸이더스",
+   "spellings": [
+    "(주)싸이더스 Sidus Corporation"
+   ],
+   "kobis_codes": [
+    "20100123"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 3,
+    "distributor": 2,
+    "applicant": 1,
+    "showing": 1,
+    "released": 1,
+    "dormant": 1
+   },
+   "films": [
+    {
+     "id": "r2589448",
+     "status": "showing",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "m3738806a349e",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20158829",
+     "status": "dormant",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20228845",
    "name": "(주)키다리스튜디오",
    "spellings": [],
@@ -6654,12 +6695,12 @@
     "total": 1,
     "distributor": 1,
     "applicant": 1,
-    "scheduled": 1
+    "showing": 1
    },
    "films": [
     {
      "id": "r2603820",
-     "status": "scheduled",
+     "status": "showing",
      "roles": [
       "applicant",
       "distributor"
@@ -9005,47 +9046,6 @@
     },
     {
      "id": "k20136938",
-     "status": "dormant",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20100123",
-   "name": "(주)싸이더스",
-   "spellings": [
-    "(주)싸이더스 Sidus Corporation"
-   ],
-   "kobis_codes": [
-    "20100123"
-   ],
-   "counts": {
-    "active": 0,
-    "total": 3,
-    "distributor": 2,
-    "applicant": 1,
-    "released": 2,
-    "dormant": 1
-   },
-   "films": [
-    {
-     "id": "m3738806a349e",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2589448",
-     "status": "released",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "k20158829",
      "status": "dormant",
      "roles": [
       "distributor"
