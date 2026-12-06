@@ -1103,19 +1103,13 @@
     "total": 13,
     "distributor": 9,
     "applicant": 7,
-    "showing": 7,
+    "showing": 6,
     "scheduled": 3,
     "rated": 2,
+    "announced": 1,
     "released": 1
    },
    "films": [
-    {
-     "id": "p7a6634049dcb",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    },
     {
      "id": "p904766242989",
      "status": "showing",
@@ -1192,6 +1186,13 @@
     {
      "id": "r2605583",
      "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "p7a6634049dcb",
+     "status": "announced",
      "roles": [
       "applicant"
      ]
@@ -4080,49 +4081,6 @@
    ]
   },
   {
-   "id": "c20253681",
-   "name": "시네마토그래프",
-   "spellings": [
-    "시네마토그래프 cinematograph"
-   ],
-   "kobis_codes": [
-    "20253681"
-   ],
-   "counts": {
-    "active": 3,
-    "total": 3,
-    "distributor": 2,
-    "applicant": 3,
-    "showing": 2,
-    "rated": 1
-   },
-   "films": [
-    {
-     "id": "r2594565",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2600968",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2604239",
-     "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n영화사삼십육번지",
    "name": "영화사삼십육번지 유한회사",
    "spellings": [],
@@ -4627,6 +4585,50 @@
     },
     {
      "id": "r2592270",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20253681",
+   "name": "시네마토그래프",
+   "spellings": [
+    "시네마토그래프 cinematograph"
+   ],
+   "kobis_codes": [
+    "20253681"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 3,
+    "distributor": 2,
+    "applicant": 3,
+    "showing": 1,
+    "rated": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2600968",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2604239",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2594565",
      "status": "released",
      "roles": [
       "applicant",
