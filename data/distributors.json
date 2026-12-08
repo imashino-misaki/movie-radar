@@ -1103,20 +1103,13 @@
     "total": 13,
     "distributor": 9,
     "applicant": 7,
-    "showing": 6,
+    "showing": 5,
     "scheduled": 3,
     "rated": 2,
-    "announced": 1,
+    "announced": 2,
     "released": 1
    },
    "films": [
-    {
-     "id": "p904766242989",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    },
     {
      "id": "r2588118",
      "status": "showing",
@@ -1192,6 +1185,13 @@
     },
     {
      "id": "p7a6634049dcb",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "p904766242989",
      "status": "announced",
      "roles": [
       "applicant"
@@ -6773,28 +6773,6 @@
    ]
   },
   {
-   "id": "n록스튜디오rockstudio",
-   "name": "록스튜디오(ROCKSTUDIO)",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 0,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2586592",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "c20100520",
    "name": "롯데쇼핑㈜롯데엔터테인먼트 Lotte shopping Lotte Entertainment Co.,Ltd",
    "spellings": [],
@@ -7110,32 +7088,6 @@
      "status": "intake",
      "roles": [
       "applicant"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20267521",
-   "name": "스튜디오 사이드바이사이드",
-   "spellings": [
-    "스튜디오 사이드바이사이드 STUDIO SIDE BY SIDE"
-   ],
-   "kobis_codes": [
-    "20267521"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 0,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2586592",
-     "status": "showing",
-     "roles": [
-      "distributor"
      ]
     }
    ]
@@ -9631,6 +9583,28 @@
    ]
   },
   {
+   "id": "n록스튜디오rockstudio",
+   "name": "록스튜디오(ROCKSTUDIO)",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2586592",
+     "status": "released",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20239861",
    "name": "리바이브콘텐츠 주식회사 REVIVECONTENTS",
    "spellings": [],
@@ -9725,6 +9699,32 @@
     {
      "id": "k20134361",
      "status": "dormant",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20267521",
+   "name": "스튜디오 사이드바이사이드",
+   "spellings": [
+    "스튜디오 사이드바이사이드 STUDIO SIDE BY SIDE"
+   ],
+   "kobis_codes": [
+    "20267521"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 0,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2586592",
+     "status": "released",
      "roles": [
       "distributor"
      ]
