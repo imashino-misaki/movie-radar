@@ -2450,10 +2450,18 @@
     "total": 9,
     "distributor": 0,
     "applicant": 9,
-    "rated": 5,
+    "showing": 1,
+    "rated": 4,
     "released": 4
    },
    "films": [
+    {
+     "id": "r2605861",
+     "status": "showing",
+     "roles": [
+      "applicant"
+     ]
+    },
     {
      "id": "r2586798",
      "status": "rated",
@@ -2477,13 +2485,6 @@
     },
     {
      "id": "r2605382",
-     "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "r2605861",
      "status": "rated",
      "roles": [
       "applicant"
@@ -3698,6 +3699,57 @@
    ]
   },
   {
+   "id": "c20253681",
+   "name": "시네마토그래프",
+   "spellings": [
+    "시네마토그래프 cinematograph"
+   ],
+   "kobis_codes": [
+    "20253681"
+   ],
+   "counts": {
+    "active": 4,
+    "total": 4,
+    "distributor": 3,
+    "applicant": 3,
+    "showing": 2,
+    "scheduled": 1,
+    "rated": 1
+   },
+   "films": [
+    {
+     "id": "r2594565",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2600968",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20258188",
+     "status": "scheduled",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2604239",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20188721",
    "name": "(주)삼백상회",
    "spellings": [
@@ -3775,8 +3827,7 @@
     "distributor": 3,
     "applicant": 5,
     "scheduled": 1,
-    "rated": 1,
-    "intake": 1,
+    "rated": 2,
     "released": 2
    },
    "films": [
@@ -3797,7 +3848,7 @@
     },
     {
      "id": "r2601312",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -4013,58 +4064,6 @@
     },
     {
      "id": "r2592291",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20253681",
-   "name": "시네마토그래프",
-   "spellings": [
-    "시네마토그래프 cinematograph"
-   ],
-   "kobis_codes": [
-    "20253681"
-   ],
-   "counts": {
-    "active": 3,
-    "total": 4,
-    "distributor": 3,
-    "applicant": 3,
-    "showing": 1,
-    "scheduled": 1,
-    "rated": 1,
-    "released": 1
-   },
-   "films": [
-    {
-     "id": "r2600968",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20258188",
-     "status": "scheduled",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2604239",
-     "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "r2594565",
      "status": "released",
      "roles": [
       "applicant",
@@ -4350,19 +4349,20 @@
     "total": 6,
     "distributor": 6,
     "applicant": 0,
-    "rated": 2,
+    "showing": 1,
+    "rated": 1,
     "released": 4
    },
    "films": [
     {
-     "id": "r2596864",
-     "status": "rated",
+     "id": "r2605861",
+     "status": "showing",
      "roles": [
       "distributor"
      ]
     },
     {
-     "id": "r2605861",
+     "id": "r2596864",
      "status": "rated",
      "roles": [
       "distributor"
@@ -4950,6 +4950,41 @@
      "status": "scheduled",
      "roles": [
       "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20191561",
+   "name": "(주)영화특별시에스엠씨",
+   "spellings": [
+    "(주)영화특별시에스엠씨 Special movie city"
+   ],
+   "kobis_codes": [
+    "20191561"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 1,
+    "showing": 1,
+    "scheduled": 1
+   },
+   "films": [
+    {
+     "id": "r2591668",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2607643",
+     "status": "scheduled",
+     "roles": [
+      "distributor"
      ]
     }
    ]
@@ -5661,41 +5696,6 @@
    ]
   },
   {
-   "id": "c20191561",
-   "name": "(주)영화특별시에스엠씨",
-   "spellings": [
-    "(주)영화특별시에스엠씨 Special movie city"
-   ],
-   "kobis_codes": [
-    "20191561"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 2,
-    "distributor": 2,
-    "applicant": 1,
-    "scheduled": 1,
-    "released": 1
-   },
-   "films": [
-    {
-     "id": "r2607643",
-     "status": "scheduled",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2591668",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n메가박스중앙플러스엠",
    "name": "메가박스중앙(주)플러스엠",
    "spellings": [],
@@ -6207,34 +6207,6 @@
      "id": "r2597617",
      "status": "showing",
      "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20154728",
-   "name": "(주)씨엠닉스",
-   "spellings": [
-    "주식회사 씨엠닉스",
-    "주식회사 씨엠닉스 CMNIX"
-   ],
-   "kobis_codes": [
-    "20154728"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2593680",
-     "status": "showing",
-     "roles": [
-      "applicant",
       "distributor"
      ]
     }
@@ -6755,12 +6727,12 @@
     "total": 1,
     "distributor": 0,
     "applicant": 1,
-    "intake": 1
+    "rated": 1
    },
    "films": [
     {
      "id": "r2609903",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -6970,6 +6942,28 @@
    "films": [
     {
      "id": "r2594478",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n비일삼b13",
+   "name": "비일삼(B-13)",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 1,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "rated": 1
+   },
+   "films": [
+    {
+     "id": "r2609451",
      "status": "rated",
      "roles": [
       "applicant"
@@ -7905,12 +7899,12 @@
     "total": 1,
     "distributor": 0,
     "applicant": 1,
-    "intake": 1
+    "scheduled": 1
    },
    "films": [
     {
      "id": "a4c1f0467a381",
-     "status": "intake",
+     "status": "scheduled",
      "roles": [
       "applicant"
      ]
@@ -7935,6 +7929,30 @@
      "status": "scheduled",
      "roles": [
       "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20266721",
+   "name": "주식회사 시테스",
+   "spellings": [],
+   "kobis_codes": [
+    "20266721"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 0,
+    "showing": 1
+   },
+   "films": [
+    {
+     "id": "r2591668",
+     "status": "showing",
+     "roles": [
+      "distributor"
      ]
     }
    ]
@@ -9323,6 +9341,34 @@
    ]
   },
   {
+   "id": "c20154728",
+   "name": "(주)씨엠닉스",
+   "spellings": [
+    "주식회사 씨엠닉스",
+    "주식회사 씨엠닉스 CMNIX"
+   ],
+   "kobis_codes": [
+    "20154728"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2593680",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20122499",
    "name": "(주)아바엔터테인먼트",
    "spellings": [],
@@ -10019,30 +10065,6 @@
    "films": [
     {
      "id": "r2594563",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20266721",
-   "name": "주식회사 시테스",
-   "spellings": [],
-   "kobis_codes": [
-    "20266721"
-   ],
-   "counts": {
-    "active": 0,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 0,
-    "released": 1
-   },
-   "films": [
-    {
-     "id": "r2591668",
      "status": "released",
      "roles": [
       "distributor"
