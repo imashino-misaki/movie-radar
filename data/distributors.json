@@ -1368,8 +1368,8 @@
     "total": 11,
     "distributor": 11,
     "applicant": 0,
-    "showing": 5,
-    "scheduled": 4,
+    "showing": 6,
+    "scheduled": 3,
     "announced": 1,
     "released": 1
    },
@@ -1390,6 +1390,13 @@
     },
     {
      "id": "p8fc611a3e1bf",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "pdb97c3a1d19f",
      "status": "showing",
      "roles": [
       "distributor"
@@ -1418,13 +1425,6 @@
     },
     {
      "id": "k20268988",
-     "status": "scheduled",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "pdb97c3a1d19f",
      "status": "scheduled",
      "roles": [
       "distributor"
@@ -1464,11 +1464,12 @@
     "20162183"
    ],
    "counts": {
-    "active": 9,
-    "total": 10,
+    "active": 10,
+    "total": 11,
     "distributor": 2,
-    "applicant": 8,
+    "applicant": 9,
     "showing": 1,
+    "intake": 1,
     "announced": 8,
     "dormant": 1
    },
@@ -1478,6 +1479,13 @@
      "status": "showing",
      "roles": [
       "distributor"
+     ]
+    },
+    {
+     "id": "r2612633",
+     "status": "intake",
+     "roles": [
+      "applicant"
      ]
     },
     {
@@ -1661,6 +1669,78 @@
     {
      "id": "r2598346",
      "status": "released",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n다보아이앤씨",
+   "name": "(주)다보아이앤씨",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 8,
+    "total": 8,
+    "distributor": 0,
+    "applicant": 8,
+    "scheduled": 1,
+    "announced": 7
+   },
+   "films": [
+    {
+     "id": "a370c18089265",
+     "status": "scheduled",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "a5e9ebaf5dfff",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "a8166a07398f3",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "a8d03caead457",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "a9b560d2748fd",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "abbbae2c09b54",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "ac979116e447f",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "ae39fa00a49a8",
+     "status": "announced",
      "roles": [
       "applicant"
      ]
@@ -1940,71 +2020,6 @@
      "roles": [
       "applicant",
       "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "n다보아이앤씨",
-   "name": "(주)다보아이앤씨",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 7,
-    "total": 7,
-    "distributor": 0,
-    "applicant": 7,
-    "scheduled": 1,
-    "announced": 6
-   },
-   "films": [
-    {
-     "id": "a370c18089265",
-     "status": "scheduled",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a5e9ebaf5dfff",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a8166a07398f3",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a8d03caead457",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a9b560d2748fd",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "ac979116e447f",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "ae39fa00a49a8",
-     "status": "announced",
-     "roles": [
-      "applicant"
      ]
     }
    ]
@@ -6340,12 +6355,12 @@
     "total": 1,
     "distributor": 0,
     "applicant": 1,
-    "scheduled": 1
+    "showing": 1
    },
    "films": [
     {
      "id": "pdb97c3a1d19f",
-     "status": "scheduled",
+     "status": "showing",
      "roles": [
       "applicant"
      ]
