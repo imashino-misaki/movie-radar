@@ -2302,12 +2302,18 @@
     "total": 7,
     "distributor": 6,
     "applicant": 3,
-    "showing": 2,
-    "scheduled": 1,
+    "showing": 3,
     "announced": 3,
     "released": 1
    },
    "films": [
+    {
+     "id": "k20268911",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
     {
      "id": "r2587867",
      "status": "showing",
@@ -2321,13 +2327,6 @@
      "status": "showing",
      "roles": [
       "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20268911",
-     "status": "scheduled",
-     "roles": [
       "distributor"
      ]
     },
@@ -5777,38 +5776,6 @@
    ]
   },
   {
-   "id": "c20242681",
-   "name": "재단법인 명필름문화재단",
-   "spellings": [],
-   "kobis_codes": [
-    "20242681"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 2,
-    "distributor": 2,
-    "applicant": 0,
-    "showing": 1,
-    "released": 1
-   },
-   "films": [
-    {
-     "id": "r2600734",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20244181",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n이큐티와이",
    "name": "주식회사 이큐티와이",
    "spellings": [],
@@ -7547,28 +7514,6 @@
    ]
   },
   {
-   "id": "n오프너필름",
-   "name": "오프너필름 주식회사",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 0,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2600734",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n온리컴퍼니",
    "name": "온리컴퍼니",
    "spellings": [],
@@ -9204,6 +9149,37 @@
    ]
   },
   {
+   "id": "c20242681",
+   "name": "재단법인 명필름문화재단",
+   "spellings": [],
+   "kobis_codes": [
+    "20242681"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 0,
+    "released": 2
+   },
+   "films": [
+    {
+     "id": "k20244181",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2600734",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20242261",
    "name": "주식회사 킨스튜디오",
    "spellings": [
@@ -9891,6 +9867,28 @@
      "status": "released",
      "roles": [
       "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n오프너필름",
+   "name": "오프너필름 주식회사",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2600734",
+     "status": "released",
+     "roles": [
+      "applicant"
      ]
     }
    ]
