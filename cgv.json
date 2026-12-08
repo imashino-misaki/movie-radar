@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "fetched_at": "2026-12-08T00:46:24Z",
+ "fetched_at": "2026-12-08T01:46:46Z",
  "interval_minutes": 60,
  "jitter": 0.1,
  "source": {
@@ -8,8 +8,8 @@
   "api": "https://api.cgv.co.kr/met/dsp/scrDsp/searchScrDspCpotDtl?coCd=A420&unitCpotRelNo=1"
  },
  "lists": {
-  "chart": 90,
-  "now": 61,
+  "chart": 89,
+  "now": 60,
   "upcoming": 52,
   "icecon": 10,
   "arthouse": 35,
@@ -243,7 +243,9 @@
     "chart",
     "now"
    ],
-   "labels": [],
+   "labels": [
+    "cgv_only"
+   ],
    "badge": ""
   },
   {
@@ -1669,34 +1671,6 @@
    "badge": ""
   },
   {
-   "movie_no": "89499",
-   "title": "스윙걸즈",
-   "status": "now",
-   "release_date": "2026-11-18",
-   "release_month": "",
-   "first_release_date": "2006-03-23",
-   "rerelease": true,
-   "grade": "12세이상관람가",
-   "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/000089/89499/89499_320.jpg",
-   "booking_rate": 0.01,
-   "booking_rank": 53,
-   "bookable": true,
-   "formats": [],
-   "format_codes": [
-    "01"
-   ],
-   "lists": [
-    "chart",
-    "now",
-    "arthouse"
-   ],
-   "labels": [
-    "arthouse",
-    "rerelease"
-   ],
-   "badge": "."
-  },
-  {
    "movie_no": "30002001",
    "title": "시간의 흐름 속으로",
    "status": "upcoming",
@@ -2608,7 +2582,7 @@
    "release_month": "2026-12",
    "first_release_date": "",
    "rerelease": false,
-   "grade": "등급미정",
+   "grade": "15세이상관람가",
    "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001525/30001525_320.jpg",
    "booking_rate": 0.0,
    "booking_rank": null,
@@ -2921,6 +2895,32 @@
    ],
    "labels": [],
    "badge": ""
+  },
+  {
+   "movie_no": "89499",
+   "title": "스윙걸즈",
+   "status": "now",
+   "release_date": "2026-11-18",
+   "release_month": "",
+   "first_release_date": "2006-03-23",
+   "rerelease": true,
+   "grade": "12세이상관람가",
+   "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/000089/89499/89499_320.jpg",
+   "booking_rate": 0.01,
+   "booking_rank": 53,
+   "bookable": false,
+   "formats": [],
+   "format_codes": [
+    "01"
+   ],
+   "lists": [
+    "arthouse"
+   ],
+   "labels": [
+    "arthouse",
+    "rerelease"
+   ],
+   "badge": "."
   }
  ]
 }
