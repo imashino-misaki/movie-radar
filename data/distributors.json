@@ -600,7 +600,8 @@
     "distributor": 5,
     "applicant": 19,
     "showing": 3,
-    "rated": 15,
+    "scheduled": 1,
+    "rated": 14,
     "released": 3,
     "dormant": 1
    },
@@ -623,6 +624,13 @@
     {
      "id": "r2597539",
      "status": "showing",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2588121",
+     "status": "scheduled",
      "roles": [
       "applicant"
      ]
@@ -664,13 +672,6 @@
     },
     {
      "id": "r2588119",
-     "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "r2588121",
      "status": "rated",
      "roles": [
       "applicant"
@@ -7524,14 +7525,18 @@
    ]
   },
   {
-   "id": "n어쩌다필름",
+   "id": "c20243040",
    "name": "어쩌다 필름",
-   "spellings": [],
-   "kobis_codes": [],
+   "spellings": [
+    "어쩌다 필름 By Chance Film"
+   ],
+   "kobis_codes": [
+    "20243040"
+   ],
    "counts": {
     "active": 1,
     "total": 1,
-    "distributor": 0,
+    "distributor": 1,
     "applicant": 1,
     "scheduled": 1
    },
@@ -7540,7 +7545,8 @@
      "id": "r2606040",
      "status": "scheduled",
      "roles": [
-      "applicant"
+      "applicant",
+      "distributor"
      ]
     }
    ]
