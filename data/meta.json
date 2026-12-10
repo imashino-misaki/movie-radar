@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "last_run_utc": "2026-12-10T06:32:36+00:00",
+ "last_run_utc": "2026-12-10T07:28:19+00:00",
  "manual_lists": {
   "active": false,
   "blocked_names": 0,
@@ -12,11 +12,11 @@
  "counts": {
   "films": 989,
   "with_intake": 129,
-  "with_rating": 426,
+  "with_rating": 428,
   "with_kobis": 234,
-  "with_megabox": 279,
+  "with_megabox": 280,
   "with_lotte": 150,
-  "with_cgv": 385,
+  "with_cgv": 386,
   "with_promo": 338,
   "with_ors_ad": 226,
   "with_program": 97,
@@ -39,19 +39,19 @@
    "rerelease": 111,
    "sports": 7
   },
-  "intake_rows": 118,
-  "intake_published": 26,
-  "intake_withheld": 92,
-  "rating_rows": 289,
-  "rating_published": 271,
+  "intake_rows": 111,
+  "intake_published": 24,
+  "intake_withheld": 87,
+  "rating_rows": 291,
+  "rating_published": 273,
   "rating_withheld_restricted": 18,
-  "adult_rating_rows": 526,
+  "adult_rating_rows": 531,
   "archive_removed": 0,
   "join_by_rcv": 0,
   "join_by_title": 0,
   "intake_by_chain": 0,
   "masked_applicants": 9,
-  "applicants_known": 345,
+  "applicants_known": 346,
   "applicants_trusted": 349,
   "applicants_adult_only": 27,
   "applicants_mixed": 7
@@ -73,34 +73,34 @@
  "sources": {
   "ors_intake": {
    "status": "ok",
-   "seconds": 3.9,
+   "seconds": 4.1,
    "requests": 2,
    "tabs": {
     "MV_DOM": {
-     "rows": 23
+     "rows": 22
     },
     "MV_FOR": {
-     "rows": 95
+     "rows": 89
     }
    },
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kmrb_rating": {
    "status": "ok",
-   "seconds": 19.1,
+   "seconds": 18.0,
    "requests": 13,
    "window": "3months",
    "general_pages": 3,
-   "general_declared": 289,
-   "general_rows": 289,
+   "general_declared": 291,
+   "general_rows": 291,
    "all_pages": 9,
-   "all_declared": 815,
-   "all_rows": 815,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "all_declared": 822,
+   "all_rows": 822,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kmrb_promo": {
    "status": "ok",
-   "seconds": 8.7,
+   "seconds": 8.4,
    "requests": 7,
    "window_days": 7,
    "trailer_rows": 89,
@@ -113,11 +113,11 @@
    "promo_only": 2,
    "promo_rerelease": 11,
    "promo_old_unmatched": 0,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "ors_ad": {
    "status": "ok",
-   "seconds": 5.3,
+   "seconds": 5.5,
    "requests": 3,
    "tabs": {
     "MVTRAIL": {
@@ -125,31 +125,31 @@
      "received": 51
     },
     "MVAD": {
-     "rows": 85,
+     "rows": 87,
      "received": 45
     },
     "MVADVTM": {
-     "rows": 188,
+     "rows": 203,
      "received": 148
     }
    },
-   "ors_ad_rows": 346,
-   "ors_ad_matched_rows": 200,
+   "ors_ad_rows": 363,
+   "ors_ad_matched_rows": 215,
    "ors_ad_records": 36,
-   "ors_ad_unmatched_titles": 122,
+   "ors_ad_unmatched_titles": 124,
    "ors_ad_created": 0,
    "ors_ad_not_created": {
     "masked": 3,
-    "tab": 85,
+    "tab": 87,
     "adult_applicant": 58
    },
    "ors_ad_folded": 0,
    "ors_ad_removed": 0,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "megabox_program": {
    "status": "ok",
-   "seconds": 2.0,
+   "seconds": 2.1,
    "requests": 3,
    "megabox_tab_rows": 9,
    "megabox_lineups": [
@@ -164,11 +164,11 @@
    "program_matched": 35,
    "program_unmatched": 0,
    "with_program": 97,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis": {
    "status": "ok",
-   "seconds": 40.9,
+   "seconds": 25.3,
    "requests": 21,
    "calls": 21,
    "call_cap": 300,
@@ -185,11 +185,11 @@
    "kobis_pending_info": 0,
    "kobis_adult_removed": 0,
    "kobis_only_deferred": 0,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "megabox": {
    "status": "ok",
-   "seconds": 1.6,
+   "seconds": 2.1,
    "requests": 1,
    "rows": 108,
    "total_reported": 108,
@@ -198,8 +198,8 @@
    "megabox_groups": 107,
    "megabox_matched": 84,
    "megabox_only": 23,
-   "megabox_ended": 0,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "megabox_ended": 1,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "lotte": {
    "status": "ok",
@@ -212,8 +212,8 @@
    "lotte_matched": 77,
    "lotte_matched_kobis_cd": 62,
    "lotte_only": 1,
-   "lotte_ended": 2,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "lotte_ended": 0,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "cgv": {
    "status": "ok",
@@ -223,14 +223,14 @@
    "dropped_fields": 0,
    "now": 71,
    "upcoming": 45,
-   "fetched_at": "2026-12-10T06:32:14Z",
+   "fetched_at": "2026-12-10T07:27:59Z",
    "age_minutes": 0,
    "stale_after_minutes": 132,
    "stale": false,
    "cgv_matched": 103,
    "cgv_only": 13,
-   "cgv_ended": 0,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "cgv_ended": 1,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kmrb_lookup": {
    "status": "ok",
@@ -242,7 +242,7 @@
    "errors": 5,
    "pending": 5,
    "past_rating": 204,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis_web": {
    "status": "ok",
@@ -258,23 +258,23 @@
    "with_rereleases": 23,
    "with_detail": 350,
    "dormant": 35,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "posters": {
    "status": "ok",
-   "seconds": 0.0,
-   "requests": 0,
-   "with_poster": 685,
-   "fetched": 0,
+   "seconds": 2.4,
+   "requests": 1,
+   "with_poster": 686,
+   "fetched": 1,
    "errors": 0,
    "removed": 0,
-   "files": 671,
-   "bytes": 33144712,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "files": 672,
+   "bytes": 33192430,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis_schedule": {
    "status": "ok",
-   "seconds": 18.2,
+   "seconds": 18.6,
    "requests": 13,
    "months": {
     "2026-12": 43,
@@ -292,47 +292,47 @@
    },
    "with_schedule": 75,
    "schedule_unmatched": 3,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis_companies": {
    "status": "ok",
    "seconds": 0.0,
    "requests": 0,
-   "names": 73,
+   "names": 72,
    "looked_up": 0,
    "errors": 0,
-   "found": 65,
-   "verified": 62,
-   "trusted": 62,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "found": 64,
+   "verified": 61,
+   "trusted": 61,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kmrb_reps": {
    "status": "ok",
-   "seconds": 2.8,
+   "seconds": 2.7,
    "requests": 1,
-   "applicants": 161,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "applicants": 162,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis_booking": {
    "status": "ok",
-   "seconds": 3.0,
+   "seconds": 3.5,
    "requests": 2,
-   "rows": 331,
-   "as_of": "2026-12-10 15:33",
-   "undated": 114,
-   "with_booking": 174,
+   "rows": 337,
+   "as_of": "2026-12-10 16:29",
+   "undated": 118,
+   "with_booking": 175,
    "booking_by_title": 51,
-   "booking_unmatched": 162,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "booking_unmatched": 167,
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis_upcoming": {
    "status": "ok",
-   "seconds": 28.8,
+   "seconds": 27.9,
    "requests": 24,
    "개봉예정": 145,
    "개봉준비": 87,
    "not_adult_genre": 224,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   },
   "kobis_boxoffice": {
    "status": "ok",
@@ -347,12 +347,12 @@
    "with_boxoffice": 23,
    "latest_day": "2026-12-09",
    "top10_unmatched": 0,
-   "last_ok_utc": "2026-12-10T06:32:36+00:00"
+   "last_ok_utc": "2026-12-10T07:28:19+00:00"
   }
  },
- "requests": 98,
+ "requests": 99,
  "release_model": {
-  "rows": 10442,
+  "rows": 10444,
   "rows_opened": 5780,
   "rows_real": 5138,
   "rows_token": 561,
@@ -362,25 +362,25 @@
    "vod_applicant": 177
   },
   "rows_scheduled": 22,
-  "rows_added": 0,
+  "rows_added": 2,
   "openings_added": 0,
   "records": {
    "booking": 15,
-   "chain": 324,
+   "chain": 325,
    "kobis": 268,
-   "model": 272,
+   "model": 271,
    "schedule": 22
   },
   "records_by_state_tier": {
-   "ad_filing/estimate": 13,
-   "bookable/likely": 17,
-   "day_announced/estimate": 39,
-   "filed/estimate": 67,
-   "month_announced/estimate": 26,
+   "ad_filing/estimate": 12,
+   "bookable/likely": 18,
+   "day_announced/estimate": 38,
+   "filed/estimate": 66,
+   "month_announced/estimate": 27,
    "opened/confirmed": 545,
    "passed_unverified/estimate": 2,
    "promo_after_rating/estimate": 37,
-   "rating_only/estimate": 155
+   "rating_only/estimate": 156
   },
   "half_life_days": 365,
   "features": [
@@ -417,7 +417,7 @@
      "rate": 0.5625
     },
     "short": {
-     "n": 2036,
+     "n": 2038,
      "opened": 3,
      "rate": 0.0017
     },
@@ -762,19 +762,19 @@
     "format": -0.17,
     "promo": -0.307,
     "restricted": -0.013,
-    "foreign": 0.029,
+    "foreign": 0.03,
     "promo_n": -0.262,
     "concert": -0.035
    },
    "gamma": {
     "format": -0.653,
-    "promo": -0.645,
+    "promo": -0.646,
     "restricted": -0.648,
     "foreign": 1.082,
-    "promo_n": 1.746,
+    "promo_n": 1.747,
     "concert": 0.561
    },
-   "companies": 1048,
+   "companies": 1049,
    "em_iterations": 14,
    "company_prior_location": {
     "intercept": 4.379,
@@ -788,14 +788,14 @@
    "company_prior_logit": {
     "intercept": 0.211,
     "ratings_per_year": 0.029,
-    "promo": 0.419,
+    "promo": 0.42,
     "short": 0.0,
-    "restricted": 0.072,
-    "foreign": -0.76,
-    "format": 7.397
+    "restricted": 0.071,
+    "foreign": -0.759,
+    "format": 7.392
    },
-   "tau2_location": 0.1791,
-   "tau2_logit": 1.0631,
+   "tau2_location": 0.1788,
+   "tau2_logit": 1.0611,
    "icc": 0.331,
    "k_rows": 3.8,
    "companies_established": 271
@@ -829,7 +829,7 @@
     "app_batch": -0.889,
     "concert": 0.688
    },
-   "companies": 1048,
+   "companies": 1049,
    "em_iterations": 13,
    "company_prior_location": {
     "intercept": 4.364,
@@ -847,10 +847,10 @@
     "short": 0.0,
     "restricted": -0.362,
     "foreign": 0.213,
-    "format": 8.262
+    "format": 8.261
    },
-   "tau2_location": 0.1627,
-   "tau2_logit": 1.0878,
+   "tau2_location": 0.1625,
+   "tau2_logit": 1.086,
    "icc": 0.314,
    "k_rows": 4.0,
    "companies_established": 227
@@ -876,7 +876,7 @@
     "observed_open_rate": null
    },
    "chain": {
-    "rows": 36,
+    "rows": 37,
     "used": false,
     "observed_open_rate": null
    },
@@ -888,11 +888,11 @@
   },
   "new_company_feature_film_p_open": 0.544,
   "receipt_to_rating": {
-   "n": 101,
+   "n": 103,
    "median_days": 11
   },
   "promo_to_rating": {
-   "n": 240,
+   "n": 241,
    "median_days": 4
   },
   "backtest": {
@@ -4605,7 +4605,7 @@
      "n_test": 0
     },
     "chain": {
-     "rows": 36,
+     "rows": 37,
      "used": false,
      "n_tune": 0,
      "n_test": 0
@@ -5504,13 +5504,13 @@
    }
   },
   "backtest_real": {
-   "n_test": 1758,
-   "n_test_opened": 1347,
-   "maturity_days": 301,
+   "n_test": 1766,
+   "n_test_opened": 1349,
+   "maturity_days": 297,
    "maturity_quantile": 0.95,
-   "tune_from": "2021-12-29",
-   "test_from": "2023-12-04",
-   "test_to": "2025-12-30",
+   "tune_from": "2022-01-03",
+   "test_from": "2023-12-06",
+   "test_to": "2026-01-08",
    "refit_days": 91,
    "test_refits": 9,
    "half_life_days": 365,
@@ -5526,272 +5526,272 @@
    "company_location_from": "all rows (censored by EM)",
    "tuning": {
     "loglik_by_half_life": {
-     "None": -3.6717,
-     "730": -3.648,
-     "365": -3.6348,
-     "180": -3.6361,
-     "90": -3.6968,
-     "60": -4.1278,
-     "30": -3.7237
+     "None": -3.6765,
+     "730": -3.6522,
+     "365": -3.6384,
+     "180": -3.6375,
+     "90": -3.6866,
+     "60": -3.7397,
+     "30": -3.7148
     },
     "feature_gain": {
      "short": 0.0,
-     "format": 0.0042,
-     "promo": 0.1095,
-     "restricted": 0.0029,
-     "foreign": 0.0003,
+     "format": 0.0044,
+     "promo": 0.1098,
+     "restricted": 0.0027,
+     "foreign": 0.0,
      "rerelease": -0.0007,
-     "rule_adult": 0.0019,
-     "promo_n": 0.0608,
-     "app_volume": -0.0014,
-     "app_batch": 0.018,
+     "rule_adult": 0.0021,
+     "promo_n": 0.0602,
+     "app_volume": -0.0019,
+     "app_batch": 0.0173,
      "versions": -0.0001,
-     "anime": -0.0032,
-     "concert": 0.0024
+     "anime": -0.0033,
+     "concert": 0.0026
     },
-    "loglik_calendar": -2.935,
-    "loglik_company_location_opened_rows_only": -3.4409,
-    "loglik_no_calendar": -3.4351
+    "loglik_calendar": -2.9361,
+    "loglik_company_location_opened_rows_only": -3.4453,
+    "loglik_no_calendar": -3.4393
    },
    "calendar": {
     "weekday": true,
     "half_life_days": 180
    },
    "test_loglik": {
-    "model": -3.2292,
-    "model_single_refit": -3.3013,
-    "overall": -3.319,
-    "company_location_opened_rows_only": -3.2961,
-    "by_distributor_known_at_rating": -3.1868
+    "model": -3.2013,
+    "model_single_refit": -3.2752,
+    "overall": -3.2939,
+    "company_location_opened_rows_only": -3.271,
+    "by_distributor_known_at_rating": -3.1596
    },
    "model": {
-    "n": 1758,
-    "n_films": 1655,
-    "n_opened": 1347,
-    "mae_p50_days": 33.5,
+    "n": 1766,
+    "n_films": 1662,
+    "n_opened": 1349,
+    "mae_p50_days": 32.2,
     "median_ae_p50_days": 14,
     "coverage": {
-     "p50": 0.589,
-     "p80": 0.862,
-     "p90": 0.914
+     "p50": 0.59,
+     "p80": 0.864,
+     "p90": 0.918
     },
-    "day_log_score": 3.712,
-    "p50_on_opening_weekday": 0.519,
+    "day_log_score": 3.688,
+    "p50_on_opening_weekday": 0.505,
     "hit_rate": {
-     "3": 0.159,
-     "week": 0.159,
-     "month": 0.475
+     "3": 0.158,
+     "week": 0.16,
+     "month": 0.478
     },
-    "hit_n": 1347,
+    "hit_n": 1349,
     "hit_films": {
-     "n": 1247.5,
+     "n": 1248.5,
      "hits": {
-      "3": 198.083,
-      "week": 198.583,
-      "month": 592.0
+      "3": 197.25,
+      "week": 199.583,
+      "month": 597.0
      }
     },
     "interval_p10_p90": {
-     "median_width_days": 70,
-     "coverage": 0.835
+     "median_width_days": 69,
+     "coverage": 0.84
     },
     "hit_rate_all": {
-     "3": 0.12,
+     "3": 0.119,
      "week": 0.12,
-     "month": 0.358
+     "month": 0.359
     },
     "hit_films_all": {
-     "n": 1655.0,
+     "n": 1662.0,
      "hits": {
-      "3": 198.083,
-      "week": 198.583,
-      "month": 592.0
+      "3": 197.25,
+      "week": 199.583,
+      "month": 597.0
      }
     },
     "band_0.9_1.0": {
-     "n": 451,
-     "mean_p": 0.956,
-     "observed": 0.97,
-     "brier": 0.0304,
-     "log_score": 0.16
+     "n": 466,
+     "mean_p": 0.955,
+     "observed": 0.971,
+     "brier": 0.0297,
+     "log_score": 0.1578
     },
-    "censored_log_score": 3.2292,
-    "integrated_brier": 0.14,
-    "p_open_301d": {
+    "censored_log_score": 3.2013,
+    "integrated_brier": 0.1399,
+    "p_open_297d": {
      "all": {
-      "n": 1758,
-      "mean_p": 0.723,
-      "observed": 0.734,
-      "brier": 0.1409,
-      "log_score": 0.4412,
+      "n": 1766,
+      "mean_p": 0.724,
+      "observed": 0.733,
+      "brier": 0.1407,
+      "log_score": 0.4406,
       "deciles": [
        {
         "p": 0.292,
-        "observed": 0.225,
-        "n": 175
+        "observed": 0.223,
+        "n": 176
        },
        {
         "p": 0.536,
-        "observed": 0.46,
+        "observed": 0.475,
+        "n": 177
+       },
+       {
+        "p": 0.601,
+        "observed": 0.612,
         "n": 176
        },
        {
-        "p": 0.599,
-        "observed": 0.653,
+        "p": 0.67,
+        "observed": 0.697,
+        "n": 177
+       },
+       {
+        "p": 0.738,
+        "observed": 0.772,
+        "n": 177
+       },
+       {
+        "p": 0.803,
+        "observed": 0.892,
         "n": 176
        },
        {
-        "p": 0.667,
-        "observed": 0.67,
-        "n": 176
+        "p": 0.855,
+        "observed": 0.87,
+        "n": 177
        },
        {
-        "p": 0.735,
-        "observed": 0.787,
-        "n": 176
-       },
-       {
-        "p": 0.8,
-        "observed": 0.879,
-        "n": 175
-       },
-       {
-        "p": 0.853,
-        "observed": 0.876,
-        "n": 176
-       },
-       {
-        "p": 0.905,
+        "p": 0.906,
         "observed": 0.956,
         "n": 176
        },
        {
         "p": 0.954,
         "observed": 0.96,
-        "n": 176
+        "n": 177
        },
        {
         "p": 0.986,
         "observed": 0.969,
-        "n": 176
-       }
-      ]
-     },
-     "established": {
-      "n": 1349,
-      "mean_p": 0.73,
-      "observed": 0.74,
-      "brier": 0.1297,
-      "log_score": 0.4176,
-      "deciles": [
-       {
-        "p": 0.259,
-        "observed": 0.174,
-        "n": 134
-       },
-       {
-        "p": 0.517,
-        "observed": 0.414,
-        "n": 135
-       },
-       {
-        "p": 0.629,
-        "observed": 0.679,
-        "n": 135
-       },
-       {
-        "p": 0.702,
-        "observed": 0.743,
-        "n": 135
-       },
-       {
-        "p": 0.765,
-        "observed": 0.816,
-        "n": 135
-       },
-       {
-        "p": 0.822,
-        "observed": 0.884,
-        "n": 135
-       },
-       {
-        "p": 0.868,
-        "observed": 0.923,
-        "n": 135
-       },
-       {
-        "p": 0.915,
-        "observed": 0.975,
-        "n": 135
-       },
-       {
-        "p": 0.959,
-        "observed": 0.933,
-        "n": 135
-       },
-       {
-        "p": 0.988,
-        "observed": 0.979,
-        "n": 135
+        "n": 177
        }
       ]
      },
      "new_or_small": {
-      "n": 409,
+      "n": 410,
       "mean_p": 0.698,
-      "observed": 0.714,
-      "brier": 0.1764,
-      "log_score": 0.5159,
+      "observed": 0.712,
+      "brier": 0.1781,
+      "log_score": 0.52,
       "deciles": [
        {
-        "p": 0.433,
-        "observed": 0.452,
-        "n": 40
-       },
-       {
-        "p": 0.559,
-        "observed": 0.575,
+        "p": 0.432,
+        "observed": 0.466,
         "n": 41
        },
        {
-        "p": 0.571,
-        "observed": 0.531,
+        "p": 0.557,
+        "observed": 0.6,
+        "n": 41
+       },
+       {
+        "p": 0.57,
+        "observed": 0.6,
         "n": 41
        },
        {
         "p": 0.59,
-        "observed": 0.625,
+        "observed": 0.506,
         "n": 41
        },
        {
         "p": 0.624,
-        "observed": 0.611,
+        "observed": 0.586,
         "n": 41
        },
        {
-        "p": 0.696,
-        "observed": 0.679,
+        "p": 0.699,
+        "observed": 0.704,
         "n": 41
        },
        {
-        "p": 0.763,
-        "observed": 0.854,
+        "p": 0.764,
+        "observed": 0.878,
         "n": 41
        },
        {
-        "p": 0.851,
-        "observed": 0.848,
+        "p": 0.853,
+        "observed": 0.823,
         "n": 41
        },
        {
         "p": 0.927,
-        "observed": 0.975,
+        "observed": 0.963,
         "n": 41
        },
        {
         "p": 0.971,
-        "observed": 0.987,
+        "observed": 1.0,
         "n": 41
+       }
+      ]
+     },
+     "established": {
+      "n": 1356,
+      "mean_p": 0.732,
+      "observed": 0.74,
+      "brier": 0.1289,
+      "log_score": 0.4155,
+      "deciles": [
+       {
+        "p": 0.26,
+        "observed": 0.165,
+        "n": 135
+       },
+       {
+        "p": 0.521,
+        "observed": 0.41,
+        "n": 136
+       },
+       {
+        "p": 0.633,
+        "observed": 0.68,
+        "n": 135
+       },
+       {
+        "p": 0.705,
+        "observed": 0.729,
+        "n": 136
+       },
+       {
+        "p": 0.769,
+        "observed": 0.84,
+        "n": 136
+       },
+       {
+        "p": 0.823,
+        "observed": 0.876,
+        "n": 135
+       },
+       {
+        "p": 0.87,
+        "observed": 0.924,
+        "n": 136
+       },
+       {
+        "p": 0.917,
+        "observed": 0.975,
+        "n": 135
+       },
+       {
+        "p": 0.96,
+        "observed": 0.943,
+        "n": 136
+       },
+       {
+        "p": 0.989,
+        "observed": 0.979,
+        "n": 136
        }
       ]
      }
@@ -5799,8 +5799,8 @@
     "p_open_within": {
      "7": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.014,
+       "n": 1766,
+       "mean_p": 0.015,
        "observed": 0.011,
        "brier": 0.0114,
        "log_score": 0.0642,
@@ -5808,12 +5808,12 @@
         {
          "p": 0.0,
          "observed": 0.006,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.0,
          "observed": 0.0,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.0,
@@ -5823,111 +5823,111 @@
         {
          "p": 0.0,
          "observed": 0.006,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.001,
          "observed": 0.0,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.003,
          "observed": 0.0,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.006,
+         "observed": 0.017,
+         "n": 177
+        },
+        {
+         "p": 0.013,
          "observed": 0.012,
          "n": 176
         },
         {
-         "p": 0.013,
-         "observed": 0.018,
-         "n": 176
+         "p": 0.03,
+         "observed": 0.035,
+         "n": 177
         },
         {
-         "p": 0.031,
-         "observed": 0.036,
-         "n": 176
-        },
-        {
-         "p": 0.111,
+         "p": 0.112,
          "observed": 0.039,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 617,
+       "n": 621,
        "mean_p": 0.001,
        "observed": 0.003,
        "brier": 0.0033,
-       "log_score": 0.0304
+       "log_score": 0.03
       },
       "established/signal": {
-       "n": 732,
+       "n": 735,
        "mean_p": 0.03,
        "observed": 0.019,
        "brier": 0.0191,
-       "log_score": 0.0912
+       "log_score": 0.0916
       },
       "new_or_small/no_signal": {
-       "n": 232,
+       "n": 231,
        "mean_p": 0.0,
        "observed": 0.004,
        "brier": 0.0044,
-       "log_score": 0.0479
+       "log_score": 0.0483
       },
       "new_or_small/signal": {
-       "n": 177,
+       "n": 179,
        "mean_p": 0.022,
        "observed": 0.019,
-       "brier": 0.0196,
-       "log_score": 0.1001
+       "brier": 0.0194,
+       "log_score": 0.0993
       }
      },
      "30": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.288,
+       "n": 1766,
+       "mean_p": 0.289,
        "observed": 0.341,
-       "brier": 0.1452,
-       "log_score": 0.4474,
+       "brier": 0.1449,
+       "log_score": 0.4468,
        "deciles": [
         {
          "p": 0.014,
          "observed": 0.023,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.037,
          "observed": 0.04,
+         "n": 177
+        },
+        {
+         "p": 0.059,
+         "observed": 0.116,
          "n": 176
         },
         {
-         "p": 0.058,
-         "observed": 0.122,
+         "p": 0.086,
+         "observed": 0.103,
+         "n": 177
+        },
+        {
+         "p": 0.152,
+         "observed": 0.186,
+         "n": 177
+        },
+        {
+         "p": 0.291,
+         "observed": 0.355,
          "n": 176
         },
         {
-         "p": 0.084,
-         "observed": 0.098,
-         "n": 176
-        },
-        {
-         "p": 0.15,
-         "observed": 0.182,
-         "n": 176
-        },
-        {
-         "p": 0.288,
-         "observed": 0.359,
-         "n": 175
-        },
-        {
-         "p": 0.402,
-         "observed": 0.541,
-         "n": 176
+         "p": 0.406,
+         "observed": 0.539,
+         "n": 177
         },
         {
          "p": 0.523,
@@ -5935,484 +5935,484 @@
          "n": 176
         },
         {
-         "p": 0.662,
-         "observed": 0.718,
-         "n": 176
+         "p": 0.665,
+         "observed": 0.73,
+         "n": 177
         },
         {
-         "p": 0.84,
-         "observed": 0.891,
-         "n": 176
+         "p": 0.843,
+         "observed": 0.888,
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 617,
-       "mean_p": 0.103,
+       "n": 621,
+       "mean_p": 0.105,
        "observed": 0.143,
-       "brier": 0.0972,
-       "log_score": 0.3244
+       "brier": 0.0979,
+       "log_score": 0.3266
       },
       "established/signal": {
-       "n": 732,
-       "mean_p": 0.485,
-       "observed": 0.551,
-       "brier": 0.1862,
-       "log_score": 0.5452
+       "n": 735,
+       "mean_p": 0.487,
+       "observed": 0.554,
+       "brier": 0.1858,
+       "log_score": 0.5447
       },
       "new_or_small/no_signal": {
-       "n": 232,
-       "mean_p": 0.068,
-       "observed": 0.102,
-       "brier": 0.0931,
-       "log_score": 0.3448
+       "n": 231,
+       "mean_p": 0.067,
+       "observed": 0.098,
+       "brier": 0.0901,
+       "log_score": 0.3366
       },
       "new_or_small/signal": {
-       "n": 177,
-       "mean_p": 0.467,
-       "observed": 0.54,
-       "brier": 0.2247,
-       "log_score": 0.6377
+       "n": 179,
+       "mean_p": 0.466,
+       "observed": 0.534,
+       "brier": 0.2239,
+       "log_score": 0.6359
       }
      },
      "90": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.596,
-       "observed": 0.644,
-       "brier": 0.1482,
-       "log_score": 0.4557,
+       "n": 1766,
+       "mean_p": 0.599,
+       "observed": 0.645,
+       "brier": 0.1481,
+       "log_score": 0.4554,
        "deciles": [
         {
          "p": 0.156,
          "observed": 0.107,
-         "n": 175
-        },
-        {
-         "p": 0.298,
-         "observed": 0.324,
          "n": 176
         },
         {
-         "p": 0.357,
+         "p": 0.298,
+         "observed": 0.316,
+         "n": 177
+        },
+        {
+         "p": 0.359,
          "observed": 0.38,
          "n": 176
         },
         {
-         "p": 0.461,
-         "observed": 0.558,
+         "p": 0.467,
+         "observed": 0.565,
+         "n": 177
+        },
+        {
+         "p": 0.578,
+         "observed": 0.647,
+         "n": 177
+        },
+        {
+         "p": 0.696,
+         "observed": 0.828,
          "n": 176
         },
         {
-         "p": 0.574,
-         "observed": 0.621,
+         "p": 0.798,
+         "observed": 0.862,
+         "n": 177
+        },
+        {
+         "p": 0.87,
+         "observed": 0.939,
          "n": 176
         },
         {
-         "p": 0.691,
-         "observed": 0.833,
-         "n": 175
-        },
-        {
-         "p": 0.795,
-         "observed": 0.879,
-         "n": 176
-        },
-        {
-         "p": 0.868,
-         "observed": 0.933,
-         "n": 176
-        },
-        {
-         "p": 0.932,
-         "observed": 0.96,
-         "n": 176
+         "p": 0.933,
+         "observed": 0.959,
+         "n": 177
         },
         {
          "p": 0.978,
          "observed": 0.976,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 617,
-       "mean_p": 0.438,
-       "observed": 0.482,
-       "brier": 0.2009,
-       "log_score": 0.5853
+       "n": 621,
+       "mean_p": 0.442,
+       "observed": 0.486,
+       "brier": 0.201,
+       "log_score": 0.5857
       },
       "established/signal": {
-       "n": 732,
-       "mean_p": 0.773,
+       "n": 735,
+       "mean_p": 0.776,
        "observed": 0.827,
-       "brier": 0.0829,
-       "log_score": 0.297
+       "brier": 0.0823,
+       "log_score": 0.2951
       },
       "new_or_small/no_signal": {
-       "n": 232,
-       "mean_p": 0.348,
-       "observed": 0.373,
-       "brier": 0.2269,
-       "log_score": 0.6457
+       "n": 231,
+       "mean_p": 0.347,
+       "observed": 0.37,
+       "brier": 0.2261,
+       "log_score": 0.6439
       },
       "new_or_small/signal": {
-       "n": 177,
+       "n": 179,
        "mean_p": 0.798,
-       "observed": 0.863,
-       "brier": 0.1105,
-       "log_score": 0.3604
+       "observed": 0.859,
+       "brier": 0.1134,
+       "log_score": 0.3674
       }
      },
      "180": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.698,
+       "n": 1766,
+       "mean_p": 0.7,
        "observed": 0.709,
-       "brier": 0.1458,
-       "log_score": 0.4508,
+       "brier": 0.1455,
+       "log_score": 0.45,
        "deciles": [
         {
          "p": 0.262,
-         "observed": 0.202,
-         "n": 175
+         "observed": 0.201,
+         "n": 176
         },
         {
          "p": 0.482,
-         "observed": 0.411,
+         "observed": 0.414,
+         "n": 177
+        },
+        {
+         "p": 0.549,
+         "observed": 0.553,
          "n": 176
         },
         {
-         "p": 0.547,
-         "observed": 0.547,
+         "p": 0.633,
+         "observed": 0.683,
+         "n": 177
+        },
+        {
+         "p": 0.71,
+         "observed": 0.738,
+         "n": 177
+        },
+        {
+         "p": 0.784,
+         "observed": 0.839,
          "n": 176
         },
         {
-         "p": 0.629,
-         "observed": 0.687,
-         "n": 176
+         "p": 0.848,
+         "observed": 0.887,
+         "n": 177
         },
         {
-         "p": 0.705,
-         "observed": 0.73,
-         "n": 176
-        },
-        {
-         "p": 0.781,
-         "observed": 0.843,
-         "n": 175
-        },
-        {
-         "p": 0.845,
-         "observed": 0.899,
-         "n": 176
-        },
-        {
-         "p": 0.901,
-         "observed": 0.944,
+         "p": 0.902,
+         "observed": 0.95,
          "n": 176
         },
         {
          "p": 0.953,
          "observed": 0.966,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.985,
-         "observed": 0.968,
-         "n": 176
+         "observed": 0.969,
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 617,
-       "mean_p": 0.601,
-       "observed": 0.589,
-       "brier": 0.194,
-       "log_score": 0.5724
+       "n": 621,
+       "mean_p": 0.604,
+       "observed": 0.59,
+       "brier": 0.1929,
+       "log_score": 0.57
       },
       "established/signal": {
-       "n": 732,
-       "mean_p": 0.807,
+       "n": 735,
+       "mean_p": 0.81,
        "observed": 0.842,
-       "brier": 0.0786,
-       "log_score": 0.2897
+       "brier": 0.0782,
+       "log_score": 0.2882
       },
       "new_or_small/no_signal": {
-       "n": 232,
-       "mean_p": 0.524,
-       "observed": 0.511,
-       "brier": 0.2488,
-       "log_score": 0.6918
+       "n": 231,
+       "mean_p": 0.522,
+       "observed": 0.509,
+       "brier": 0.2487,
+       "log_score": 0.6915
       },
       "new_or_small/signal": {
-       "n": 177,
-       "mean_p": 0.847,
-       "observed": 0.881,
-       "brier": 0.0993,
-       "log_score": 0.3256
+       "n": 179,
+       "mean_p": 0.846,
+       "observed": 0.876,
+       "brier": 0.1026,
+       "log_score": 0.3344
       }
      },
      "365": {
       "all": {
-       "n": 1596,
-       "mean_p": 0.725,
-       "observed": 0.741,
-       "brier": 0.1407,
-       "log_score": 0.4421,
+       "n": 1585,
+       "mean_p": 0.727,
+       "observed": 0.743,
+       "brier": 0.1398,
+       "log_score": 0.4399,
        "deciles": [
         {
-         "p": 0.292,
-         "observed": 0.254,
-         "n": 159
+         "p": 0.293,
+         "observed": 0.256,
+         "n": 158
         },
         {
          "p": 0.542,
-         "observed": 0.488,
-         "n": 160
-        },
-        {
-         "p": 0.606,
-         "observed": 0.609,
+         "observed": 0.491,
          "n": 159
         },
         {
-         "p": 0.671,
-         "observed": 0.718,
-         "n": 160
+         "p": 0.608,
+         "observed": 0.619,
+         "n": 158
         },
         {
-         "p": 0.739,
-         "observed": 0.791,
-         "n": 160
-        },
-        {
-         "p": 0.801,
-         "observed": 0.896,
+         "p": 0.675,
+         "observed": 0.69,
          "n": 159
         },
         {
-         "p": 0.854,
-         "observed": 0.863,
-         "n": 160
+         "p": 0.742,
+         "observed": 0.821,
+         "n": 158
         },
         {
-         "p": 0.905,
-         "observed": 0.959,
+         "p": 0.804,
+         "observed": 0.895,
          "n": 159
         },
         {
-         "p": 0.954,
-         "observed": 0.956,
-         "n": 160
+         "p": 0.856,
+         "observed": 0.869,
+         "n": 158
+        },
+        {
+         "p": 0.907,
+         "observed": 0.958,
+         "n": 159
+        },
+        {
+         "p": 0.955,
+         "observed": 0.955,
+         "n": 158
         },
         {
          "p": 0.986,
-         "observed": 0.966,
-         "n": 160
+         "observed": 0.965,
+         "n": 159
         }
        ]
       },
       "established/no_signal": {
-       "n": 562,
-       "mean_p": 0.65,
-       "observed": 0.64,
-       "brier": 0.1885,
-       "log_score": 0.5598
+       "n": 560,
+       "mean_p": 0.652,
+       "observed": 0.639,
+       "brier": 0.1872,
+       "log_score": 0.5568
       },
       "established/signal": {
-       "n": 664,
-       "mean_p": 0.807,
-       "observed": 0.846,
+       "n": 662,
+       "mean_p": 0.809,
+       "observed": 0.845,
        "brier": 0.0764,
-       "log_score": 0.2927
+       "log_score": 0.2922
       },
       "new_or_small/no_signal": {
-       "n": 213,
+       "n": 206,
        "mean_p": 0.59,
-       "observed": 0.578,
+       "observed": 0.593,
        "brier": 0.2429,
-       "log_score": 0.6794
+       "log_score": 0.6793
       },
       "new_or_small/signal": {
        "n": 157,
-       "mean_p": 0.855,
+       "mean_p": 0.854,
        "observed": 0.911,
-       "brier": 0.0822,
-       "log_score": 0.2821
+       "brier": 0.0825,
+       "log_score": 0.2834
       }
      }
     }
    },
    "overall": {
-    "n": 1758,
-    "n_films": 1655,
-    "n_opened": 1347,
-    "mae_p50_days": 34.9,
+    "n": 1766,
+    "n_films": 1662,
+    "n_opened": 1349,
+    "mae_p50_days": 33.6,
     "median_ae_p50_days": 14,
     "coverage": {
-     "p50": 0.58,
-     "p80": 0.86,
-     "p90": 0.919
+     "p50": 0.586,
+     "p80": 0.863,
+     "p90": 0.921
     },
-    "day_log_score": 3.755,
-    "p50_on_opening_weekday": 0.502,
+    "day_log_score": 3.736,
+    "p50_on_opening_weekday": 0.518,
     "hit_rate": {
-     "3": 0.137,
-     "week": 0.138,
-     "month": 0.451
+     "3": 0.135,
+     "week": 0.137,
+     "month": 0.449
     },
-    "hit_n": 1347,
+    "hit_n": 1349,
     "hit_films": {
-     "n": 1247.5,
+     "n": 1248.5,
      "hits": {
-      "3": 170.917,
-      "week": 171.917,
-      "month": 562.5
+      "3": 168.417,
+      "week": 170.917,
+      "month": 560.0
      }
     },
     "interval_p10_p90": {
-     "median_width_days": 73,
-     "coverage": 0.847
+     "median_width_days": 72,
+     "coverage": 0.849
     },
     "hit_rate_all": {
-     "3": 0.103,
-     "week": 0.104,
-     "month": 0.34
+     "3": 0.101,
+     "week": 0.103,
+     "month": 0.337
     },
     "hit_films_all": {
-     "n": 1655.0,
+     "n": 1662.0,
      "hits": {
-      "3": 170.917,
-      "week": 171.917,
-      "month": 562.5
+      "3": 168.417,
+      "week": 170.917,
+      "month": 560.0
      }
     },
     "band_0.9_1.0": {
-     "n": 426,
-     "mean_p": 0.963,
-     "observed": 0.941,
-     "brier": 0.0542,
-     "log_score": 0.217
+     "n": 442,
+     "mean_p": 0.961,
+     "observed": 0.935,
+     "brier": 0.0587,
+     "log_score": 0.2295
     },
-    "censored_log_score": 3.319,
+    "censored_log_score": 3.2939,
     "integrated_brier": 0.163,
-    "p_open_301d": {
+    "p_open_297d": {
      "all": {
-      "n": 1758,
-      "mean_p": 0.726,
-      "observed": 0.734,
-      "brier": 0.1654,
-      "log_score": 0.4976,
+      "n": 1766,
+      "mean_p": 0.728,
+      "observed": 0.733,
+      "brier": 0.1652,
+      "log_score": 0.4975,
       "deciles": [
        {
-        "p": 0.344,
-        "observed": 0.395,
-        "n": 175
-       },
-       {
-        "p": 0.567,
-        "observed": 0.639,
+        "p": 0.349,
+        "observed": 0.393,
         "n": 176
        },
        {
-        "p": 0.673,
-        "observed": 0.611,
+        "p": 0.572,
+        "observed": 0.585,
+        "n": 177
+       },
+       {
+        "p": 0.675,
+        "observed": 0.689,
         "n": 176
        },
        {
-        "p": 0.681,
-        "observed": 0.644,
-        "n": 176
+        "p": 0.682,
+        "observed": 0.641,
+        "n": 177
        },
        {
         "p": 0.688,
-        "observed": 0.592,
+        "observed": 0.601,
+        "n": 177
+       },
+       {
+        "p": 0.728,
+        "observed": 0.827,
         "n": 176
        },
        {
-        "p": 0.724,
-        "observed": 0.857,
-        "n": 175
-       },
-       {
-        "p": 0.814,
+        "p": 0.817,
         "observed": 0.87,
-        "n": 176
+        "n": 177
        },
        {
-        "p": 0.904,
+        "p": 0.906,
         "observed": 0.868,
         "n": 176
        },
        {
-        "p": 0.958,
-        "observed": 0.955,
-        "n": 176
+        "p": 0.959,
+        "observed": 0.95,
+        "n": 177
        },
        {
         "p": 0.99,
         "observed": 0.992,
-        "n": 176
+        "n": 177
        }
       ]
      },
      "established": {
-      "n": 1758,
-      "mean_p": 0.726,
-      "observed": 0.734,
-      "brier": 0.1654,
-      "log_score": 0.4976,
+      "n": 1766,
+      "mean_p": 0.728,
+      "observed": 0.733,
+      "brier": 0.1652,
+      "log_score": 0.4975,
       "deciles": [
        {
-        "p": 0.344,
-        "observed": 0.395,
-        "n": 175
-       },
-       {
-        "p": 0.567,
-        "observed": 0.639,
+        "p": 0.349,
+        "observed": 0.393,
         "n": 176
        },
        {
-        "p": 0.673,
-        "observed": 0.611,
+        "p": 0.572,
+        "observed": 0.585,
+        "n": 177
+       },
+       {
+        "p": 0.675,
+        "observed": 0.689,
         "n": 176
        },
        {
-        "p": 0.681,
-        "observed": 0.644,
-        "n": 176
+        "p": 0.682,
+        "observed": 0.641,
+        "n": 177
        },
        {
         "p": 0.688,
-        "observed": 0.592,
+        "observed": 0.601,
+        "n": 177
+       },
+       {
+        "p": 0.728,
+        "observed": 0.827,
         "n": 176
        },
        {
-        "p": 0.724,
-        "observed": 0.857,
-        "n": 175
-       },
-       {
-        "p": 0.814,
+        "p": 0.817,
         "observed": 0.87,
-        "n": 176
+        "n": 177
        },
        {
-        "p": 0.904,
+        "p": 0.906,
         "observed": 0.868,
         "n": 176
        },
        {
-        "p": 0.958,
-        "observed": 0.955,
-        "n": 176
+        "p": 0.959,
+        "observed": 0.95,
+        "n": 177
        },
        {
         "p": 0.99,
         "observed": 0.992,
-        "n": 176
+        "n": 177
        }
       ]
      }
@@ -6420,21 +6420,21 @@
     "p_open_within": {
      "7": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.017,
+       "n": 1766,
+       "mean_p": 0.018,
        "observed": 0.011,
        "brier": 0.0115,
-       "log_score": 0.0644,
+       "log_score": 0.0645,
        "deciles": [
         {
          "p": 0.0,
          "observed": 0.006,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.0,
          "observed": 0.0,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.0,
@@ -6444,353 +6444,353 @@
         {
          "p": 0.001,
          "observed": 0.006,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.002,
          "observed": 0.0,
-         "n": 176
+         "n": 177
         },
         {
-         "p": 0.007,
+         "p": 0.008,
          "observed": 0.018,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.013,
          "observed": 0.012,
-         "n": 176
+         "n": 177
         },
         {
-         "p": 0.023,
+         "p": 0.024,
          "observed": 0.012,
          "n": 176
         },
         {
-         "p": 0.043,
+         "p": 0.044,
          "observed": 0.038,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.109,
          "observed": 0.022,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 849,
+       "n": 852,
        "mean_p": 0.001,
        "observed": 0.004,
        "brier": 0.0036,
-       "log_score": 0.0296
+       "log_score": 0.0294
       },
       "established/signal": {
-       "n": 909,
+       "n": 914,
        "mean_p": 0.034,
        "observed": 0.019,
-       "brier": 0.0194,
-       "log_score": 0.0991
+       "brier": 0.0193,
+       "log_score": 0.0994
       }
      },
      "30": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.294,
+       "n": 1766,
+       "mean_p": 0.295,
        "observed": 0.341,
        "brier": 0.1634,
-       "log_score": 0.4977,
+       "log_score": 0.4976,
        "deciles": [
         {
-         "p": 0.052,
-         "observed": 0.058,
-         "n": 175
-        },
-        {
-         "p": 0.074,
-         "observed": 0.088,
+         "p": 0.053,
+         "observed": 0.069,
          "n": 176
         },
         {
-         "p": 0.087,
-         "observed": 0.103,
+         "p": 0.076,
+         "observed": 0.081,
+         "n": 177
+        },
+        {
+         "p": 0.088,
+         "observed": 0.092,
          "n": 176
         },
         {
-         "p": 0.101,
-         "observed": 0.174,
+         "p": 0.102,
+         "observed": 0.185,
+         "n": 177
+        },
+        {
+         "p": 0.138,
+         "observed": 0.204,
+         "n": 177
+        },
+        {
+         "p": 0.32,
+         "observed": 0.369,
          "n": 176
         },
         {
-         "p": 0.137,
-         "observed": 0.206,
+         "p": 0.405,
+         "observed": 0.461,
+         "n": 177
+        },
+        {
+         "p": 0.524,
+         "observed": 0.625,
          "n": 176
         },
         {
-         "p": 0.316,
-         "observed": 0.375,
-         "n": 175
+         "p": 0.634,
+         "observed": 0.673,
+         "n": 177
         },
         {
-         "p": 0.401,
-         "observed": 0.46,
-         "n": 176
-        },
-        {
-         "p": 0.521,
-         "observed": 0.62,
-         "n": 176
-        },
-        {
-         "p": 0.632,
-         "observed": 0.667,
-         "n": 176
-        },
-        {
-         "p": 0.779,
-         "observed": 0.819,
-         "n": 176
+         "p": 0.78,
+         "observed": 0.814,
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 849,
-       "mean_p": 0.095,
+       "n": 852,
+       "mean_p": 0.096,
        "observed": 0.131,
-       "brier": 0.1104,
-       "log_score": 0.3773
+       "brier": 0.11,
+       "log_score": 0.3762
       },
       "established/signal": {
-       "n": 909,
-       "mean_p": 0.491,
-       "observed": 0.549,
-       "brier": 0.2161,
-       "log_score": 0.6175
+       "n": 914,
+       "mean_p": 0.494,
+       "observed": 0.55,
+       "brier": 0.2164,
+       "log_score": 0.6183
       }
      },
      "90": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.598,
-       "observed": 0.644,
-       "brier": 0.1744,
-       "log_score": 0.5148,
+       "n": 1766,
+       "mean_p": 0.601,
+       "observed": 0.645,
+       "brier": 0.1747,
+       "log_score": 0.5153,
        "deciles": [
         {
-         "p": 0.232,
-         "observed": 0.255,
-         "n": 175
-        },
-        {
-         "p": 0.386,
-         "observed": 0.493,
+         "p": 0.235,
+         "observed": 0.253,
          "n": 176
         },
         {
-         "p": 0.423,
-         "observed": 0.418,
+         "p": 0.391,
+         "observed": 0.472,
+         "n": 177
+        },
+        {
+         "p": 0.426,
+         "observed": 0.447,
          "n": 176
         },
         {
-         "p": 0.453,
-         "observed": 0.53,
+         "p": 0.454,
+         "observed": 0.533,
+         "n": 177
+        },
+        {
+         "p": 0.465,
+         "observed": 0.458,
+         "n": 177
+        },
+        {
+         "p": 0.649,
+         "observed": 0.78,
          "n": 176
         },
         {
-         "p": 0.463,
-         "observed": 0.45,
+         "p": 0.761,
+         "observed": 0.814,
+         "n": 177
+        },
+        {
+         "p": 0.858,
+         "observed": 0.885,
          "n": 176
         },
         {
-         "p": 0.643,
-         "observed": 0.788,
-         "n": 175
-        },
-        {
-         "p": 0.757,
-         "observed": 0.816,
-         "n": 176
-        },
-        {
-         "p": 0.856,
-         "observed": 0.873,
-         "n": 176
-        },
-        {
-         "p": 0.927,
-         "observed": 0.95,
-         "n": 176
+         "p": 0.928,
+         "observed": 0.938,
+         "n": 177
         },
         {
          "p": 0.976,
          "observed": 0.992,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 849,
-       "mean_p": 0.412,
-       "observed": 0.452,
-       "brier": 0.2427,
-       "log_score": 0.6783
+       "n": 852,
+       "mean_p": 0.415,
+       "observed": 0.454,
+       "brier": 0.2434,
+       "log_score": 0.6799
       },
       "established/signal": {
-       "n": 909,
-       "mean_p": 0.784,
+       "n": 914,
+       "mean_p": 0.786,
        "observed": 0.834,
-       "brier": 0.1065,
-       "log_score": 0.352
+       "brier": 0.1063,
+       "log_score": 0.3517
       }
      },
      "180": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.7,
+       "n": 1766,
+       "mean_p": 0.703,
        "observed": 0.709,
-       "brier": 0.17,
-       "log_score": 0.5058,
+       "brier": 0.1701,
+       "log_score": 0.5061,
        "deciles": [
         {
-         "p": 0.321,
-         "observed": 0.343,
-         "n": 175
-        },
-        {
-         "p": 0.533,
-         "observed": 0.589,
+         "p": 0.325,
+         "observed": 0.353,
          "n": 176
         },
         {
-         "p": 0.617,
-         "observed": 0.611,
+         "p": 0.538,
+         "observed": 0.596,
+         "n": 177
+        },
+        {
+         "p": 0.62,
+         "observed": 0.601,
          "n": 176
         },
         {
-         "p": 0.628,
-         "observed": 0.582,
+         "p": 0.629,
+         "observed": 0.579,
+         "n": 177
+        },
+        {
+         "p": 0.639,
+         "observed": 0.592,
+         "n": 177
+        },
+        {
+         "p": 0.715,
+         "observed": 0.801,
          "n": 176
         },
         {
-         "p": 0.638,
-         "observed": 0.572,
+         "p": 0.812,
+         "observed": 0.87,
+         "n": 177
+        },
+        {
+         "p": 0.901,
+         "observed": 0.85,
          "n": 176
         },
         {
-         "p": 0.71,
-         "observed": 0.819,
-         "n": 175
-        },
-        {
-         "p": 0.808,
-         "observed": 0.869,
-         "n": 176
-        },
-        {
-         "p": 0.899,
-         "observed": 0.857,
-         "n": 176
-        },
-        {
-         "p": 0.956,
-         "observed": 0.955,
-         "n": 176
+         "p": 0.957,
+         "observed": 0.956,
+         "n": 177
         },
         {
          "p": 0.989,
          "observed": 0.992,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 849,
-       "mean_p": 0.579,
+       "n": 852,
+       "mean_p": 0.582,
        "observed": 0.568,
-       "brier": 0.2427,
-       "log_score": 0.6815
+       "brier": 0.2429,
+       "log_score": 0.6819
       },
       "established/signal": {
-       "n": 909,
-       "mean_p": 0.821,
-       "observed": 0.85,
-       "brier": 0.0976,
-       "log_score": 0.3309
+       "n": 914,
+       "mean_p": 0.823,
+       "observed": 0.849,
+       "brier": 0.0977,
+       "log_score": 0.3313
       }
      },
      "365": {
       "all": {
-       "n": 1596,
-       "mean_p": 0.725,
-       "observed": 0.741,
-       "brier": 0.164,
-       "log_score": 0.4948,
+       "n": 1585,
+       "mean_p": 0.728,
+       "observed": 0.743,
+       "brier": 0.1629,
+       "log_score": 0.4925,
        "deciles": [
         {
-         "p": 0.339,
-         "observed": 0.397,
+         "p": 0.343,
+         "observed": 0.406,
+         "n": 158
+        },
+        {
+         "p": 0.563,
+         "observed": 0.658,
          "n": 159
         },
         {
-         "p": 0.557,
-         "observed": 0.68,
-         "n": 160
+         "p": 0.685,
+         "observed": 0.609,
+         "n": 158
         },
         {
-         "p": 0.681,
-         "observed": 0.6,
+         "p": 0.691,
+         "observed": 0.661,
          "n": 159
-        },
-        {
-         "p": 0.689,
-         "observed": 0.63,
-         "n": 160
         },
         {
          "p": 0.697,
-         "observed": 0.635,
-         "n": 160
+         "observed": 0.657,
+         "n": 158
         },
         {
-         "p": 0.72,
-         "observed": 0.822,
+         "p": 0.724,
+         "observed": 0.794,
          "n": 159
         },
         {
-         "p": 0.805,
-         "observed": 0.896,
-         "n": 160
+         "p": 0.809,
+         "observed": 0.895,
+         "n": 158
         },
         {
-         "p": 0.899,
-         "observed": 0.887,
+         "p": 0.902,
+         "observed": 0.881,
          "n": 159
         },
         {
-         "p": 0.958,
-         "observed": 0.951,
-         "n": 160
+         "p": 0.959,
+         "observed": 0.957,
+         "n": 158
         },
         {
          "p": 0.99,
          "observed": 0.991,
-         "n": 160
+         "n": 159
         }
        ]
       },
       "established/no_signal": {
-       "n": 775,
-       "mean_p": 0.631,
-       "observed": 0.623,
-       "brier": 0.2355,
-       "log_score": 0.6661
+       "n": 766,
+       "mean_p": 0.634,
+       "observed": 0.626,
+       "brier": 0.2343,
+       "log_score": 0.6639
       },
       "established/signal": {
-       "n": 821,
-       "mean_p": 0.82,
+       "n": 819,
+       "mean_p": 0.822,
        "observed": 0.859,
-       "brier": 0.0921,
-       "log_score": 0.3225
+       "brier": 0.0917,
+       "log_score": 0.3217
       }
      }
     }
@@ -6799,71 +6799,71 @@
     "form": "none",
     "tuning_fit": null,
     "loglik_later_half": {
-     "none": -2.6447,
-     "intercept": -2.6453,
-     "slope": -2.6453
+     "none": -2.6492,
+     "intercept": -2.6496,
+     "slope": -2.6492
     },
     "test_loglik": {
-     "raw": -3.2292,
-     "recalibrated": -3.2292
+     "raw": -3.2013,
+     "recalibrated": -3.2013
     },
-    "p_open_301d": {
+    "p_open_297d": {
      "raw": {
-      "n": 1758,
-      "mean_p": 0.723,
-      "observed": 0.734,
-      "brier": 0.1409,
-      "log_score": 0.4412,
+      "n": 1766,
+      "mean_p": 0.724,
+      "observed": 0.733,
+      "brier": 0.1407,
+      "log_score": 0.4406,
       "deciles": [
        {
         "p": 0.292,
-        "observed": 0.225,
-        "n": 175
+        "observed": 0.223,
+        "n": 176
        },
        {
         "p": 0.536,
-        "observed": 0.46,
+        "observed": 0.475,
+        "n": 177
+       },
+       {
+        "p": 0.601,
+        "observed": 0.612,
         "n": 176
        },
        {
-        "p": 0.599,
-        "observed": 0.653,
+        "p": 0.67,
+        "observed": 0.697,
+        "n": 177
+       },
+       {
+        "p": 0.738,
+        "observed": 0.772,
+        "n": 177
+       },
+       {
+        "p": 0.803,
+        "observed": 0.892,
         "n": 176
        },
        {
-        "p": 0.667,
-        "observed": 0.67,
-        "n": 176
+        "p": 0.855,
+        "observed": 0.87,
+        "n": 177
        },
        {
-        "p": 0.735,
-        "observed": 0.787,
-        "n": 176
-       },
-       {
-        "p": 0.8,
-        "observed": 0.879,
-        "n": 175
-       },
-       {
-        "p": 0.853,
-        "observed": 0.876,
-        "n": 176
-       },
-       {
-        "p": 0.905,
+        "p": 0.906,
         "observed": 0.956,
         "n": 176
        },
        {
         "p": 0.954,
         "observed": 0.96,
-        "n": 176
+        "n": 177
        },
        {
         "p": 0.986,
         "observed": 0.969,
-        "n": 176
+        "n": 177
        }
       ]
      },
@@ -6872,61 +6872,61 @@
     "landmarks": {
      "30": {
       "raw": {
-       "n": 1083,
-       "mean_p": 0.61,
-       "observed": 0.604,
-       "brier": 0.1936,
-       "log_score": 0.5782,
+       "n": 1080,
+       "mean_p": 0.612,
+       "observed": 0.605,
+       "brier": 0.1918,
+       "log_score": 0.5745,
        "deciles": [
         {
-         "p": 0.207,
-         "observed": 0.13,
+         "p": 0.208,
+         "observed": 0.121,
          "n": 108
         },
         {
-         "p": 0.411,
+         "p": 0.414,
          "observed": 0.37,
          "n": 108
         },
         {
-         "p": 0.526,
-         "observed": 0.436,
+         "p": 0.527,
+         "observed": 0.417,
          "n": 108
         },
         {
          "p": 0.563,
-         "observed": 0.544,
-         "n": 109
-        },
-        {
-         "p": 0.601,
-         "observed": 0.665,
+         "observed": 0.538,
          "n": 108
         },
         {
-         "p": 0.648,
-         "observed": 0.724,
+         "p": 0.603,
+         "observed": 0.694,
          "n": 108
         },
         {
-         "p": 0.695,
-         "observed": 0.685,
-         "n": 109
+         "p": 0.65,
+         "observed": 0.715,
+         "n": 108
+        },
+        {
+         "p": 0.698,
+         "observed": 0.682,
+         "n": 108
         },
         {
          "p": 0.748,
-         "observed": 0.792,
+         "observed": 0.83,
          "n": 108
         },
         {
          "p": 0.807,
-         "observed": 0.841,
+         "observed": 0.812,
          "n": 108
         },
         {
-         "p": 0.901,
-         "observed": 0.858,
-         "n": 109
+         "p": 0.902,
+         "observed": 0.876,
+         "n": 108
         }
        ]
       },
@@ -6934,21 +6934,21 @@
      },
      "60": {
       "raw": {
-       "n": 635,
-       "mean_p": 0.435,
-       "observed": 0.373,
-       "brier": 0.2229,
-       "log_score": 0.6454,
+       "n": 627,
+       "mean_p": 0.434,
+       "observed": 0.374,
+       "brier": 0.2214,
+       "log_score": 0.6423,
        "deciles": [
         {
-         "p": 0.099,
-         "observed": 0.08,
-         "n": 63
+         "p": 0.098,
+         "observed": 0.081,
+         "n": 62
         },
         {
-         "p": 0.213,
-         "observed": 0.19,
-         "n": 64
+         "p": 0.209,
+         "observed": 0.194,
+         "n": 63
         },
         {
          "p": 0.307,
@@ -6956,39 +6956,39 @@
          "n": 63
         },
         {
-         "p": 0.388,
-         "observed": 0.469,
-         "n": 64
+         "p": 0.385,
+         "observed": 0.435,
+         "n": 62
         },
         {
-         "p": 0.452,
-         "observed": 0.369,
+         "p": 0.453,
+         "observed": 0.352,
          "n": 63
         },
         {
-         "p": 0.479,
-         "observed": 0.307,
-         "n": 64
+         "p": 0.477,
+         "observed": 0.344,
+         "n": 63
         },
         {
          "p": 0.503,
-         "observed": 0.456,
+         "observed": 0.496,
+         "n": 62
+        },
+        {
+         "p": 0.549,
+         "observed": 0.5,
          "n": 63
         },
         {
-         "p": 0.548,
-         "observed": 0.508,
-         "n": 64
-        },
-        {
-         "p": 0.608,
-         "observed": 0.528,
+         "p": 0.607,
+         "observed": 0.512,
          "n": 63
         },
         {
-         "p": 0.746,
-         "observed": 0.531,
-         "n": 64
+         "p": 0.744,
+         "observed": 0.54,
+         "n": 63
         }
        ]
       },
@@ -6996,61 +6996,61 @@
      },
      "90": {
       "raw": {
-       "n": 521,
-       "mean_p": 0.311,
-       "observed": 0.279,
-       "brier": 0.1975,
-       "log_score": 0.5844,
+       "n": 515,
+       "mean_p": 0.31,
+       "observed": 0.278,
+       "brier": 0.1959,
+       "log_score": 0.5808,
        "deciles": [
         {
-         "p": 0.05,
-         "observed": 0.078,
+         "p": 0.049,
+         "observed": 0.079,
+         "n": 51
+        },
+        {
+         "p": 0.1,
+         "observed": 0.077,
          "n": 52
         },
         {
-         "p": 0.101,
-         "observed": 0.096,
-         "n": 52
+         "p": 0.167,
+         "observed": 0.24,
+         "n": 51
         },
         {
-         "p": 0.168,
-         "observed": 0.216,
-         "n": 52
-        },
-        {
-         "p": 0.236,
-         "observed": 0.252,
+         "p": 0.234,
+         "observed": 0.272,
          "n": 52
         },
         {
          "p": 0.302,
-         "observed": 0.346,
-         "n": 52
-        },
-        {
-         "p": 0.358,
          "observed": 0.294,
+         "n": 51
+        },
+        {
+         "p": 0.359,
+         "observed": 0.288,
          "n": 52
         },
         {
-         "p": 0.385,
-         "observed": 0.308,
-         "n": 52
+         "p": 0.384,
+         "observed": 0.28,
+         "n": 51
         },
         {
-         "p": 0.411,
+         "p": 0.413,
          "observed": 0.442,
          "n": 52
         },
         {
-         "p": 0.472,
-         "observed": 0.353,
-         "n": 52
+         "p": 0.473,
+         "observed": 0.4,
+         "n": 51
         },
         {
-         "p": 0.619,
-         "observed": 0.396,
-         "n": 53
+         "p": 0.615,
+         "observed": 0.404,
+         "n": 52
         }
        ]
       },
@@ -7061,164 +7061,164 @@
     "live": null
    },
    "by_distributor_known_at_rating": {
-    "n": 1758,
-    "n_films": 1655,
-    "n_opened": 1347,
-    "mae_p50_days": 34.8,
+    "n": 1766,
+    "n_films": 1662,
+    "n_opened": 1349,
+    "mae_p50_days": 33.5,
     "median_ae_p50_days": 14,
     "coverage": {
-     "p50": 0.568,
-     "p80": 0.854,
-     "p90": 0.916
+     "p50": 0.571,
+     "p80": 0.856,
+     "p90": 0.919
     },
-    "day_log_score": 3.79,
-    "p50_on_opening_weekday": 0.483,
+    "day_log_score": 3.77,
+    "p50_on_opening_weekday": 0.469,
     "hit_rate": {
-     "3": 0.145,
-     "week": 0.144,
-     "month": 0.45
+     "3": 0.146,
+     "week": 0.148,
+     "month": 0.458
     },
-    "hit_n": 1347,
+    "hit_n": 1349,
     "hit_films": {
-     "n": 1247.5,
+     "n": 1248.5,
      "hits": {
-      "3": 180.75,
-      "week": 179.75,
-      "month": 561.833
+      "3": 182.083,
+      "week": 184.583,
+      "month": 571.333
      }
     },
     "interval_p10_p90": {
      "median_width_days": 70,
-     "coverage": 0.837
+     "coverage": 0.842
     },
     "hit_rate_all": {
-     "3": 0.109,
-     "week": 0.109,
-     "month": 0.339
+     "3": 0.11,
+     "week": 0.111,
+     "month": 0.344
     },
     "hit_films_all": {
-     "n": 1655.0,
+     "n": 1662.0,
      "hits": {
-      "3": 180.75,
-      "week": 179.75,
-      "month": 561.833
+      "3": 182.083,
+      "week": 184.583,
+      "month": 571.333
      }
     },
     "band_0.9_1.0": {
-     "n": 598,
-     "mean_p": 0.949,
-     "observed": 0.984,
-     "brier": 0.0175,
-     "log_score": 0.1
+     "n": 638,
+     "mean_p": 0.948,
+     "observed": 0.979,
+     "brier": 0.0211,
+     "log_score": 0.1108
     },
-    "censored_log_score": 3.1868,
-    "integrated_brier": 0.1199,
-    "p_open_301d": {
+    "censored_log_score": 3.1596,
+    "integrated_brier": 0.1191,
+    "p_open_297d": {
      "all": {
-      "n": 1758,
-      "mean_p": 0.697,
-      "observed": 0.734,
-      "brier": 0.1096,
-      "log_score": 0.3549,
+      "n": 1766,
+      "mean_p": 0.698,
+      "observed": 0.733,
+      "brier": 0.1082,
+      "log_score": 0.351,
       "deciles": [
        {
-        "p": 0.164,
+        "p": 0.162,
         "observed": 0.086,
-        "n": 175
-       },
-       {
-        "p": 0.354,
-        "observed": 0.349,
         "n": 176
        },
        {
-        "p": 0.478,
-        "observed": 0.597,
+        "p": 0.349,
+        "observed": 0.318,
+        "n": 177
+       },
+       {
+        "p": 0.475,
+        "observed": 0.62,
         "n": 176
        },
        {
-        "p": 0.684,
-        "observed": 0.739,
-        "n": 176
+        "p": 0.686,
+        "observed": 0.735,
+        "n": 177
        },
        {
-        "p": 0.784,
+        "p": 0.787,
         "observed": 0.785,
+        "n": 177
+       },
+       {
+        "p": 0.856,
+        "observed": 0.985,
         "n": 176
        },
        {
-        "p": 0.854,
-        "observed": 0.983,
-        "n": 175
+        "p": 0.9,
+        "observed": 0.943,
+        "n": 177
        },
        {
-        "p": 0.898,
-        "observed": 0.946,
-        "n": 176
-       },
-       {
-        "p": 0.927,
-        "observed": 0.975,
+        "p": 0.93,
+        "observed": 0.987,
         "n": 176
        },
        {
         "p": 0.96,
         "observed": 0.991,
-        "n": 176
+        "n": 177
        },
        {
         "p": 0.988,
         "observed": 0.992,
-        "n": 176
+        "n": 177
        }
       ]
      },
      "established": {
-      "n": 1491,
-      "mean_p": 0.748,
-      "observed": 0.782,
-      "brier": 0.0904,
-      "log_score": 0.3061,
+      "n": 1494,
+      "mean_p": 0.75,
+      "observed": 0.785,
+      "brier": 0.0889,
+      "log_score": 0.3016,
       "deciles": [
        {
-        "p": 0.166,
+        "p": 0.165,
         "observed": 0.068,
         "n": 149
        },
        {
-        "p": 0.425,
-        "observed": 0.515,
+        "p": 0.423,
+        "observed": 0.527,
         "n": 149
        },
        {
-        "p": 0.682,
-        "observed": 0.72,
+        "p": 0.687,
+        "observed": 0.723,
+        "n": 150
+       },
+       {
+        "p": 0.783,
+        "observed": 0.766,
         "n": 149
        },
        {
-        "p": 0.779,
-        "observed": 0.774,
+        "p": 0.846,
+        "observed": 0.976,
+        "n": 150
+       },
+       {
+        "p": 0.891,
+        "observed": 0.946,
         "n": 149
        },
        {
-        "p": 0.842,
-        "observed": 0.968,
+        "p": 0.915,
+        "observed": 0.971,
         "n": 149
        },
        {
-        "p": 0.888,
-        "observed": 0.952,
-        "n": 149
-       },
-       {
-        "p": 0.912,
-        "observed": 0.957,
-        "n": 149
-       },
-       {
-        "p": 0.94,
+        "p": 0.942,
         "observed": 0.993,
-        "n": 149
+        "n": 150
        },
        {
         "p": 0.967,
@@ -7233,61 +7233,61 @@
       ]
      },
      "new_or_small": {
-      "n": 267,
-      "mean_p": 0.43,
-      "observed": 0.473,
-      "brier": 0.2118,
-      "log_score": 0.6145,
+      "n": 272,
+      "mean_p": 0.425,
+      "observed": 0.461,
+      "brier": 0.2095,
+      "log_score": 0.6093,
       "deciles": [
        {
-        "p": 0.155,
-        "observed": 0.231,
-        "n": 26
-       },
-       {
-        "p": 0.341,
-        "observed": 0.111,
+        "p": 0.148,
+        "observed": 0.222,
         "n": 27
        },
        {
-        "p": 0.377,
-        "observed": 0.3,
+        "p": 0.323,
+        "observed": 0.185,
         "n": 27
        },
        {
-        "p": 0.377,
-        "observed": 0.192,
-        "n": 26
-       },
-       {
-        "p": 0.377,
-        "observed": 0.528,
+        "p": 0.374,
+        "observed": 0.25,
         "n": 27
        },
        {
-        "p": 0.38,
-        "observed": 0.509,
+        "p": 0.374,
+        "observed": 0.294,
         "n": 27
        },
        {
-        "p": 0.397,
-        "observed": 0.462,
-        "n": 26
+        "p": 0.374,
+        "observed": 0.073,
+        "n": 28
        },
        {
-        "p": 0.519,
-        "observed": 0.774,
+        "p": 0.376,
+        "observed": 0.667,
         "n": 27
        },
        {
-        "p": 0.612,
-        "observed": 0.769,
+        "p": 0.394,
+        "observed": 0.593,
         "n": 27
        },
        {
-        "p": 0.759,
-        "observed": 0.849,
+        "p": 0.521,
+        "observed": 0.736,
         "n": 27
+       },
+       {
+        "p": 0.614,
+        "observed": 0.731,
+        "n": 27
+       },
+       {
+        "p": 0.756,
+        "observed": 0.855,
+        "n": 28
        }
       ]
      }
@@ -7295,21 +7295,21 @@
     "p_open_within": {
      "7": {
       "all": {
-       "n": 1758,
+       "n": 1766,
        "mean_p": 0.019,
        "observed": 0.011,
-       "brier": 0.0121,
-       "log_score": 0.0671,
+       "brier": 0.012,
+       "log_score": 0.0669,
        "deciles": [
         {
          "p": 0.0,
          "observed": 0.0,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.0,
          "observed": 0.006,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.0,
@@ -7319,22 +7319,22 @@
         {
          "p": 0.001,
          "observed": 0.012,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.001,
          "observed": 0.0,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.004,
          "observed": 0.012,
-         "n": 175
+         "n": 176
         },
         {
          "p": 0.01,
          "observed": 0.017,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.021,
@@ -7344,398 +7344,398 @@
         {
          "p": 0.044,
          "observed": 0.013,
-         "n": 176
+         "n": 177
         },
         {
-         "p": 0.131,
+         "p": 0.133,
          "observed": 0.04,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 670,
+       "n": 669,
        "mean_p": 0.001,
        "observed": 0.003,
        "brier": 0.0031,
-       "log_score": 0.0265
+       "log_score": 0.0267
       },
       "established/signal": {
-       "n": 821,
-       "mean_p": 0.036,
+       "n": 825,
+       "mean_p": 0.037,
        "observed": 0.017,
        "brier": 0.0187,
-       "log_score": 0.0956
+       "log_score": 0.0953
       },
       "new_or_small/no_signal": {
-       "n": 179,
+       "n": 183,
        "mean_p": 0.001,
        "observed": 0.006,
-       "brier": 0.0057,
-       "log_score": 0.0433
+       "brier": 0.0056,
+       "log_score": 0.0422
       },
       "new_or_small/signal": {
-       "n": 88,
+       "n": 89,
        "mean_p": 0.036,
-       "observed": 0.035,
-       "brier": 0.0356,
-       "log_score": 0.175
+       "observed": 0.034,
+       "brier": 0.0352,
+       "log_score": 0.174
       }
      },
      "30": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.284,
+       "n": 1766,
+       "mean_p": 0.285,
        "observed": 0.341,
-       "brier": 0.15,
-       "log_score": 0.4573,
+       "brier": 0.1491,
+       "log_score": 0.4551,
        "deciles": [
         {
          "p": 0.018,
          "observed": 0.029,
-         "n": 175
-        },
-        {
-         "p": 0.044,
-         "observed": 0.029,
          "n": 176
         },
         {
-         "p": 0.065,
+         "p": 0.044,
+         "observed": 0.035,
+         "n": 177
+        },
+        {
+         "p": 0.066,
          "observed": 0.092,
          "n": 176
         },
         {
-         "p": 0.082,
-         "observed": 0.136,
+         "p": 0.083,
+         "observed": 0.13,
+         "n": 177
+        },
+        {
+         "p": 0.134,
+         "observed": 0.174,
+         "n": 177
+        },
+        {
+         "p": 0.28,
+         "observed": 0.409,
          "n": 176
         },
         {
-         "p": 0.132,
-         "observed": 0.181,
-         "n": 176
-        },
-        {
-         "p": 0.278,
-         "observed": 0.388,
-         "n": 175
-        },
-        {
-         "p": 0.397,
-         "observed": 0.59,
-         "n": 176
+         "p": 0.401,
+         "observed": 0.577,
+         "n": 177
         },
         {
          "p": 0.519,
-         "observed": 0.554,
+         "observed": 0.552,
          "n": 176
         },
         {
-         "p": 0.658,
-         "observed": 0.718,
-         "n": 176
+         "p": 0.661,
+         "observed": 0.717,
+         "n": 177
         },
         {
-         "p": 0.834,
-         "observed": 0.877,
-         "n": 176
+         "p": 0.84,
+         "observed": 0.894,
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 670,
-       "mean_p": 0.094,
-       "observed": 0.146,
-       "brier": 0.1046,
-       "log_score": 0.3499
+       "n": 669,
+       "mean_p": 0.096,
+       "observed": 0.148,
+       "brier": 0.1053,
+       "log_score": 0.3522
       },
       "established/signal": {
-       "n": 821,
-       "mean_p": 0.487,
-       "observed": 0.558,
-       "brier": 0.2003,
-       "log_score": 0.5762
+       "n": 825,
+       "mean_p": 0.488,
+       "observed": 0.559,
+       "brier": 0.1992,
+       "log_score": 0.5737
       },
       "new_or_small/no_signal": {
-       "n": 179,
-       "mean_p": 0.068,
-       "observed": 0.077,
-       "brier": 0.069,
-       "log_score": 0.2589
+       "n": 183,
+       "mean_p": 0.069,
+       "observed": 0.07,
+       "brier": 0.063,
+       "log_score": 0.2413
       },
       "new_or_small/signal": {
-       "n": 88,
-       "mean_p": 0.401,
-       "observed": 0.474,
+       "n": 89,
+       "mean_p": 0.404,
+       "observed": 0.469,
        "brier": 0.2244,
-       "log_score": 0.6451
+       "log_score": 0.6452
       }
      },
      "90": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.569,
-       "observed": 0.644,
-       "brier": 0.1342,
-       "log_score": 0.417,
+       "n": 1766,
+       "mean_p": 0.571,
+       "observed": 0.645,
+       "brier": 0.1334,
+       "log_score": 0.4148,
        "deciles": [
         {
-         "p": 0.112,
-         "observed": 0.057,
-         "n": 175
-        },
-        {
-         "p": 0.246,
-         "observed": 0.264,
+         "p": 0.111,
+         "observed": 0.063,
          "n": 176
         },
         {
-         "p": 0.308,
-         "observed": 0.365,
+         "p": 0.245,
+         "observed": 0.268,
+         "n": 177
+        },
+        {
+         "p": 0.309,
+         "observed": 0.342,
          "n": 176
         },
         {
-         "p": 0.444,
-         "observed": 0.532,
+         "p": 0.448,
+         "observed": 0.511,
+         "n": 177
+        },
+        {
+         "p": 0.536,
+         "observed": 0.729,
+         "n": 177
+        },
+        {
+         "p": 0.662,
+         "observed": 0.81,
          "n": 176
         },
         {
-         "p": 0.532,
-         "observed": 0.687,
+         "p": 0.785,
+         "observed": 0.905,
+         "n": 177
+        },
+        {
+         "p": 0.871,
+         "observed": 0.982,
          "n": 176
         },
         {
-         "p": 0.658,
-         "observed": 0.812,
-         "n": 175
-        },
-        {
-         "p": 0.781,
-         "observed": 0.906,
-         "n": 176
-        },
-        {
-         "p": 0.866,
-         "observed": 0.969,
-         "n": 176
-        },
-        {
-         "p": 0.929,
-         "observed": 0.997,
-         "n": 176
+         "p": 0.931,
+         "observed": 0.991,
+         "n": 177
         },
         {
          "p": 0.979,
          "observed": 1.0,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 670,
-       "mean_p": 0.432,
-       "observed": 0.506,
-       "brier": 0.1945,
-       "log_score": 0.5677
+       "n": 669,
+       "mean_p": 0.436,
+       "observed": 0.513,
+       "brier": 0.194,
+       "log_score": 0.5666
       },
       "established/signal": {
-       "n": 821,
-       "mean_p": 0.764,
+       "n": 825,
+       "mean_p": 0.766,
        "observed": 0.853,
-       "brier": 0.0614,
-       "log_score": 0.2305
+       "brier": 0.0611,
+       "log_score": 0.2292
       },
       "new_or_small/no_signal": {
-       "n": 179,
-       "mean_p": 0.251,
-       "observed": 0.254,
-       "brier": 0.1819,
-       "log_score": 0.5528
+       "n": 183,
+       "mean_p": 0.249,
+       "observed": 0.242,
+       "brier": 0.1759,
+       "log_score": 0.5388
       },
       "new_or_small/signal": {
-       "n": 88,
-       "mean_p": 0.568,
-       "observed": 0.676,
-       "brier": 0.2097,
-       "log_score": 0.6106
+       "n": 89,
+       "mean_p": 0.569,
+       "observed": 0.669,
+       "brier": 0.2122,
+       "log_score": 0.6156
       }
      },
      "180": {
       "all": {
-       "n": 1758,
-       "mean_p": 0.671,
+       "n": 1766,
+       "mean_p": 0.672,
        "observed": 0.709,
-       "brier": 0.116,
-       "log_score": 0.3712,
+       "brier": 0.1147,
+       "log_score": 0.3678,
        "deciles": [
         {
-         "p": 0.153,
-         "observed": 0.092,
-         "n": 175
-        },
-        {
-         "p": 0.334,
-         "observed": 0.292,
+         "p": 0.151,
+         "observed": 0.097,
          "n": 176
         },
         {
-         "p": 0.454,
-         "observed": 0.512,
+         "p": 0.33,
+         "observed": 0.261,
+         "n": 177
+        },
+        {
+         "p": 0.452,
+         "observed": 0.535,
          "n": 176
         },
         {
-         "p": 0.623,
-         "observed": 0.704,
+         "p": 0.628,
+         "observed": 0.706,
+         "n": 177
+        },
+        {
+         "p": 0.74,
+         "observed": 0.774,
+         "n": 177
+        },
+        {
+         "p": 0.814,
+         "observed": 0.93,
          "n": 176
         },
         {
-         "p": 0.737,
-         "observed": 0.795,
-         "n": 176
+         "p": 0.866,
+         "observed": 0.936,
+         "n": 177
         },
         {
-         "p": 0.811,
-         "observed": 0.906,
-         "n": 175
-        },
-        {
-         "p": 0.864,
-         "observed": 0.935,
-         "n": 176
-        },
-        {
-         "p": 0.914,
+         "p": 0.918,
          "observed": 0.987,
          "n": 176
         },
         {
-         "p": 0.957,
+         "p": 0.958,
          "observed": 0.997,
-         "n": 176
+         "n": 177
         },
         {
          "p": 0.987,
          "observed": 0.992,
-         "n": 176
+         "n": 177
         }
        ]
       },
       "established/no_signal": {
-       "n": 670,
-       "mean_p": 0.628,
-       "observed": 0.634,
-       "brier": 0.153,
-       "log_score": 0.4744
+       "n": 669,
+       "mean_p": 0.632,
+       "observed": 0.64,
+       "brier": 0.1506,
+       "log_score": 0.4683
       },
       "established/signal": {
-       "n": 821,
-       "mean_p": 0.799,
+       "n": 825,
+       "mean_p": 0.8,
        "observed": 0.869,
-       "brier": 0.0515,
-       "log_score": 0.1986
+       "brier": 0.0513,
+       "log_score": 0.1976
       },
       "new_or_small/no_signal": {
-       "n": 179,
-       "mean_p": 0.332,
-       "observed": 0.322,
-       "brier": 0.2069,
-       "log_score": 0.6052
+       "n": 183,
+       "mean_p": 0.327,
+       "observed": 0.309,
+       "brier": 0.2018,
+       "log_score": 0.5938
       },
       "new_or_small/signal": {
-       "n": 88,
-       "mean_p": 0.584,
-       "observed": 0.688,
-       "brier": 0.2064,
-       "log_score": 0.6027
+       "n": 89,
+       "mean_p": 0.585,
+       "observed": 0.68,
+       "brier": 0.2092,
+       "log_score": 0.6085
       }
      },
      "365": {
       "all": {
-       "n": 1596,
-       "mean_p": 0.703,
-       "observed": 0.741,
-       "brier": 0.1074,
-       "log_score": 0.3498,
+       "n": 1585,
+       "mean_p": 0.704,
+       "observed": 0.743,
+       "brier": 0.1059,
+       "log_score": 0.3455,
        "deciles": [
         {
-         "p": 0.164,
-         "observed": 0.101,
-         "n": 159
+         "p": 0.163,
+         "observed": 0.096,
+         "n": 158
         },
         {
-         "p": 0.358,
-         "observed": 0.342,
-         "n": 160
+         "p": 0.355,
+         "observed": 0.344,
+         "n": 159
         },
         {
          "p": 0.487,
-         "observed": 0.604,
+         "observed": 0.621,
+         "n": 158
+        },
+        {
+         "p": 0.698,
+         "observed": 0.801,
          "n": 159
         },
         {
-         "p": 0.694,
-         "observed": 0.809,
-         "n": 160
+         "p": 0.799,
+         "observed": 0.796,
+         "n": 158
         },
         {
-         "p": 0.795,
-         "observed": 0.792,
-         "n": 160
-        },
-        {
-         "p": 0.86,
-         "observed": 0.948,
+         "p": 0.862,
+         "observed": 0.955,
          "n": 159
         },
         {
-         "p": 0.902,
-         "observed": 0.953,
-         "n": 160
+         "p": 0.905,
+         "observed": 0.955,
+         "n": 158
         },
         {
-         "p": 0.931,
-         "observed": 0.98,
+         "p": 0.935,
+         "observed": 0.986,
          "n": 159
         },
         {
-         "p": 0.96,
+         "p": 0.961,
          "observed": 0.99,
-         "n": 160
+         "n": 158
         },
         {
-         "p": 0.988,
+         "p": 0.989,
          "observed": 0.991,
-         "n": 160
+         "n": 159
         }
        ]
       },
       "established/no_signal": {
-       "n": 615,
-       "mean_p": 0.694,
-       "observed": 0.695,
-       "brier": 0.1325,
-       "log_score": 0.4216
+       "n": 609,
+       "mean_p": 0.695,
+       "observed": 0.698,
+       "brier": 0.1292,
+       "log_score": 0.4125
       },
       "established/signal": {
-       "n": 745,
-       "mean_p": 0.803,
+       "n": 743,
+       "mean_p": 0.804,
        "observed": 0.87,
        "brier": 0.0503,
-       "log_score": 0.1982
+       "log_score": 0.1978
       },
       "new_or_small/no_signal": {
-       "n": 160,
-       "mean_p": 0.358,
-       "observed": 0.35,
-       "brier": 0.2104,
+       "n": 157,
+       "mean_p": 0.354,
+       "observed": 0.351,
+       "brier": 0.2103,
        "log_score": 0.6085
       },
       "new_or_small/signal": {
        "n": 76,
-       "mean_p": 0.593,
+       "mean_p": 0.594,
        "observed": 0.76,
-       "brier": 0.2048,
-       "log_score": 0.599
+       "brier": 0.2056,
+       "log_score": 0.6004
       }
      }
     }
@@ -7744,118 +7744,118 @@
     "promo": {
      "rows": 5878,
      "used": true,
-     "n_tune": 1342,
+     "n_tune": 1343,
      "tune_loglik": {
-      "rating_model": -3.4327,
-      "milestone_model": -3.0344
+      "rating_model": -3.4413,
+      "milestone_model": -3.0418
      },
-     "n_test": 1362,
+     "n_test": 1366,
      "observed_open_rate": 0.798,
      "milestone_model": {
-      "n": 1362,
-      "n_films": 1296,
-      "n_opened": 1087,
-      "mae_p50_days": 16.4,
+      "n": 1366,
+      "n_films": 1301,
+      "n_opened": 1090,
+      "mae_p50_days": 15.8,
       "median_ae_p50_days": 7,
       "coverage": {
        "p50": 0.569,
-       "p80": 0.874,
+       "p80": 0.875,
        "p90": 0.941
       },
-      "day_log_score": 3.251,
-      "p50_on_opening_weekday": 0.524,
+      "day_log_score": 3.234,
+      "p50_on_opening_weekday": 0.536,
       "hit_rate": {
-       "3": 0.207,
+       "3": 0.206,
        "week": 0.205,
-       "month": 0.618
+       "month": 0.617
       },
-      "hit_n": 1087,
+      "hit_n": 1090,
       "hit_films": {
-       "n": 1024.0,
+       "n": 1028.0,
        "hits": {
-        "3": 212.0,
-        "week": 210.0,
-        "month": 632.5
+        "3": 211.5,
+        "week": 210.5,
+        "month": 634.5
        }
       },
       "interval_p10_p90": {
-       "median_width_days": 50,
-       "coverage": 0.887
+       "median_width_days": 49,
+       "coverage": 0.885
       },
       "hit_rate_all": {
-       "3": 0.164,
+       "3": 0.163,
        "week": 0.162,
        "month": 0.488
       },
       "hit_films_all": {
-       "n": 1296.0,
+       "n": 1301.0,
        "hits": {
-        "3": 212.0,
-        "week": 210.0,
-        "month": 632.5
+        "3": 211.5,
+        "week": 210.5,
+        "month": 634.5
        }
       },
       "band_0.9_1.0": {
-       "n": 393,
-       "mean_p": 0.957,
-       "observed": 0.977,
-       "brier": 0.0231,
-       "log_score": 0.1154
+       "n": 396,
+       "mean_p": 0.958,
+       "observed": 0.974,
+       "brier": 0.0252,
+       "log_score": 0.121
       },
-      "censored_log_score": 2.9364,
-      "integrated_brier": 0.1244,
-      "p_open_301d": {
+      "censored_log_score": 2.9224,
+      "integrated_brier": 0.1242,
+      "p_open_297d": {
        "all": {
-        "n": 1362,
-        "mean_p": 0.777,
-        "observed": 0.784,
-        "brier": 0.1161,
-        "log_score": 0.3763,
+        "n": 1366,
+        "mean_p": 0.779,
+        "observed": 0.785,
+        "brier": 0.1155,
+        "log_score": 0.3748,
         "deciles": [
          {
-          "p": 0.3,
+          "p": 0.301,
           "observed": 0.207,
           "n": 136
          },
          {
-          "p": 0.626,
-          "observed": 0.573,
+          "p": 0.629,
+          "observed": 0.569,
+          "n": 137
+         },
+         {
+          "p": 0.726,
+          "observed": 0.731,
           "n": 136
          },
          {
-          "p": 0.725,
-          "observed": 0.739,
-          "n": 136
+          "p": 0.766,
+          "observed": 0.86,
+          "n": 137
          },
          {
-          "p": 0.765,
-          "observed": 0.851,
-          "n": 136
-         },
-         {
-          "p": 0.818,
+          "p": 0.819,
           "observed": 0.837,
           "n": 137
          },
          {
-          "p": 0.854,
-          "observed": 0.885,
+          "p": 0.855,
+          "observed": 0.908,
           "n": 136
          },
          {
-          "p": 0.879,
-          "observed": 0.878,
-          "n": 136
+          "p": 0.88,
+          "observed": 0.877,
+          "n": 137
          },
          {
           "p": 0.919,
-          "observed": 0.969,
+          "observed": 0.953,
           "n": 136
          },
          {
           "p": 0.961,
           "observed": 0.992,
-          "n": 136
+          "n": 137
          },
          {
           "p": 0.991,
@@ -7865,56 +7865,56 @@
         ]
        },
        "new_or_small": {
-        "n": 365,
+        "n": 369,
         "mean_p": 0.79,
         "observed": 0.828,
-        "brier": 0.1351,
-        "log_score": 0.4218,
+        "brier": 0.1348,
+        "log_score": 0.4213,
         "deciles": [
          {
-          "p": 0.492,
-          "observed": 0.634,
+          "p": 0.49,
+          "observed": 0.606,
           "n": 36
          },
          {
-          "p": 0.705,
+          "p": 0.704,
           "observed": 0.784,
           "n": 37
          },
          {
-          "p": 0.74,
-          "observed": 0.855,
-          "n": 36
+          "p": 0.739,
+          "observed": 0.831,
+          "n": 37
          },
          {
-          "p": 0.745,
+          "p": 0.746,
           "observed": 0.746,
           "n": 37
          },
          {
           "p": 0.755,
-          "observed": 0.806,
-          "n": 36
+          "observed": 0.838,
+          "n": 37
          },
          {
-          "p": 0.796,
+          "p": 0.795,
           "observed": 0.746,
           "n": 37
          },
          {
-          "p": 0.847,
-          "observed": 0.914,
-          "n": 36
+          "p": 0.846,
+          "observed": 0.944,
+          "n": 37
          },
          {
-          "p": 0.889,
-          "observed": 0.806,
+          "p": 0.888,
+          "observed": 0.778,
           "n": 37
          },
          {
           "p": 0.949,
           "observed": 1.0,
-          "n": 36
+          "n": 37
          },
          {
           "p": 0.986,
@@ -7925,49 +7925,49 @@
        },
        "established": {
         "n": 997,
-        "mean_p": 0.772,
-        "observed": 0.767,
-        "brier": 0.1089,
-        "log_score": 0.3591,
+        "mean_p": 0.774,
+        "observed": 0.768,
+        "brier": 0.1081,
+        "log_score": 0.357,
         "deciles": [
          {
-          "p": 0.254,
-          "observed": 0.091,
+          "p": 0.255,
+          "observed": 0.081,
           "n": 99
          },
          {
-          "p": 0.582,
-          "observed": 0.472,
+          "p": 0.586,
+          "observed": 0.523,
           "n": 100
          },
          {
-          "p": 0.708,
-          "observed": 0.68,
+          "p": 0.712,
+          "observed": 0.67,
           "n": 100
          },
          {
-          "p": 0.794,
-          "observed": 0.899,
+          "p": 0.795,
+          "observed": 0.869,
           "n": 99
          },
          {
-          "p": 0.839,
-          "observed": 0.856,
+          "p": 0.84,
+          "observed": 0.877,
           "n": 100
          },
          {
-          "p": 0.862,
-          "observed": 0.927,
+          "p": 0.864,
+          "observed": 0.906,
           "n": 100
          },
          {
-          "p": 0.888,
-          "observed": 0.904,
+          "p": 0.889,
+          "observed": 0.925,
           "n": 99
          },
          {
-          "p": 0.925,
-          "observed": 0.978,
+          "p": 0.926,
+          "observed": 0.968,
           "n": 100
          },
          {
@@ -7986,21 +7986,21 @@
       "p_open_within": {
        "7": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.044,
+         "n": 1366,
+         "mean_p": 0.045,
          "observed": 0.034,
-         "brier": 0.0337,
-         "log_score": 0.1426,
+         "brier": 0.0338,
+         "log_score": 0.143,
          "deciles": [
           {
-           "p": 0.001,
+           "p": 0.0,
            "observed": 0.0,
            "n": 136
           },
           {
            "p": 0.002,
            "observed": 0.015,
-           "n": 136
+           "n": 137
           },
           {
            "p": 0.005,
@@ -8008,24 +8008,24 @@
            "n": 136
           },
           {
-           "p": 0.009,
+           "p": 0.008,
            "observed": 0.022,
-           "n": 136
-          },
-          {
-           "p": 0.013,
-           "observed": 0.008,
            "n": 137
           },
           {
-           "p": 0.02,
+           "p": 0.014,
+           "observed": 0.007,
+           "n": 137
+          },
+          {
+           "p": 0.021,
            "observed": 0.008,
            "n": 136
           },
           {
            "p": 0.033,
-           "observed": 0.045,
-           "n": 136
+           "observed": 0.044,
+           "n": 137
           },
           {
            "p": 0.057,
@@ -8035,10 +8035,10 @@
           {
            "p": 0.093,
            "observed": 0.06,
-           "n": 136
+           "n": 137
           },
           {
-           "p": 0.245,
+           "p": 0.248,
            "observed": 0.121,
            "n": 137
           }
@@ -8048,99 +8048,99 @@
          "n": 997,
          "mean_p": 0.049,
          "observed": 0.032,
-         "brier": 0.0313,
-         "log_score": 0.1251
+         "brier": 0.0316,
+         "log_score": 0.1258
         },
         "new_or_small/signal": {
-         "n": 365,
+         "n": 369,
          "mean_p": 0.033,
-         "observed": 0.041,
-         "brier": 0.0399,
-         "log_score": 0.1888
+         "observed": 0.04,
+         "brier": 0.0394,
+         "log_score": 0.1879
         }
        },
        "30": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.431,
-         "observed": 0.457,
-         "brier": 0.1875,
-         "log_score": 0.5506,
+         "n": 1366,
+         "mean_p": 0.433,
+         "observed": 0.46,
+         "brier": 0.1879,
+         "log_score": 0.5515,
          "deciles": [
           {
            "p": 0.087,
-           "observed": 0.044,
+           "observed": 0.037,
            "n": 136
           },
           {
-           "p": 0.196,
-           "observed": 0.128,
-           "n": 136
-          },
-          {
-           "p": 0.27,
-           "observed": 0.292,
-           "n": 136
-          },
-          {
-           "p": 0.316,
-           "observed": 0.398,
-           "n": 136
-          },
-          {
-           "p": 0.367,
-           "observed": 0.391,
+           "p": 0.197,
+           "observed": 0.149,
            "n": 137
           },
           {
-           "p": 0.45,
-           "observed": 0.535,
+           "p": 0.272,
+           "observed": 0.315,
            "n": 136
           },
           {
-           "p": 0.527,
-           "observed": 0.598,
+           "p": 0.317,
+           "observed": 0.372,
+           "n": 137
+          },
+          {
+           "p": 0.37,
+           "observed": 0.408,
+           "n": 137
+          },
+          {
+           "p": 0.452,
+           "observed": 0.546,
            "n": 136
           },
           {
-           "p": 0.611,
-           "observed": 0.656,
+           "p": 0.529,
+           "observed": 0.588,
+           "n": 137
+          },
+          {
+           "p": 0.612,
+           "observed": 0.664,
            "n": 136
           },
           {
-           "p": 0.728,
-           "observed": 0.781,
-           "n": 136
+           "p": 0.731,
+           "observed": 0.757,
+           "n": 137
           },
           {
-           "p": 0.872,
-           "observed": 0.857,
+           "p": 0.874,
+           "observed": 0.874,
            "n": 137
           }
          ]
         },
         "established/signal": {
          "n": 997,
-         "mean_p": 0.445,
-         "observed": 0.468,
-         "brier": 0.1773,
-         "log_score": 0.5255
+         "mean_p": 0.447,
+         "observed": 0.472,
+         "brier": 0.1777,
+         "log_score": 0.5263
         },
         "new_or_small/signal": {
-         "n": 365,
-         "mean_p": 0.395,
+         "n": 369,
+         "mean_p": 0.396,
          "observed": 0.428,
-         "brier": 0.2144,
-         "log_score": 0.6171
+         "brier": 0.2146,
+         "log_score": 0.6174
         }
        },
        "90": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.74,
-         "observed": 0.761,
-         "brier": 0.1237,
-         "log_score": 0.3967,
+         "n": 1366,
+         "mean_p": 0.741,
+         "observed": 0.762,
+         "brier": 0.1233,
+         "log_score": 0.3955,
          "deciles": [
           {
            "p": 0.27,
@@ -8148,119 +8148,119 @@
            "n": 136
           },
           {
-           "p": 0.563,
-           "observed": 0.528,
-           "n": 136
-          },
-          {
-           "p": 0.665,
-           "observed": 0.72,
-           "n": 136
-          },
-          {
-           "p": 0.708,
-           "observed": 0.762,
-           "n": 136
-          },
-          {
-           "p": 0.772,
-           "observed": 0.832,
+           "p": 0.566,
+           "observed": 0.539,
            "n": 137
           },
           {
-           "p": 0.811,
-           "observed": 0.877,
+           "p": 0.667,
+           "observed": 0.713,
            "n": 136
           },
           {
-           "p": 0.849,
-           "observed": 0.908,
+           "p": 0.71,
+           "observed": 0.757,
+           "n": 137
+          },
+          {
+           "p": 0.774,
+           "observed": 0.852,
+           "n": 137
+          },
+          {
+           "p": 0.813,
+           "observed": 0.878,
            "n": 136
           },
           {
-           "p": 0.897,
-           "observed": 0.929,
+           "p": 0.851,
+           "observed": 0.885,
+           "n": 137
+          },
+          {
+           "p": 0.899,
+           "observed": 0.946,
            "n": 136
           },
           {
-           "p": 0.948,
-           "observed": 0.992,
-           "n": 136
+           "p": 0.949,
+           "observed": 0.984,
+           "n": 137
           },
           {
            "p": 0.985,
-           "observed": 0.972,
+           "observed": 0.973,
            "n": 137
           }
          ]
         },
         "established/signal": {
          "n": 997,
-         "mean_p": 0.74,
-         "observed": 0.748,
-         "brier": 0.1122,
-         "log_score": 0.3694
+         "mean_p": 0.742,
+         "observed": 0.749,
+         "brier": 0.1117,
+         "log_score": 0.3678
         },
         "new_or_small/signal": {
-         "n": 365,
-         "mean_p": 0.739,
+         "n": 369,
+         "mean_p": 0.74,
          "observed": 0.796,
-         "brier": 0.1542,
-         "log_score": 0.4691
+         "brier": 0.1537,
+         "log_score": 0.4681
         }
        },
        "180": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.774,
-         "observed": 0.779,
-         "brier": 0.1191,
-         "log_score": 0.3839,
+         "n": 1366,
+         "mean_p": 0.776,
+         "observed": 0.78,
+         "brier": 0.1185,
+         "log_score": 0.3824,
          "deciles": [
           {
-           "p": 0.297,
+           "p": 0.298,
            "observed": 0.207,
            "n": 136
           },
           {
-           "p": 0.621,
-           "observed": 0.566,
-           "n": 136
-          },
-          {
-           "p": 0.72,
-           "observed": 0.761,
-           "n": 136
-          },
-          {
-           "p": 0.76,
-           "observed": 0.792,
-           "n": 136
-          },
-          {
-           "p": 0.815,
-           "observed": 0.855,
+           "p": 0.625,
+           "observed": 0.561,
            "n": 137
           },
           {
-           "p": 0.851,
-           "observed": 0.886,
+           "p": 0.721,
+           "observed": 0.739,
            "n": 136
           },
           {
-           "p": 0.877,
-           "observed": 0.857,
+           "p": 0.761,
+           "observed": 0.815,
+           "n": 137
+          },
+          {
+           "p": 0.816,
+           "observed": 0.87,
+           "n": 137
+          },
+          {
+           "p": 0.852,
+           "observed": 0.878,
            "n": 136
           },
           {
-           "p": 0.917,
-           "observed": 0.968,
+           "p": 0.878,
+           "observed": 0.871,
+           "n": 137
+          },
+          {
+           "p": 0.918,
+           "observed": 0.953,
            "n": 136
           },
           {
-           "p": 0.961,
+           "p": 0.96,
            "observed": 0.992,
-           "n": 136
+           "n": 137
           },
           {
            "p": 0.991,
@@ -8271,156 +8271,156 @@
         },
         "established/signal": {
          "n": 997,
-         "mean_p": 0.77,
-         "observed": 0.764,
-         "brier": 0.1106,
-         "log_score": 0.3633
+         "mean_p": 0.772,
+         "observed": 0.765,
+         "brier": 0.1098,
+         "log_score": 0.3612
         },
         "new_or_small/signal": {
-         "n": 365,
+         "n": 369,
          "mean_p": 0.786,
-         "observed": 0.819,
-         "brier": 0.1416,
-         "log_score": 0.4385
+         "observed": 0.818,
+         "brier": 0.1413,
+         "log_score": 0.438
         }
        },
        "365": {
         "all": {
-         "n": 1227,
+         "n": 1220,
          "mean_p": 0.777,
          "observed": 0.787,
-         "brier": 0.1145,
-         "log_score": 0.3729,
+         "brier": 0.1144,
+         "log_score": 0.3727,
          "deciles": [
           {
-           "p": 0.297,
+           "p": 0.298,
            "observed": 0.223,
            "n": 122
           },
           {
-           "p": 0.623,
-           "observed": 0.552,
-           "n": 123
-          },
-          {
-           "p": 0.723,
-           "observed": 0.744,
-           "n": 123
-          },
-          {
-           "p": 0.763,
-           "observed": 0.884,
+           "p": 0.627,
+           "observed": 0.54,
            "n": 122
           },
           {
-           "p": 0.817,
-           "observed": 0.854,
-           "n": 123
+           "p": 0.724,
+           "observed": 0.742,
+           "n": 122
           },
           {
-           "p": 0.854,
-           "observed": 0.881,
-           "n": 123
+           "p": 0.764,
+           "observed": 0.892,
+           "n": 122
           },
           {
-           "p": 0.879,
-           "observed": 0.864,
+           "p": 0.818,
+           "observed": 0.844,
+           "n": 122
+          },
+          {
+           "p": 0.856,
+           "observed": 0.906,
+           "n": 122
+          },
+          {
+           "p": 0.88,
+           "observed": 0.87,
            "n": 122
           },
           {
            "p": 0.919,
-           "observed": 0.973,
-           "n": 123
+           "observed": 0.956,
+           "n": 122
           },
           {
            "p": 0.963,
            "observed": 0.991,
-           "n": 123
+           "n": 122
           },
           {
            "p": 0.992,
            "observed": 0.969,
-           "n": 123
+           "n": 122
           }
          ]
         },
         "established/signal": {
-         "n": 906,
-         "mean_p": 0.771,
-         "observed": 0.772,
-         "brier": 0.1075,
-         "log_score": 0.3561
+         "n": 899,
+         "mean_p": 0.772,
+         "observed": 0.771,
+         "brier": 0.1072,
+         "log_score": 0.3555
         },
         "new_or_small/signal": {
          "n": 321,
          "mean_p": 0.792,
          "observed": 0.831,
          "brier": 0.1337,
-         "log_score": 0.4186
+         "log_score": 0.419
         }
        }
       }
      },
      "rating_model": {
-      "n": 1362,
-      "n_films": 1296,
-      "n_opened": 1087,
-      "mae_p50_days": 23.5,
+      "n": 1366,
+      "n_films": 1301,
+      "n_opened": 1090,
+      "mae_p50_days": 22.8,
       "median_ae_p50_days": 14,
       "coverage": {
-       "p50": 0.703,
+       "p50": 0.705,
        "p80": 0.94,
-       "p90": 0.969
+       "p90": 0.97
       },
-      "day_log_score": 3.486,
-      "p50_on_opening_weekday": 0.519,
+      "day_log_score": 3.47,
+      "p50_on_opening_weekday": 0.512,
       "hit_rate": {
-       "3": 0.155,
-       "week": 0.156,
-       "month": 0.456
+       "3": 0.157,
+       "week": 0.159,
+       "month": 0.457
       },
-      "hit_n": 1087,
+      "hit_n": 1090,
       "hit_films": {
-       "n": 1024.0,
+       "n": 1028.0,
        "hits": {
-        "3": 159.0,
-        "week": 160.0,
-        "month": 467.0
+        "3": 161.0,
+        "week": 163.0,
+        "month": 469.5
        }
       },
       "interval_p10_p90": {
        "median_width_days": 84,
-       "coverage": 0.886
+       "coverage": 0.889
       },
       "hit_rate_all": {
-       "3": 0.123,
-       "week": 0.123,
-       "month": 0.36
+       "3": 0.124,
+       "week": 0.125,
+       "month": 0.361
       },
       "hit_films_all": {
-       "n": 1296.0,
+       "n": 1301.0,
        "hits": {
-        "3": 159.0,
-        "week": 160.0,
-        "month": 467.0
+        "3": 161.0,
+        "week": 163.0,
+        "month": 469.5
        }
       },
       "band_0.9_1.0": {
-       "n": 267,
-       "mean_p": 0.954,
+       "n": 276,
+       "mean_p": 0.953,
        "observed": 0.987,
-       "brier": 0.0153,
-       "log_score": 0.0936
+       "brier": 0.015,
+       "log_score": 0.0932
       },
-      "censored_log_score": 3.3247,
-      "integrated_brier": 0.1764,
-      "p_open_301d": {
+      "censored_log_score": 3.311,
+      "integrated_brier": 0.176,
+      "p_open_297d": {
        "all": {
-        "n": 1362,
-        "mean_p": 0.634,
-        "observed": 0.784,
-        "brier": 0.1619,
-        "log_score": 0.5796,
+        "n": 1366,
+        "mean_p": 0.636,
+        "observed": 0.785,
+        "brier": 0.1612,
+        "log_score": 0.5779,
         "deciles": [
          {
           "p": 0.07,
@@ -8428,44 +8428,44 @@
           "n": 136
          },
          {
-          "p": 0.288,
-          "observed": 0.464,
-          "n": 136
-         },
-         {
-          "p": 0.489,
-          "observed": 0.623,
-          "n": 136
-         },
-         {
-          "p": 0.589,
-          "observed": 0.747,
-          "n": 136
-         },
-         {
-          "p": 0.669,
-          "observed": 0.809,
+          "p": 0.291,
+          "observed": 0.454,
           "n": 137
          },
          {
-          "p": 0.74,
-          "observed": 0.911,
+          "p": 0.493,
+          "observed": 0.638,
           "n": 136
          },
          {
-          "p": 0.812,
-          "observed": 0.954,
+          "p": 0.591,
+          "observed": 0.756,
+          "n": 137
+         },
+         {
+          "p": 0.671,
+          "observed": 0.787,
+          "n": 137
+         },
+         {
+          "p": 0.742,
+          "observed": 0.933,
           "n": 136
          },
          {
-          "p": 0.869,
+          "p": 0.813,
+          "observed": 0.947,
+          "n": 137
+         },
+         {
+          "p": 0.87,
           "observed": 0.961,
           "n": 136
          },
          {
-          "p": 0.929,
+          "p": 0.93,
           "observed": 1.0,
-          "n": 136
+          "n": 137
          },
          {
           "p": 0.978,
@@ -8475,113 +8475,113 @@
         ]
        },
        "established": {
-        "n": 1077,
-        "mean_p": 0.641,
-        "observed": 0.77,
-        "brier": 0.1508,
-        "log_score": 0.5613,
+        "n": 1084,
+        "mean_p": 0.644,
+        "observed": 0.773,
+        "brier": 0.1507,
+        "log_score": 0.5593,
         "deciles": [
          {
-          "p": 0.062,
-          "observed": 0.419,
-          "n": 107
+          "p": 0.064,
+          "observed": 0.425,
+          "n": 108
          },
          {
-          "p": 0.276,
+          "p": 0.282,
           "observed": 0.362,
           "n": 108
          },
          {
-          "p": 0.487,
-          "observed": 0.596,
+          "p": 0.494,
+          "observed": 0.637,
+          "n": 109
+         },
+         {
+          "p": 0.619,
+          "observed": 0.748,
           "n": 108
          },
          {
-          "p": 0.616,
-          "observed": 0.764,
-          "n": 107
+          "p": 0.698,
+          "observed": 0.806,
+          "n": 109
          },
          {
-          "p": 0.696,
-          "observed": 0.804,
-          "n": 108
-         },
-         {
-          "p": 0.766,
-          "observed": 0.935,
+          "p": 0.768,
+          "observed": 0.944,
           "n": 108
          },
          {
           "p": 0.83,
-          "observed": 0.971,
-          "n": 107
-         },
-         {
-          "p": 0.88,
-          "observed": 0.969,
+          "observed": 0.952,
           "n": 108
          },
          {
-          "p": 0.934,
+          "p": 0.881,
+          "observed": 0.97,
+          "n": 109
+         },
+         {
+          "p": 0.935,
           "observed": 1.0,
           "n": 108
          },
          {
-          "p": 0.982,
-          "observed": 0.964,
-          "n": 108
+          "p": 0.981,
+          "observed": 0.965,
+          "n": 109
          }
         ]
        },
        "new_or_small": {
-        "n": 285,
-        "mean_p": 0.611,
-        "observed": 0.835,
-        "brier": 0.2027,
-        "log_score": 0.6469,
+        "n": 282,
+        "mean_p": 0.609,
+        "observed": 0.829,
+        "brier": 0.2004,
+        "log_score": 0.6472,
         "deciles": [
          {
-          "p": 0.112,
-          "observed": 0.709,
+          "p": 0.102,
+          "observed": 0.673,
           "n": 28
          },
          {
-          "p": 0.326,
-          "observed": 0.704,
+          "p": 0.316,
+          "observed": 0.692,
+          "n": 28
+         },
+         {
+          "p": 0.495,
+          "observed": 0.623,
+          "n": 28
+         },
+         {
+          "p": 0.555,
+          "observed": 0.852,
+          "n": 28
+         },
+         {
+          "p": 0.579,
+          "observed": 0.759,
           "n": 29
-         },
-         {
-          "p": 0.501,
-          "observed": 0.66,
-          "n": 28
-         },
-         {
-          "p": 0.558,
-          "observed": 0.821,
-          "n": 29
-         },
-         {
-          "p": 0.58,
-          "observed": 0.786,
-          "n": 28
          },
          {
           "p": 0.638,
-          "observed": 0.897,
-          "n": 29
+          "observed": 0.893,
+          "n": 28
          },
          {
-          "p": 0.72,
+          "p": 0.718,
           "observed": 0.891,
           "n": 28
          },
          {
-          "p": 0.793,
-          "observed": 0.895,
-          "n": 29
+          "p": 0.794,
+          "observed": 0.927,
+          "n": 28
          },
          {
-          "p": 0.888,
+          "p": 0.89,
           "observed": 0.964,
           "n": 28
          },
@@ -8596,11 +8596,11 @@
       "p_open_within": {
        "7": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.06,
+         "n": 1366,
+         "mean_p": 0.061,
          "observed": 0.034,
          "brier": 0.0349,
-         "log_score": 0.1547,
+         "log_score": 0.1551,
          "deciles": [
           {
            "p": 0.001,
@@ -8610,7 +8610,7 @@
           {
            "p": 0.004,
            "observed": 0.0,
-           "n": 136
+           "n": 137
           },
           {
            "p": 0.009,
@@ -8620,7 +8620,7 @@
           {
            "p": 0.017,
            "observed": 0.015,
-           "n": 136
+           "n": 137
           },
           {
            "p": 0.028,
@@ -8634,48 +8634,48 @@
           },
           {
            "p": 0.054,
-           "observed": 0.03,
-           "n": 136
+           "observed": 0.038,
+           "n": 137
           },
           {
            "p": 0.083,
-           "observed": 0.062,
+           "observed": 0.053,
            "n": 136
           },
           {
            "p": 0.131,
-           "observed": 0.056,
-           "n": 136
+           "observed": 0.055,
+           "n": 137
           },
           {
-           "p": 0.275,
-           "observed": 0.118,
+           "p": 0.278,
+           "observed": 0.119,
            "n": 137
           }
          ]
         },
         "established/signal": {
-         "n": 1077,
-         "mean_p": 0.062,
+         "n": 1084,
+         "mean_p": 0.063,
          "observed": 0.034,
-         "brier": 0.035,
-         "log_score": 0.1557
+         "brier": 0.0349,
+         "log_score": 0.1559
         },
         "new_or_small/signal": {
-         "n": 285,
+         "n": 282,
          "mean_p": 0.052,
-         "observed": 0.034,
-         "brier": 0.0346,
-         "log_score": 0.151
+         "observed": 0.035,
+         "brier": 0.035,
+         "log_score": 0.1522
         }
        },
        "30": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.3,
-         "observed": 0.457,
-         "brier": 0.2221,
-         "log_score": 0.7011,
+         "n": 1366,
+         "mean_p": 0.302,
+         "observed": 0.46,
+         "brier": 0.2222,
+         "log_score": 0.7004,
          "deciles": [
           {
            "p": 0.015,
@@ -8683,74 +8683,74 @@
            "n": 136
           },
           {
-           "p": 0.056,
-           "observed": 0.187,
+           "p": 0.057,
+           "observed": 0.178,
+           "n": 137
+          },
+          {
+           "p": 0.096,
+           "observed": 0.254,
            "n": 136
           },
           {
-           "p": 0.095,
-           "observed": 0.261,
-           "n": 136
+           "p": 0.139,
+           "observed": 0.331,
+           "n": 137
           },
           {
-           "p": 0.138,
-           "observed": 0.318,
-           "n": 136
-          },
-          {
-           "p": 0.187,
+           "p": 0.189,
            "observed": 0.39,
            "n": 137
           },
           {
-           "p": 0.277,
-           "observed": 0.463,
+           "p": 0.279,
+           "observed": 0.485,
            "n": 136
           },
           {
-           "p": 0.384,
-           "observed": 0.584,
+           "p": 0.387,
+           "observed": 0.579,
+           "n": 137
+          },
+          {
+           "p": 0.511,
+           "observed": 0.722,
            "n": 136
           },
           {
-           "p": 0.508,
-           "observed": 0.713,
-           "n": 136
+           "p": 0.648,
+           "observed": 0.748,
+           "n": 137
           },
           {
-           "p": 0.646,
-           "observed": 0.74,
-           "n": 136
-          },
-          {
-           "p": 0.829,
+           "p": 0.831,
            "observed": 0.861,
            "n": 137
           }
          ]
         },
         "established/signal": {
-         "n": 1077,
-         "mean_p": 0.31,
-         "observed": 0.465,
-         "brier": 0.2144,
-         "log_score": 0.6854
+         "n": 1084,
+         "mean_p": 0.312,
+         "observed": 0.468,
+         "brier": 0.2156,
+         "log_score": 0.6896
         },
         "new_or_small/signal": {
-         "n": 285,
+         "n": 282,
          "mean_p": 0.264,
-         "observed": 0.428,
-         "brier": 0.2502,
-         "log_score": 0.7587
+         "observed": 0.429,
+         "brier": 0.2471,
+         "log_score": 0.7407
         }
        },
        "90": {
         "all": {
-         "n": 1362,
-         "mean_p": 0.54,
-         "observed": 0.761,
-         "brier": 0.1941,
-         "log_score": 0.6578,
+         "n": 1366,
+         "mean_p": 0.542,
+         "observed": 0.762,
+         "brier": 0.1931,
+         "log_score": 0.6554,
          "deciles": [
           {
            "p": 0.049,
@@ -8758,215 +8758,215 @@
            "n": 136
           },
           {
-           "p": 0.196,
-           "observed": 0.376,
-           "n": 136
-          },
-          {
-           "p": 0.325,
-           "observed": 0.662,
-           "n": 136
-          },
-          {
-           "p": 0.407,
-           "observed": 0.723,
-           "n": 136
-          },
-          {
-           "p": 0.505,
-           "observed": 0.772,
+           "p": 0.197,
+           "observed": 0.366,
            "n": 137
           },
           {
-           "p": 0.613,
-           "observed": 0.86,
+           "p": 0.329,
+           "observed": 0.667,
            "n": 136
           },
           {
-           "p": 0.725,
-           "observed": 0.946,
+           "p": 0.41,
+           "observed": 0.735,
+           "n": 137
+          },
+          {
+           "p": 0.509,
+           "observed": 0.793,
+           "n": 137
+          },
+          {
+           "p": 0.616,
+           "observed": 0.846,
            "n": 136
           },
           {
-           "p": 0.825,
+           "p": 0.728,
+           "observed": 0.939,
+           "n": 137
+          },
+          {
+           "p": 0.828,
            "observed": 0.977,
            "n": 136
           },
           {
-           "p": 0.903,
+           "p": 0.904,
            "observed": 0.992,
-           "n": 136
+           "n": 137
           },
           {
            "p": 0.968,
-           "observed": 0.972,
-           "n": 137
-          }
-         ]
-        },
-        "established/signal": {
-         "n": 1077,
-         "mean_p": 0.551,
-         "observed": 0.748,
-         "brier": 0.175,
-         "log_score": 0.6212
-        },
-        "new_or_small/signal": {
-         "n": 285,
-         "mean_p": 0.499,
-         "observed": 0.809,
-         "brier": 0.264,
-         "log_score": 0.7918
-        }
-       },
-       "180": {
-        "all": {
-         "n": 1362,
-         "mean_p": 0.615,
-         "observed": 0.779,
-         "brier": 0.1684,
-         "log_score": 0.5929,
-         "deciles": [
-          {
-           "p": 0.065,
-           "observed": 0.445,
-           "n": 136
-          },
-          {
-           "p": 0.266,
-           "observed": 0.449,
-           "n": 136
-          },
-          {
-           "p": 0.452,
-           "observed": 0.673,
-           "n": 136
-          },
-          {
-           "p": 0.549,
-           "observed": 0.701,
-           "n": 136
-          },
-          {
-           "p": 0.637,
-           "observed": 0.816,
-           "n": 137
-          },
-          {
-           "p": 0.716,
-           "observed": 0.874,
-           "n": 136
-          },
-          {
-           "p": 0.796,
-           "observed": 0.947,
-           "n": 136
-          },
-          {
-           "p": 0.863,
-           "observed": 0.968,
-           "n": 136
-          },
-          {
-           "p": 0.927,
-           "observed": 1.0,
-           "n": 136
-          },
-          {
-           "p": 0.978,
            "observed": 0.973,
            "n": 137
           }
          ]
         },
         "established/signal": {
-         "n": 1077,
-         "mean_p": 0.624,
-         "observed": 0.766,
-         "brier": 0.1548,
-         "log_score": 0.5677
+         "n": 1084,
+         "mean_p": 0.554,
+         "observed": 0.75,
+         "brier": 0.1749,
+         "log_score": 0.619
         },
         "new_or_small/signal": {
-         "n": 285,
-         "mean_p": 0.585,
-         "observed": 0.827,
-         "brier": 0.2181,
-         "log_score": 0.6853
+         "n": 282,
+         "mean_p": 0.497,
+         "observed": 0.807,
+         "brier": 0.2611,
+         "log_score": 0.791
         }
        },
-       "365": {
+       "180": {
         "all": {
-         "n": 1227,
-         "mean_p": 0.636,
-         "observed": 0.787,
-         "brier": 0.1637,
-         "log_score": 0.5913,
+         "n": 1366,
+         "mean_p": 0.618,
+         "observed": 0.78,
+         "brier": 0.1675,
+         "log_score": 0.5909,
          "deciles": [
           {
-           "p": 0.069,
-           "observed": 0.487,
-           "n": 122
+           "p": 0.064,
+           "observed": 0.445,
+           "n": 136
           },
           {
-           "p": 0.287,
-           "observed": 0.456,
-           "n": 123
+           "p": 0.269,
+           "observed": 0.446,
+           "n": 137
           },
           {
-           "p": 0.487,
-           "observed": 0.621,
-           "n": 123
+           "p": 0.456,
+           "observed": 0.672,
+           "n": 136
           },
           {
-           "p": 0.594,
-           "observed": 0.726,
-           "n": 122
+           "p": 0.551,
+           "observed": 0.72,
+           "n": 137
           },
           {
-           "p": 0.673,
-           "observed": 0.846,
-           "n": 123
+           "p": 0.64,
+           "observed": 0.816,
+           "n": 137
           },
           {
-           "p": 0.746,
-           "observed": 0.909,
-           "n": 123
+           "p": 0.719,
+           "observed": 0.867,
+           "n": 136
           },
           {
-           "p": 0.814,
-           "observed": 0.966,
-           "n": 122
-          },
-          {
-           "p": 0.87,
+           "p": 0.798,
            "observed": 0.947,
-           "n": 123
+           "n": 137
           },
           {
-           "p": 0.93,
+           "p": 0.865,
+           "observed": 0.969,
+           "n": 136
+          },
+          {
+           "p": 0.928,
            "observed": 1.0,
-           "n": 123
+           "n": 137
           },
           {
-           "p": 0.979,
-           "observed": 0.97,
-           "n": 123
+           "p": 0.977,
+           "observed": 0.973,
+           "n": 137
           }
          ]
         },
         "established/signal": {
-         "n": 972,
-         "mean_p": 0.642,
-         "observed": 0.774,
-         "brier": 0.1529,
-         "log_score": 0.574
+         "n": 1084,
+         "mean_p": 0.627,
+         "observed": 0.769,
+         "brier": 0.1547,
+         "log_score": 0.5657
         },
         "new_or_small/signal": {
-         "n": 255,
-         "mean_p": 0.612,
-         "observed": 0.839,
-         "brier": 0.2036,
-         "log_score": 0.6555
+         "n": 282,
+         "mean_p": 0.583,
+         "observed": 0.822,
+         "brier": 0.2155,
+         "log_score": 0.6849
+        }
+       },
+       "365": {
+        "all": {
+         "n": 1220,
+         "mean_p": 0.637,
+         "observed": 0.787,
+         "brier": 0.1636,
+         "log_score": 0.5919,
+         "deciles": [
+          {
+           "p": 0.068,
+           "observed": 0.487,
+           "n": 122
+          },
+          {
+           "p": 0.288,
+           "observed": 0.444,
+           "n": 122
+          },
+          {
+           "p": 0.489,
+           "observed": 0.643,
+           "n": 122
+          },
+          {
+           "p": 0.595,
+           "observed": 0.726,
+           "n": 122
+          },
+          {
+           "p": 0.675,
+           "observed": 0.827,
+           "n": 122
+          },
+          {
+           "p": 0.747,
+           "observed": 0.926,
+           "n": 122
+          },
+          {
+           "p": 0.815,
+           "observed": 0.948,
+           "n": 122
+          },
+          {
+           "p": 0.872,
+           "observed": 0.957,
+           "n": 122
+          },
+          {
+           "p": 0.932,
+           "observed": 1.0,
+           "n": 122
+          },
+          {
+           "p": 0.979,
+           "observed": 0.97,
+           "n": 122
+          }
+         ]
+        },
+        "established/signal": {
+         "n": 971,
+         "mean_p": 0.645,
+         "observed": 0.775,
+         "brier": 0.1535,
+         "log_score": 0.5743
+        },
+        "new_or_small/signal": {
+         "n": 249,
+         "mean_p": 0.609,
+         "observed": 0.835,
+         "brier": 0.2018,
+         "log_score": 0.6587
         }
        }
       }
@@ -9005,11 +9005,11 @@
      }
     },
     "short": {
-     "n": 1055,
+     "n": 1062,
      "opened": 3,
      "rate": 0.0033,
      "test": {
-      "n": 498,
+      "n": 489,
       "mean_p": 0.003,
       "observed": 0.0,
       "brier": 0.0,
@@ -9030,12 +9030,12 @@
     }
    },
    "population": {
-    "p_open_301d": {
-     "n": 2308,
-     "mean_p": 0.545,
-     "observed": 0.552,
-     "brier": 0.1061,
-     "log_score": 0.3329,
+    "p_open_297d": {
+     "n": 2307,
+     "mean_p": 0.548,
+     "observed": 0.555,
+     "brier": 0.1065,
+     "log_score": 0.334,
      "deciles": [
       {
        "p": 0.002,
@@ -9048,43 +9048,43 @@
        "n": 231
       },
       {
-       "p": 0.163,
-       "observed": 0.122,
+       "p": 0.178,
+       "observed": 0.135,
        "n": 231
       },
       {
-       "p": 0.525,
-       "observed": 0.458,
-       "n": 231
-      },
-      {
-       "p": 0.617,
-       "observed": 0.641,
-       "n": 231
-      },
-      {
-       "p": 0.709,
-       "observed": 0.731,
+       "p": 0.531,
+       "observed": 0.483,
        "n": 230
       },
       {
-       "p": 0.793,
-       "observed": 0.891,
+       "p": 0.622,
+       "observed": 0.621,
        "n": 231
       },
       {
-       "p": 0.864,
-       "observed": 0.881,
+       "p": 0.714,
+       "observed": 0.732,
        "n": 231
       },
       {
-       "p": 0.933,
-       "observed": 0.965,
+       "p": 0.797,
+       "observed": 0.899,
+       "n": 230
+      },
+      {
+       "p": 0.866,
+       "observed": 0.878,
+       "n": 231
+      },
+      {
+       "p": 0.935,
+       "observed": 0.969,
        "n": 231
       },
       {
        "p": 0.98,
-       "observed": 0.977,
+       "observed": 0.972,
        "n": 231
       }
      ]
@@ -9094,13 +9094,13 @@
  },
  "theatrical": {
   "counts": {
-   "confirmed": 674,
-   "candidate": 199,
+   "confirmed": 675,
+   "candidate": 198,
    "unlikely": 94,
    "token": 0,
    "ad_only": 22
   },
-  "candidates_with_intent": 89,
+  "candidates_with_intent": 88,
   "applicants_unlikely": 10,
   "rule": {
    "min_ratings": 20,
@@ -9112,10 +9112,10 @@
   "screening_measures": 5377
  },
  "signals": {
-  "new_signals": 1,
-  "changes": 8,
+  "new_signals": 5,
+  "changes": 3,
   "absent": 0,
   "records": 1053,
-  "runs": 872
+  "runs": 873
  }
 }
