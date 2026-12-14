@@ -2,6 +2,177 @@
  "schema": 1,
  "films": [
   {
+   "id": "r2605455",
+   "rcv_no": "2605455",
+   "title": "겨울날들",
+   "original_title": "Winter Days",
+   "applicant": "개인",
+   "stages": {
+    "rating": {
+     "date": "2026-12-10",
+     "grade": "15세이상관람가",
+     "rating_no": "2026-MF03479",
+     "runtime": "84분",
+     "country": "한국",
+     "kind": "국내영화"
+    },
+    "kobis": {
+     "movie_cd": "20258188",
+     "open_dt": "2026-12-30",
+     "status": "개봉예정",
+     "distributors": [
+      "시네마토그래프"
+     ],
+     "genres": [
+      "드라마"
+     ],
+     "nations": [
+      "한국"
+     ],
+     "grades": [
+      "15세이상관람가"
+     ],
+     "audit_nos": [
+      "2026-MF03479"
+     ]
+    },
+    "release_history": {
+     "kobis_cd": "20258188",
+     "open_dt": "2026-12-30",
+     "rereleases": []
+    },
+    "kobis_detail": {
+     "kobis_cd": "20258188",
+     "status": "개봉예정",
+     "grade": "15세이상관람가",
+     "runtime": 84,
+     "genres": [
+      "드라마"
+     ],
+     "formats": [
+      "2D 디지털"
+     ],
+     "companies": [
+      {
+       "role": "제작사",
+       "name": "파편화",
+       "code": "20241823"
+      },
+      {
+       "role": "배급사",
+       "name": "시네마토그래프 cinematograph",
+       "code": "20253681"
+      }
+     ],
+     "modified": "2026-12-13 16:10:49",
+     "poster": "https://www.kobis.or.kr/common/mast/movie/2026/12/d7939ec035534872aea77a5ee5226c45.jpg",
+     "synopsis": "겨울날, 민우는 고향인 농촌을 떠나 도시로 이주한다. 그리고 수많은 사람들이 각자의 자리에서 저마다의 하루를 살아간다."
+    },
+    "schedule": {
+     "movie_cd": "20258188",
+     "date": "2026-12-30",
+     "month": "2026-12",
+     "poster": "https://www.kobis.or.kr/common/mast/movie/2026/12/thumb_x192/thn_d7939ec035534872aea77a5ee5226c45.jpg",
+     "genres": [
+      "드라마"
+     ]
+    },
+    "ors_ad": {
+     "first_date": "",
+     "last_date": "",
+     "kinds": [
+      "poster"
+     ],
+     "count": 3,
+     "dates": [],
+     "rcv_nos": [
+      "2614725",
+      "2614726",
+      "2614727"
+     ],
+     "applicants": [
+      "시네마토그래프"
+     ],
+     "open": {
+      "2614725": "신청완료",
+      "2614726": "신청완료",
+      "2614727": "신청완료"
+     },
+     "filings": {
+      "2614725": {
+       "check_date": "",
+       "progress": "신청완료",
+       "media": "영화광고선전물"
+      },
+      "2614726": {
+       "check_date": "",
+       "progress": "신청완료",
+       "media": "영화광고선전물"
+      },
+      "2614727": {
+       "check_date": "",
+       "progress": "신청완료",
+       "media": "영화광고선전물"
+      }
+     }
+    }
+   },
+   "first_seen": {
+    "rating": "2026-12-11",
+    "kobis": "2026-12-07",
+    "ors_ad": "2026-12-14T14:27:40+09:00"
+   },
+   "last_seen": "2026-12-14",
+   "tags": [],
+   "release": {
+    "date": "2026-12-30",
+    "precision": "day",
+    "basis": "kobis",
+    "sources": {
+     "kobis": "2026-12-30",
+     "schedule": "2026-12-30"
+    },
+    "commitment": {
+     "q": 0.4174,
+     "r": {
+      "3": 0.9572,
+      "week": 0.9572,
+      "month": 0.9572
+     },
+     "n": 493,
+     "provisional": false
+    },
+    "p_open": 0.4174,
+    "p_open_real": 0.417,
+    "signal_state": "day_announced",
+    "display": {
+     "tier": "estimate",
+     "text_date": "2026-12-30",
+     "p_open": 0.4174,
+     "basis_state": "day_announced",
+     "validated": false,
+     "target": "any",
+     "date_tier": "confirmed"
+    }
+   },
+   "theatrical": {
+    "class": "confirmed",
+    "evidence": [
+     "kobis_open",
+     "schedule"
+    ],
+    "p_open": 0.4174,
+    "p_open_real": 0.417,
+    "intent": [
+     "ors_ad"
+    ]
+   },
+   "absorbed": [
+    "k20258188"
+   ],
+   "poster": "data/posters/0e11385947aa835d.webp"
+  },
+  {
    "id": "k20264716",
    "rcv_no": "",
    "stages": {
@@ -426,7 +597,7 @@
      "filings": {
       "2614483": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국내영화예고편"
       }
      }
@@ -598,12 +769,12 @@
      "filings": {
       "2614452": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614453": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -771,7 +942,7 @@
      "filings": {
       "2614377": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -1088,7 +1259,7 @@
      "filings": {
       "2614261": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       }
      }
@@ -2315,134 +2486,6 @@
    }
   },
   {
-   "id": "r2605455",
-   "rcv_no": "2605455",
-   "title": "겨울날들",
-   "original_title": "Winter Days",
-   "applicant": "개인",
-   "stages": {
-    "rating": {
-     "date": "2026-12-10",
-     "grade": "15세이상관람가",
-     "rating_no": "2026-MF03479",
-     "runtime": "84분",
-     "country": "한국",
-     "kind": "국내영화"
-    },
-    "kobis": {
-     "movie_cd": "20258188",
-     "open_dt": "2026-12-30",
-     "status": "개봉예정",
-     "distributors": [
-      "시네마토그래프"
-     ],
-     "genres": [
-      "드라마"
-     ],
-     "nations": [
-      "한국"
-     ],
-     "grades": [
-      "15세이상관람가"
-     ],
-     "audit_nos": [
-      "2026-MF03479"
-     ]
-    },
-    "release_history": {
-     "kobis_cd": "20258188",
-     "open_dt": "2026-12-30",
-     "rereleases": []
-    },
-    "kobis_detail": {
-     "kobis_cd": "20258188",
-     "status": "개봉예정",
-     "grade": "15세이상관람가",
-     "runtime": 84,
-     "genres": [
-      "드라마"
-     ],
-     "formats": [
-      "2D 디지털"
-     ],
-     "companies": [
-      {
-       "role": "제작사",
-       "name": "파편화",
-       "code": "20241823"
-      },
-      {
-       "role": "배급사",
-       "name": "시네마토그래프 cinematograph",
-       "code": "20253681"
-      }
-     ],
-     "modified": "2026-12-13 16:10:49",
-     "poster": "https://www.kobis.or.kr/common/mast/movie/2026/12/d7939ec035534872aea77a5ee5226c45.jpg",
-     "synopsis": "겨울날, 민우는 고향인 농촌을 떠나 도시로 이주한다. 그리고 수많은 사람들이 각자의 자리에서 저마다의 하루를 살아간다."
-    },
-    "schedule": {
-     "movie_cd": "20258188",
-     "date": "2026-12-30",
-     "month": "2026-12",
-     "poster": "https://www.kobis.or.kr/common/mast/movie/2026/12/thumb_x192/thn_d7939ec035534872aea77a5ee5226c45.jpg",
-     "genres": [
-      "드라마"
-     ]
-    }
-   },
-   "first_seen": {
-    "rating": "2026-12-11",
-    "kobis": "2026-12-07"
-   },
-   "last_seen": "2026-12-14",
-   "tags": [],
-   "release": {
-    "date": "2026-12-30",
-    "precision": "day",
-    "basis": "kobis",
-    "sources": {
-     "kobis": "2026-12-30",
-     "schedule": "2026-12-30"
-    },
-    "commitment": {
-     "q": 0.4174,
-     "r": {
-      "3": 0.9572,
-      "week": 0.9572,
-      "month": 0.9572
-     },
-     "n": 493,
-     "provisional": false
-    },
-    "p_open": 0.4174,
-    "p_open_real": 0.417,
-    "signal_state": "day_announced",
-    "display": {
-     "tier": "estimate",
-     "text_date": "2026-12-30",
-     "p_open": 0.4174,
-     "basis_state": "day_announced",
-     "validated": false,
-     "target": "any",
-     "date_tier": "confirmed"
-    }
-   },
-   "theatrical": {
-    "class": "confirmed",
-    "evidence": [
-     "kobis_open",
-     "schedule"
-    ],
-    "p_open": 0.4174,
-    "p_open_real": 0.417
-   },
-   "absorbed": [
-    "k20258188"
-   ],
-   "poster": "data/posters/0e11385947aa835d.webp"
-  },
-  {
    "id": "pd04728729f0b",
    "rcv_no": "",
    "title": "수퍼 소닉4",
@@ -2507,12 +2550,12 @@
       },
       "2614264": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614459": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -2885,15 +2928,15 @@
     },
     "booking": {
      "movie_cd": "20000067",
-     "rank": 16,
+     "rank": 17,
      "rate": 0.1,
-     "presale_audience": 1209,
-     "presale_sales": 11837900,
+     "presale_audience": 1212,
+     "presale_sales": 11870900,
      "total_audience": 260336,
      "total_sales": 2280987087,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -3392,7 +3435,7 @@
     },
     "booking": {
      "movie_cd": "20246331",
-     "rank": 175,
+     "rank": 174,
      "rate": 0.0,
      "presale_audience": 19,
      "presale_sales": 97000,
@@ -3400,7 +3443,7 @@
      "total_sales": 1691000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -3869,7 +3912,7 @@
      "release_month": "2027-01",
      "first_release_date": "",
      "rerelease": false,
-     "grade": "등급미정",
+     "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001997/30001997_320.jpg",
      "booking_rate": 0.0,
      "booking_rank": null,
@@ -4456,15 +4499,15 @@
     },
     "booking": {
      "movie_cd": "20080603",
-     "rank": 170,
+     "rank": 167,
      "rate": 0.0,
-     "presale_audience": 22,
-     "presale_sales": 205000,
+     "presale_audience": 24,
+     "presale_sales": 223000,
      "total_audience": 17529,
      "total_sales": 127637168,
      "open_dt": "2019-08-22",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "promo": {
      "first_date": "2026-12-10",
@@ -6002,7 +6045,7 @@
       },
       "2614299": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -7214,22 +7257,22 @@
       },
       "2614357": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614361": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614363": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614364": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       }
      }
@@ -7717,15 +7760,15 @@
     },
     "booking": {
      "movie_cd": "20269582",
-     "rank": 152,
+     "rank": 148,
      "rate": 0.0,
-     "presale_audience": 36,
-     "presale_sales": 425600,
+     "presale_audience": 38,
+     "presale_sales": 453600,
      "total_audience": 0,
      "total_sales": 0,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -7743,22 +7786,22 @@
      "cgv": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -7771,8 +7814,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -7866,15 +7909,15 @@
     },
     "booking": {
      "movie_cd": "20156759",
-     "rank": 99,
+     "rank": 93,
      "rate": 0.0,
-     "presale_audience": 98,
-     "presale_sales": 1102300,
+     "presale_audience": 105,
+     "presale_sales": 1187300,
      "total_audience": 4179,
      "total_sales": 32865500,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -7892,8 +7935,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -7907,22 +7950,22 @@
      "cgv": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -7984,15 +8027,15 @@
     },
     "booking": {
      "movie_cd": "20169305",
-     "rank": 138,
+     "rank": 137,
      "rate": 0.0,
-     "presale_audience": 53,
-     "presale_sales": 1007000,
+     "presale_audience": 54,
+     "presale_sales": 1026000,
      "total_audience": 4774,
      "total_sales": 73449800,
      "open_dt": "2021-12-09",
      "rerelease_dt": "2026-12-23",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "cgv": {
      "movie_no": "85442",
@@ -8057,8 +8100,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -8075,22 +8118,22 @@
      "cgv": "2026-12-23"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -8184,15 +8227,15 @@
     },
     "booking": {
      "movie_cd": "20176070",
-     "rank": 95,
+     "rank": 85,
      "rate": 0.0,
-     "presale_audience": 104,
-     "presale_sales": 1205500,
+     "presale_audience": 113,
+     "presale_sales": 1315000,
      "total_audience": 110843,
      "total_sales": 931626400,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -8210,8 +8253,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -8225,22 +8268,22 @@
      "cgv": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -8334,15 +8377,15 @@
     },
     "booking": {
      "movie_cd": "20147387",
-     "rank": 146,
+     "rank": 144,
      "rate": 0.0,
-     "presale_audience": 42,
-     "presale_sales": 475200,
+     "presale_audience": 45,
+     "presale_sales": 516200,
      "total_audience": 889,
      "total_sales": 6216000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -8360,8 +8403,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -8375,22 +8418,22 @@
      "cgv": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -8477,15 +8520,15 @@
     },
     "booking": {
      "movie_cd": "20269558",
-     "rank": 92,
+     "rank": 88,
      "rate": 0.0,
-     "presale_audience": 106,
-     "presale_sales": 1524600,
+     "presale_audience": 108,
+     "presale_sales": 1545600,
      "total_audience": 0,
      "total_sales": 0,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -8503,22 +8546,22 @@
      "cgv": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -8531,8 +8574,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -8618,15 +8661,15 @@
     },
     "booking": {
      "movie_cd": "20269581",
-     "rank": 125,
+     "rank": 115,
      "rate": 0.0,
-     "presale_audience": 68,
-     "presale_sales": 747500,
+     "presale_audience": 73,
+     "presale_sales": 803100,
      "total_audience": 0,
      "total_sales": 0,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -8644,22 +8687,22 @@
      "cgv": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -8672,8 +8715,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -9833,7 +9876,7 @@
     },
     "booking": {
      "movie_cd": "20215830",
-     "rank": 23,
+     "rank": 22,
      "rate": 0.0,
      "presale_audience": 780,
      "presale_sales": 7020000,
@@ -9841,7 +9884,7 @@
      "total_sales": 0,
      "open_dt": "2027-01-13",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -9869,22 +9912,22 @@
      "schedule": "2027-01-13"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2027-W02",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -9901,8 +9944,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -10132,15 +10175,15 @@
     },
     "booking": {
      "movie_cd": "20267848",
-     "rank": 25,
-     "rate": 0.0,
-     "presale_audience": 682,
-     "presale_sales": 5749500,
+     "rank": 10,
+     "rate": 0.1,
+     "presale_audience": 2411,
+     "presale_sales": 14791100,
      "total_audience": 63419,
      "total_sales": 541862650,
      "open_dt": "2026-12-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-13",
@@ -10577,37 +10620,37 @@
       },
       "2614476": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614477": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614478": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614479": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614480": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614481": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614482": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -10786,15 +10829,15 @@
     },
     "booking": {
      "movie_cd": "20090284",
-     "rank": 146,
+     "rank": 153,
      "rate": 0.0,
-     "presale_audience": 42,
-     "presale_sales": 521600,
+     "presale_audience": 34,
+     "presale_sales": 406600,
      "total_audience": 433340,
      "total_sales": 3510599200,
      "open_dt": "2009-05-21",
      "rerelease_dt": "2025-10-22",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -11178,15 +11221,15 @@
     },
     "booking": {
      "movie_cd": "20208901",
-     "rank": 115,
+     "rank": 116,
      "rate": 0.0,
-     "presale_audience": 74,
-     "presale_sales": 802800,
+     "presale_audience": 72,
+     "presale_sales": 771800,
      "total_audience": 195,
      "total_sales": 1731300,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "cgv": {
      "movie_no": "30002007",
@@ -11508,8 +11551,7 @@
       "주식회사 유피케이"
      ],
      "open": {
-      "2614322": "진행중",
-      "2614694": "신청완료"
+      "2614322": "진행중"
      },
      "filings": {
       "2606080": {
@@ -11679,7 +11721,7 @@
       },
       "2614322": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614694": {
@@ -11854,7 +11896,7 @@
     },
     "booking": {
      "movie_cd": "20268860",
-     "rank": 80,
+     "rank": 79,
      "rate": 0.0,
      "presale_audience": 124,
      "presale_sales": 1116000,
@@ -11862,7 +11904,7 @@
      "total_sales": 0,
      "open_dt": "2027-01-21",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -11891,22 +11933,22 @@
      "schedule": "2027-01-21"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2027-W03",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -11923,8 +11965,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -12104,7 +12146,7 @@
     },
     "booking": {
      "movie_cd": "20256308",
-     "rank": 81,
+     "rank": 82,
      "rate": 0.0,
      "presale_audience": 123,
      "presale_sales": 1476000,
@@ -12112,7 +12154,7 @@
      "total_sales": 9028605800,
      "open_dt": "2026-09-16",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "ors_ad": {
      "first_date": "2026-12-08",
@@ -12348,27 +12390,27 @@
       },
       "2614407": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614410": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614434": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614516": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614517": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614518": {
@@ -12378,7 +12420,7 @@
       },
       "2614519": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -12873,12 +12915,12 @@
       },
       "2614458": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614460": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -14527,7 +14569,7 @@
     },
     "booking": {
      "movie_cd": "20252402",
-     "rank": 264,
+     "rank": 265,
      "rate": 0.0,
      "presale_audience": 1,
      "presale_sales": 14000,
@@ -14535,7 +14577,7 @@
      "total_sales": 62737969260,
      "open_dt": "2026-05-21",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -14874,17 +14916,17 @@
       },
       "2614176": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614177": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614178": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -14975,15 +15017,15 @@
     },
     "booking": {
      "movie_cd": "20258714",
-     "rank": 76,
+     "rank": 73,
      "rate": 0.0,
-     "presale_audience": 131,
-     "presale_sales": 1965000,
+     "presale_audience": 132,
+     "presale_sales": 1980000,
      "total_audience": 0,
      "total_sales": 0,
      "open_dt": "2026-12-30",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -15009,8 +15051,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.898,
+    "p_open": 0.9023,
+    "p_open_real": 0.897,
     "intent": [
      "ors_ad",
      "promo"
@@ -15027,22 +15069,22 @@
      "schedule": "2026-12-30"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.898,
+    "p_open": 0.9023,
+    "p_open_real": 0.897,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W53",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -15133,13 +15175,13 @@
      "movie_cd": "20198676",
      "rank": 105,
      "rate": 0.0,
-     "presale_audience": 93,
-     "presale_sales": 1001900,
+     "presale_audience": 91,
+     "presale_sales": 973700,
      "total_audience": 164791,
      "total_sales": 1390567436,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -15295,13 +15337,13 @@
      "movie_cd": "20181792",
      "rank": 46,
      "rate": 0.0,
-     "presale_audience": 236,
-     "presale_sales": 2659050,
+     "presale_audience": 234,
+     "presale_sales": 2636750,
      "total_audience": 7555,
      "total_sales": 66039400,
      "open_dt": "2018-03-15",
      "rerelease_dt": "2026-12-09",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "promo": {
      "first_date": "2026-12-04",
@@ -15457,7 +15499,7 @@
       },
       "2614311": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -15590,15 +15632,15 @@
     },
     "booking": {
      "movie_cd": "20170247",
-     "rank": 172,
+     "rank": 178,
      "rate": 0.0,
-     "presale_audience": 21,
-     "presale_sales": 210500,
+     "presale_audience": 18,
+     "presale_sales": 171500,
      "total_audience": 4165,
      "total_sales": 31386200,
      "open_dt": "2017-08-30",
      "rerelease_dt": "2026-12-09",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -15746,7 +15788,7 @@
      "total_sales": 860233016,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "megabox": {
      "movie_nos": [
@@ -15786,8 +15828,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -15802,22 +15844,22 @@
      "cgv": "2025-10-27"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -16045,7 +16087,7 @@
       },
       "2614404": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -16513,12 +16555,12 @@
       },
       "2614401": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614402": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -16924,7 +16966,7 @@
     },
     "booking": {
      "movie_cd": "20265383",
-     "rank": 134,
+     "rank": 133,
      "rate": 0.0,
      "presale_audience": 58,
      "presale_sales": 429000,
@@ -16932,7 +16974,7 @@
      "total_sales": 53597800,
      "open_dt": "2026-10-21",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "ors_ad": {
      "first_date": "2026-12-03",
@@ -18940,17 +18982,17 @@
       },
       "2614158": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614159": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614161": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614162": {
@@ -18990,192 +19032,192 @@
       },
       "2614169": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614185": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614186": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614188": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614190": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614191": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614192": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614193": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614194": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614195": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614196": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614197": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614199": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614200": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614201": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614202": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614203": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614204": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614206": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614207": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614208": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614211": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614212": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614213": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614215": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614216": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614217": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614218": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614219": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614220": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614221": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614222": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614223": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614231": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614270": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614271": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614272": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614273": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614274": {
@@ -19185,37 +19227,37 @@
       },
       "2614275": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614276": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614277": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614278": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614279": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614280": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614281": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614282": {
@@ -19225,7 +19267,7 @@
       },
       "2614283": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614682": {
@@ -19405,7 +19447,7 @@
     },
     "booking": {
      "movie_cd": "20268761",
-     "rank": 14,
+     "rank": 15,
      "rate": 0.1,
      "presale_audience": 1297,
      "presale_sales": 11673000,
@@ -19413,7 +19455,7 @@
      "total_sales": 0,
      "open_dt": "2027-01-06",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -19440,22 +19482,22 @@
      "schedule": "2027-01-06"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.829,
+    "p_open": 0.9023,
+    "p_open_real": 0.828,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2027-W01",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -19472,8 +19514,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.829,
+    "p_open": 0.9023,
+    "p_open_real": 0.828,
     "intent": [
      "ors_ad",
      "promo"
@@ -19722,15 +19764,15 @@
     },
     "booking": {
      "movie_cd": "20070157",
-     "rank": 96,
+     "rank": 105,
      "rate": 0.0,
-     "presale_audience": 102,
-     "presale_sales": 970700,
+     "presale_audience": 91,
+     "presale_sales": 871600,
      "total_audience": 21351,
      "total_sales": 172323900,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -20584,13 +20626,13 @@
      "movie_cd": "20268911",
      "rank": 36,
      "rate": 0.0,
-     "presale_audience": 364,
-     "presale_sales": 4265000,
+     "presale_audience": 369,
+     "presale_sales": 4317800,
      "total_audience": 150,
      "total_sales": 1500000,
      "open_dt": "2026-12-16",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -20619,22 +20661,22 @@
      "schedule": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -20650,8 +20692,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -22305,32 +22347,32 @@
       },
       "2614563": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614564": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614565": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614566": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614567": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614568": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -22353,7 +22395,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25285_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 28.28,
+     "booking_rate": 28.16,
      "genre": "액션",
      "kobis_open_dt": "2026-12-16",
      "runs": [
@@ -22416,13 +22458,13 @@
      "movie_cd": "20250808",
      "rank": 1,
      "rate": 74.7,
-     "presale_audience": 1294621,
-     "presale_sales": 14604780760,
+     "presale_audience": 1305382,
+     "presale_sales": 14721410300,
      "total_audience": 0,
      "total_sales": 0,
      "open_dt": "2026-12-16",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "rating": {
      "date": "2026-12-02",
@@ -22461,22 +22503,22 @@
      "schedule": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.859,
+    "p_open": 0.9023,
+    "p_open_real": 0.858,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -22493,8 +22535,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.859,
+    "p_open": 0.9023,
+    "p_open_real": 0.858,
     "intent": [
      "ors_ad",
      "promo"
@@ -24088,13 +24130,13 @@
      "movie_cd": "20268451",
      "rank": 6,
      "rate": 0.2,
-     "presale_audience": 3897,
-     "presale_sales": 40330510,
-     "total_audience": 49201,
-     "total_sales": 515510770,
+     "presale_audience": 3945,
+     "presale_sales": 40907310,
+     "total_audience": 49199,
+     "total_sales": 515490770,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-13",
@@ -25300,15 +25342,15 @@
     },
     "booking": {
      "movie_cd": "20268569",
-     "rank": 138,
+     "rank": 142,
      "rate": 0.0,
-     "presale_audience": 53,
-     "presale_sales": 444000,
+     "presale_audience": 48,
+     "presale_sales": 380000,
      "total_audience": 6601,
      "total_sales": 53334400,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "megabox": {
      "movie_nos": [
@@ -25515,13 +25557,13 @@
      "movie_cd": "20196101",
      "rank": 55,
      "rate": 0.0,
-     "presale_audience": 177,
-     "presale_sales": 1133000,
+     "presale_audience": 178,
+     "presale_sales": 1142000,
      "total_audience": 72,
      "total_sales": 487000,
      "open_dt": "2027-01-13",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -25542,22 +25584,22 @@
      "schedule": "2027-01-13"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.637,
+    "p_open": 0.9023,
+    "p_open_real": 0.636,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2027-W02",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -25571,8 +25613,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.637,
+    "p_open": 0.9023,
+    "p_open_real": 0.636,
     "intent": [
      "ors_ad",
      "promo"
@@ -25732,15 +25774,15 @@
     },
     "booking": {
      "movie_cd": "20070670",
-     "rank": 56,
+     "rank": 53,
      "rate": 0.0,
-     "presale_audience": 175,
-     "presale_sales": 1770300,
+     "presale_audience": 181,
+     "presale_sales": 1835800,
      "total_audience": 26574,
      "total_sales": 231814910,
      "open_dt": "2024-12-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "lotte": {
      "movie_code": "25320",
@@ -26281,15 +26323,15 @@
     },
     "booking": {
      "movie_cd": "20234114",
-     "rank": 42,
+     "rank": 41,
      "rate": 0.0,
-     "presale_audience": 322,
-     "presale_sales": 3344800,
+     "presale_audience": 318,
+     "presale_sales": 3297300,
      "total_audience": 574521,
      "total_sales": 5664435937,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -26364,15 +26406,15 @@
     },
     "booking": {
      "movie_cd": "20090340",
-     "rank": 117,
+     "rank": 129,
      "rate": 0.0,
-     "presale_audience": 72,
-     "presale_sales": 673800,
+     "presale_audience": 62,
+     "presale_sales": 587100,
      "total_audience": 45305,
      "total_sales": 354468400,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -26449,13 +26491,13 @@
      "movie_cd": "20186121",
      "rank": 75,
      "rate": 0.0,
-     "presale_audience": 133,
-     "presale_sales": 1284700,
+     "presale_audience": 131,
+     "presale_sales": 1262900,
      "total_audience": 177565,
      "total_sales": 1469575301,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -26621,15 +26663,15 @@
     },
     "booking": {
      "movie_cd": "20133704",
-     "rank": 72,
+     "rank": 79,
      "rate": 0.0,
-     "presale_audience": 136,
-     "presale_sales": 1296100,
+     "presale_audience": 124,
+     "presale_sales": 1187300,
      "total_audience": 129827,
      "total_sales": 991394862,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -27311,15 +27353,15 @@
     },
     "booking": {
      "movie_cd": "20268588",
-     "rank": 12,
+     "rank": 13,
      "rate": 0.1,
-     "presale_audience": 1708,
-     "presale_sales": 22157500,
+     "presale_audience": 1719,
+     "presale_sales": 22296500,
      "total_audience": 727,
      "total_sales": 8876000,
      "open_dt": "2026-12-23",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -27343,22 +27385,22 @@
      "schedule": "2026-12-23"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.809,
+    "p_open": 0.9023,
+    "p_open_real": 0.808,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -27374,8 +27416,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.809,
+    "p_open": 0.9023,
+    "p_open_real": 0.808,
     "intent": [
      "ors_ad"
     ]
@@ -27857,7 +27899,7 @@
       },
       "2614449": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -28022,7 +28064,7 @@
     },
     "booking": {
      "movie_cd": "20267725",
-     "rank": 8,
+     "rank": 7,
      "rate": 0.2,
      "presale_audience": 2783,
      "presale_sales": 25047000,
@@ -28030,7 +28072,7 @@
      "total_sales": 0,
      "open_dt": "2026-12-30",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -28058,22 +28100,22 @@
      "schedule": "2026-12-30"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W53",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -28090,8 +28132,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -28588,15 +28630,15 @@
     },
     "booking": {
      "movie_cd": "19828094",
-     "rank": 145,
+     "rank": 155,
      "rate": 0.0,
-     "presale_audience": 43,
-     "presale_sales": 459700,
+     "presale_audience": 33,
+     "presale_sales": 348700,
      "total_audience": 486,
      "total_sales": 4152400,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -28719,15 +28761,15 @@
     },
     "booking": {
      "movie_cd": "20148179",
-     "rank": 71,
+     "rank": 91,
      "rate": 0.0,
-     "presale_audience": 138,
-     "presale_sales": 1479000,
+     "presale_audience": 106,
+     "presale_sales": 1167500,
      "total_audience": 824,
      "total_sales": 6833300,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -28858,15 +28900,15 @@
     },
     "booking": {
      "movie_cd": "20208886",
-     "rank": 84,
+     "rank": 77,
      "rate": 0.0,
-     "presale_audience": 120,
-     "presale_sales": 1304300,
+     "presale_audience": 127,
+     "presale_sales": 1376300,
      "total_audience": 611,
      "total_sales": 5536300,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -28991,15 +29033,15 @@
     },
     "booking": {
      "movie_cd": "19768089",
-     "rank": 128,
+     "rank": 129,
      "rate": 0.0,
-     "presale_audience": 65,
-     "presale_sales": 682300,
+     "presale_audience": 62,
+     "presale_sales": 645400,
      "total_audience": 524,
      "total_sales": 4136600,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -30135,7 +30177,7 @@
      "total_sales": 0,
      "open_dt": "2026-12-24",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -30165,22 +30207,22 @@
      "schedule": "2026-12-24"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -30197,8 +30239,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -30519,7 +30561,7 @@
      "total_sales": 0,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -30538,8 +30580,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -30554,22 +30596,22 @@
      "schedule": "2026-12-17"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -30770,15 +30812,15 @@
     },
     "booking": {
      "movie_cd": "20191585",
-     "rank": 51,
+     "rank": 56,
      "rate": 0.0,
-     "presale_audience": 188,
-     "presale_sales": 1684800,
+     "presale_audience": 177,
+     "presale_sales": 1570800,
      "total_audience": 2374,
      "total_sales": 22868050,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "lotte": {
      "movie_code": "18601",
@@ -31079,15 +31121,15 @@
     },
     "booking": {
      "movie_cd": "20261782",
-     "rank": 20,
-     "rate": 0.1,
-     "presale_audience": 922,
-     "presale_sales": 11071500,
+     "rank": 21,
+     "rate": 0.0,
+     "presale_audience": 821,
+     "presale_sales": 9665700,
      "total_audience": 2933850,
      "total_sales": 33334948950,
      "open_dt": "2026-03-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "cgv": {
      "movie_no": "30000994",
@@ -31571,15 +31613,15 @@
     },
     "booking": {
      "movie_cd": "20265201",
-     "rank": 30,
+     "rank": 29,
      "rate": 0.0,
-     "presale_audience": 491,
-     "presale_sales": 5155600,
+     "presale_audience": 526,
+     "presale_sales": 5495100,
      "total_audience": 737,
      "total_sales": 6834000,
      "open_dt": "2026-12-16",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -31610,22 +31652,22 @@
      "schedule": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -31642,8 +31684,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -31769,15 +31811,15 @@
     },
     "booking": {
      "movie_cd": "19960177",
-     "rank": 119,
+     "rank": 116,
      "rate": 0.0,
-     "presale_audience": 71,
-     "presale_sales": 464000,
+     "presale_audience": 72,
+     "presale_sales": 469000,
      "total_audience": 266,
      "total_sales": 1697000,
      "open_dt": "1996-05-24",
      "rerelease_dt": "2026-12-30",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -31801,22 +31843,22 @@
      "cgv": "2026-12-30"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.858,
+    "p_open": 0.9023,
+    "p_open_real": 0.857,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W53",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -31829,8 +31871,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.858,
+    "p_open": 0.9023,
+    "p_open_real": 0.857,
     "intent": [
      "ors_ad",
      "promo"
@@ -32041,7 +32083,7 @@
      "total_sales": 4899000,
      "open_dt": "2026-12-23",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -32065,22 +32107,22 @@
      "schedule": "2026-12-23"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -32095,8 +32137,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -32238,15 +32280,15 @@
     },
     "booking": {
      "movie_cd": "20268502",
-     "rank": 26,
+     "rank": 30,
      "rate": 0.0,
-     "presale_audience": 553,
-     "presale_sales": 9775000,
+     "presale_audience": 503,
+     "presale_sales": 8836000,
      "total_audience": 5703,
      "total_sales": 98610000,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -32400,12 +32442,12 @@
       },
       "2614302": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       },
       "2614303": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       }
      }
@@ -32824,15 +32866,15 @@
     },
     "booking": {
      "movie_cd": "20269027",
-     "rank": 154,
+     "rank": 155,
      "rate": 0.0,
-     "presale_audience": 35,
-     "presale_sales": 370300,
+     "presale_audience": 33,
+     "presale_sales": 348100,
      "total_audience": 2049,
      "total_sales": 22014050,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "ors_ad": {
      "first_date": "2026-11-30",
@@ -33208,14 +33250,14 @@
     "booking": {
      "movie_cd": "20269088",
      "rank": 9,
-     "rate": 0.2,
-     "presale_audience": 2677,
-     "presale_sales": 51041500,
+     "rate": 0.1,
+     "presale_audience": 2428,
+     "presale_sales": 45846500,
      "total_audience": 45357,
      "total_sales": 842226000,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "cgv": {
      "movie_no": "30001992",
@@ -33535,7 +33577,7 @@
      "total_sales": 5585000,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -34144,82 +34186,82 @@
       },
       "2614338": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614340": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614342": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614343": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614344": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614345": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614346": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614424": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614425": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614426": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614427": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614428": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614429": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614430": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614431": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614432": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -34615,7 +34657,7 @@
       "poster",
       "trailer"
      ],
-     "count": 9,
+     "count": 10,
      "dates": [
       "2026-11-20",
       "2026-11-23",
@@ -34631,13 +34673,16 @@
       "2610959",
       "2610960",
       "2612006",
-      "2612007"
+      "2612007",
+      "2614720"
      ],
      "applicants": [
       "(주)콘텐츠판다",
       "주식회사 프리엠컴퍼니"
      ],
-     "open": {},
+     "open": {
+      "2614720": "신청완료"
+     },
      "filings": {
       "2609476": {
        "check_date": "1795359600000",
@@ -34682,6 +34727,11 @@
       "2612007": {
        "check_date": "1796223600000",
        "progress": "등급분류번호생성",
+       "media": "영화광고선전물"
+      },
+      "2614720": {
+       "check_date": "",
+       "progress": "신청완료",
        "media": "영화광고선전물"
       }
      }
@@ -34856,15 +34906,15 @@
     },
     "booking": {
      "movie_cd": "20030404",
-     "rank": 113,
+     "rank": 111,
      "rate": 0.0,
-     "presale_audience": 84,
-     "presale_sales": 923000,
+     "presale_audience": 86,
+     "presale_sales": 949000,
      "total_audience": 328879,
      "total_sales": 2340114058,
      "open_dt": "2013-12-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -34888,8 +34938,8 @@
      "cgv",
      "booking"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -34917,22 +34967,22 @@
      "cgv": "2026-12-23"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -35001,47 +35051,47 @@
       },
       "2614462": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614463": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614464": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614465": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614466": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614467": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614468": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614469": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614532": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "국외영화예고편"
       }
      }
@@ -35355,15 +35405,15 @@
     },
     "booking": {
      "movie_cd": "20081003",
-     "rank": 124,
+     "rank": 123,
      "rate": 0.0,
-     "presale_audience": 69,
-     "presale_sales": 802300,
+     "presale_audience": 70,
+     "presale_sales": 804300,
      "total_audience": 2212657,
      "total_sales": 14909600300,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "cgv": {
      "movie_no": "38622",
@@ -36232,15 +36282,15 @@
     },
     "booking": {
      "movie_cd": "20268768",
-     "rank": 70,
+     "rank": 68,
      "rate": 0.0,
-     "presale_audience": 140,
-     "presale_sales": 1772600,
+     "presale_audience": 147,
+     "presale_sales": 1856600,
      "total_audience": 10066,
      "total_sales": 111001000,
      "open_dt": "2026-12-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -37950,15 +38000,15 @@
     },
     "booking": {
      "movie_cd": "20265720",
-     "rank": 64,
+     "rank": 65,
      "rate": 0.0,
-     "presale_audience": 157,
-     "presale_sales": 1659000,
+     "presale_audience": 150,
+     "presale_sales": 1604000,
      "total_audience": 2890,
      "total_sales": 26832700,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "lotte": {
      "movie_code": "25338",
@@ -38665,15 +38715,15 @@
     },
     "booking": {
      "movie_cd": "20228313",
-     "rank": 7,
+     "rank": 8,
      "rate": 0.2,
-     "presale_audience": 2909,
-     "presale_sales": 29783400,
+     "presale_audience": 2742,
+     "presale_sales": 27993700,
      "total_audience": 1322990,
      "total_sales": 13337862679,
      "open_dt": "2026-01-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-13",
@@ -39939,15 +39989,15 @@
     },
     "booking": {
      "movie_cd": "20258001",
-     "rank": 88,
+     "rank": 96,
      "rate": 0.0,
-     "presale_audience": 109,
-     "presale_sales": 1962000,
+     "presale_audience": 101,
+     "presale_sales": 1818000,
      "total_audience": 25118,
      "total_sales": 670913000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -40766,22 +40816,22 @@
       },
       "2614365": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614366": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614367": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614369": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614370": {
@@ -40791,7 +40841,7 @@
       },
       "2614371": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -42097,13 +42147,13 @@
      "movie_cd": "20236295",
      "rank": 19,
      "rate": 0.1,
-     "presale_audience": 936,
-     "presale_sales": 12506730,
+     "presale_audience": 941,
+     "presale_sales": 12546620,
      "total_audience": 2031537,
      "total_sales": 23845443379,
      "open_dt": "2024-02-28",
      "rerelease_dt": "2026-12-09",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-09",
@@ -42410,7 +42460,7 @@
     },
     "booking": {
      "movie_cd": "20267487",
-     "rank": 239,
+     "rank": 240,
      "rate": 0.0,
      "presale_audience": 3,
      "presale_sales": 15000,
@@ -42418,7 +42468,7 @@
      "total_sales": 2042000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -42768,7 +42818,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25230_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.08,
+     "booking_rate": 0.11,
      "genre": "드라마",
      "kobis_open_dt": "2026-12-02",
      "runs": [
@@ -42806,15 +42856,15 @@
     },
     "booking": {
      "movie_cd": "20264836",
-     "rank": 29,
+     "rank": 26,
      "rate": 0.0,
-     "presale_audience": 534,
-     "presale_sales": 4671600,
+     "presale_audience": 667,
+     "presale_sales": 5783900,
      "total_audience": 32345,
      "total_sales": 296232610,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "megabox": {
      "movie_nos": [
@@ -43022,15 +43072,15 @@
     },
     "booking": {
      "movie_cd": "20257381",
-     "rank": 264,
+     "rank": 255,
      "rate": 0.0,
-     "presale_audience": 1,
-     "presale_sales": 14000,
+     "presale_audience": 2,
+     "presale_sales": 19000,
      "total_audience": 1690,
      "total_sales": 15615700,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20257381",
@@ -43283,15 +43333,15 @@
     },
     "booking": {
      "movie_cd": "20269001",
-     "rank": 162,
+     "rank": 161,
      "rate": 0.0,
      "presale_audience": 30,
-     "presale_sales": 939200,
+     "presale_sales": 935200,
      "total_audience": 110,
      "total_sales": 3328000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -43567,15 +43617,15 @@
     },
     "booking": {
      "movie_cd": "20268521",
-     "rank": 181,
+     "rank": 178,
      "rate": 0.0,
-     "presale_audience": 17,
-     "presale_sales": 142500,
+     "presale_audience": 18,
+     "presale_sales": 154500,
      "total_audience": 2057,
      "total_sales": 19645550,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -43731,7 +43781,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25355_503_1.jpg",
      "exclusive": true,
      "bookable": true,
-     "booking_rate": 0.15,
+     "booking_rate": 0.16,
      "genre": "스릴러",
      "kobis_open_dt": "2008-02-21",
      "runs": [
@@ -43821,15 +43871,15 @@
     },
     "booking": {
      "movie_cd": "20080071",
-     "rank": 27,
+     "rank": 28,
      "rate": 0.0,
-     "presale_audience": 545,
-     "presale_sales": 5841650,
+     "presale_audience": 548,
+     "presale_sales": 5882850,
      "total_audience": 97094,
      "total_sales": 749359850,
      "open_dt": "2018-08-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -44098,62 +44148,62 @@
       },
       "2614313": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614314": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614315": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614317": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614320": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614323": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614324": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614326": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614327": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614328": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614331": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       },
       "2614339": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -44482,15 +44532,15 @@
     },
     "booking": {
      "movie_cd": "20268404",
-     "rank": 43,
+     "rank": 45,
      "rate": 0.0,
-     "presale_audience": 268,
-     "presale_sales": 2295600,
+     "presale_audience": 263,
+     "presale_sales": 2246100,
      "total_audience": 1567,
      "total_sales": 14905100,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -44654,15 +44704,15 @@
     },
     "booking": {
      "movie_cd": "20268218",
-     "rank": 222,
+     "rank": 216,
      "rate": 0.0,
-     "presale_audience": 5,
-     "presale_sales": 52000,
+     "presale_audience": 6,
+     "presale_sales": 66000,
      "total_audience": 525,
      "total_sales": 5107700,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis": {
      "movie_cd": "20268218",
@@ -45008,15 +45058,15 @@
     },
     "booking": {
      "movie_cd": "20235822",
-     "rank": 65,
+     "rank": 64,
      "rate": 0.0,
-     "presale_audience": 150,
-     "presale_sales": 1812000,
+     "presale_audience": 154,
+     "presale_sales": 1856000,
      "total_audience": 1230,
      "total_sales": 11671600,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "lotte": {
      "movie_code": "25316",
@@ -47104,7 +47154,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25267_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 10.35,
+     "booking_rate": 10.34,
      "genre": "액션",
      "kobis_open_dt": "2026-12-16",
      "runs": [
@@ -47128,13 +47178,13 @@
      "movie_cd": "20262701",
      "rank": 2,
      "rate": 21.0,
-     "presale_audience": 364955,
-     "presale_sales": 5634713760,
+     "presale_audience": 366544,
+     "presale_sales": 5655047650,
      "total_audience": 1626,
      "total_sales": 30516000,
      "open_dt": "2026-12-16",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -47165,22 +47215,22 @@
      "schedule": "2026-12-16"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W51",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -47197,8 +47247,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -47247,15 +47297,15 @@
     },
     "booking": {
      "movie_cd": "19658081",
-     "rank": 116,
+     "rank": 126,
      "rate": 0.0,
-     "presale_audience": 73,
-     "presale_sales": 867300,
+     "presale_audience": 66,
+     "presale_sales": 791400,
      "total_audience": 8958,
      "total_sales": 91253100,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -47337,15 +47387,15 @@
     },
     "booking": {
      "movie_cd": "20164927",
-     "rank": 140,
+     "rank": 137,
      "rate": 0.0,
-     "presale_audience": 51,
-     "presale_sales": 605500,
+     "presale_audience": 54,
+     "presale_sales": 630500,
      "total_audience": 16106,
      "total_sales": 133085400,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -47582,15 +47632,15 @@
     },
     "booking": {
      "movie_cd": "20050314",
-     "rank": 17,
+     "rank": 18,
      "rate": 0.1,
-     "presale_audience": 1148,
-     "presale_sales": 12232900,
+     "presale_audience": 1160,
+     "presale_sales": 12360000,
      "total_audience": 6516,
      "total_sales": 65323000,
      "open_dt": "1993-05-15",
      "rerelease_dt": "2026-12-09",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -49033,7 +49083,7 @@
      "total_sales": 8292535760,
      "open_dt": "2026-08-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -49573,13 +49623,13 @@
      "movie_cd": "20267586",
      "rank": 40,
      "rate": 0.0,
-     "presale_audience": 323,
-     "presale_sales": 2885700,
+     "presale_audience": 324,
+     "presale_sales": 2911460,
      "total_audience": 21740,
      "total_sales": 176623010,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-07",
@@ -51627,15 +51677,15 @@
     },
     "booking": {
      "movie_cd": "20268791",
-     "rank": 160,
+     "rank": 155,
      "rate": 0.0,
-     "presale_audience": 31,
-     "presale_sales": 354000,
+     "presale_audience": 33,
+     "presale_sales": 381000,
      "total_audience": 4338,
      "total_sales": 46365710,
      "open_dt": "2026-11-26",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -52042,15 +52092,15 @@
     },
     "booking": {
      "movie_cd": "20268220",
-     "rank": 92,
+     "rank": 93,
      "rate": 0.0,
-     "presale_audience": 106,
-     "presale_sales": 950000,
+     "presale_audience": 105,
+     "presale_sales": 940000,
      "total_audience": 1860,
      "total_sales": 17751500,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "megabox": {
      "movie_nos": [
@@ -52258,7 +52308,7 @@
       },
       "2614374": {
        "check_date": "1797174000000",
-       "progress": "담당자확인",
+       "progress": "회의록작성",
        "media": "영화광고선전물"
       }
      }
@@ -52529,15 +52579,15 @@
     },
     "booking": {
      "movie_cd": "20136511",
-     "rank": 24,
+     "rank": 25,
      "rate": 0.0,
-     "presale_audience": 703,
-     "presale_sales": 8201900,
+     "presale_audience": 717,
+     "presale_sales": 8363900,
      "total_audience": 4454,
      "total_sales": 32742600,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -52979,15 +53029,15 @@
     },
     "booking": {
      "movie_cd": "20268524",
-     "rank": 85,
+     "rank": 84,
      "rate": 0.0,
-     "presale_audience": 118,
-     "presale_sales": 1310450,
+     "presale_audience": 119,
+     "presale_sales": 1309950,
      "total_audience": 7932,
      "total_sales": 79703520,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -53190,7 +53240,7 @@
      "total_sales": 1386000,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -53858,7 +53908,7 @@
     },
     "booking": {
      "movie_cd": "20249832",
-     "rank": 74,
+     "rank": 71,
      "rate": 0.0,
      "presale_audience": 134,
      "presale_sales": 1796000,
@@ -53866,7 +53916,7 @@
      "total_sales": 3348000,
      "open_dt": "2026-12-23",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -53892,22 +53942,22 @@
      "schedule": "2026-12-23"
     },
     "commitment": {
-     "q": 0.9034,
+     "q": 0.9023,
      "r": {
-      "3": 0.9938,
-      "week": 0.9938,
-      "month": 0.9938
+      "3": 0.9937,
+      "week": 0.9937,
+      "month": 0.9937
      },
-     "n": 90,
+     "n": 89,
      "provisional": true
     },
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "signal_state": "bookable",
     "display": {
      "tier": "likely",
      "text_date": "2026-W52",
-     "p_open": 0.9034,
+     "p_open": 0.9023,
      "basis_state": "bookable",
      "validated": true,
      "target": "any",
@@ -53923,8 +53973,8 @@
      "booking",
      "schedule"
     ],
-    "p_open": 0.9034,
-    "p_open_real": 0.903,
+    "p_open": 0.9023,
+    "p_open_real": 0.902,
     "intent": [
      "ors_ad",
      "promo"
@@ -53992,15 +54042,15 @@
     },
     "booking": {
      "movie_cd": "20269068",
-     "rank": 52,
+     "rank": 51,
      "rate": 0.0,
-     "presale_audience": 187,
-     "presale_sales": 3427600,
+     "presale_audience": 189,
+     "presale_sales": 3467600,
      "total_audience": 0,
      "total_sales": 0,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -54871,15 +54921,15 @@
     },
     "booking": {
      "movie_cd": "19890174",
-     "rank": 77,
+     "rank": 76,
      "rate": 0.0,
      "presale_audience": 128,
-     "presale_sales": 836000,
+     "presale_sales": 837000,
      "total_audience": 6046,
      "total_sales": 13521000,
      "open_dt": "1989-06-03",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -55845,15 +55895,15 @@
     },
     "booking": {
      "movie_cd": "20268363",
-     "rank": 129,
+     "rank": 127,
      "rate": 0.0,
-     "presale_audience": 63,
-     "presale_sales": 533000,
+     "presale_audience": 65,
+     "presale_sales": 546000,
      "total_audience": 3862,
      "total_sales": 32877300,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -56422,13 +56472,13 @@
      "movie_cd": "20233178",
      "rank": 31,
      "rate": 0.0,
-     "presale_audience": 472,
-     "presale_sales": 4912500,
+     "presale_audience": 464,
+     "presale_sales": 4823200,
      "total_audience": 142527,
      "total_sales": 1401178458,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "promo": {
      "first_date": "2026-11-13",
@@ -57827,7 +57877,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/24920_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.1,
+     "booking_rate": 0.08,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-11-25",
      "runs": [
@@ -58787,13 +58837,13 @@
      "movie_cd": "20264608",
      "rank": 11,
      "rate": 0.1,
-     "presale_audience": 1883,
-     "presale_sales": 18390200,
+     "presale_audience": 1840,
+     "presale_sales": 18077180,
      "total_audience": 340837,
      "total_sales": 3134581180,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis": {
      "movie_cd": "20264608",
@@ -59402,7 +59452,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25284_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.89,
+     "booking_rate": 0.9,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-12-03",
      "runs": [
@@ -59462,13 +59512,13 @@
      "movie_cd": "20268441",
      "rank": 4,
      "rate": 0.4,
-     "presale_audience": 6545,
-     "presale_sales": 59381200,
+     "presale_audience": 6347,
+     "presale_sales": 57512100,
      "total_audience": 343372,
      "total_sales": 3372583380,
      "open_dt": "2026-12-03",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-13",
@@ -60116,15 +60166,15 @@
     },
     "booking": {
      "movie_cd": "20133585",
-     "rank": 38,
+     "rank": 37,
      "rate": 0.0,
-     "presale_audience": 358,
-     "presale_sales": 4827200,
+     "presale_audience": 363,
+     "presale_sales": 4864700,
      "total_audience": 117607,
      "total_sales": 941305700,
      "open_dt": "2014-01-29",
      "rerelease_dt": "2026-12-02",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "cgv": {
      "movie_no": "77390",
@@ -65905,15 +65955,15 @@
     },
     "booking": {
      "movie_cd": "20078386",
-     "rank": 133,
+     "rank": 139,
      "rate": 0.0,
-     "presale_audience": 59,
-     "presale_sales": 636900,
+     "presale_audience": 52,
+     "presale_sales": 543400,
      "total_audience": 19913,
      "total_sales": 173917400,
      "open_dt": "2021-01-14",
      "rerelease_dt": "2026-12-09",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -66355,15 +66405,15 @@
     },
     "booking": {
      "movie_cd": "20263866",
-     "rank": 13,
+     "rank": 14,
      "rate": 0.1,
-     "presale_audience": 1539,
-     "presale_sales": 14641000,
+     "presale_audience": 1537,
+     "presale_sales": 14622500,
      "total_audience": 25089,
      "total_sales": 308364800,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -66636,15 +66686,15 @@
     },
     "booking": {
      "movie_cd": "20267390",
-     "rank": 152,
+     "rank": 150,
      "rate": 0.0,
-     "presale_audience": 36,
-     "presale_sales": 322000,
+     "presale_audience": 35,
+     "presale_sales": 314000,
      "total_audience": 9908,
      "total_sales": 93301410,
      "open_dt": "2026-12-03",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-03",
@@ -66828,7 +66878,7 @@
     },
     "booking": {
      "movie_cd": "19868242",
-     "rank": 264,
+     "rank": 265,
      "rate": 0.0,
      "presale_audience": 1,
      "presale_sales": 10000,
@@ -66836,7 +66886,7 @@
      "total_sales": 119003700,
      "open_dt": "2026-03-25",
      "rerelease_dt": "2026-12-02",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -68487,7 +68537,7 @@
      "total_sales": 13311600,
      "open_dt": "2026-10-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20249903",
@@ -69748,15 +69798,15 @@
     },
     "booking": {
      "movie_cd": "20268126",
-     "rank": 35,
+     "rank": 34,
      "rate": 0.0,
-     "presale_audience": 389,
-     "presale_sales": 4538000,
+     "presale_audience": 392,
+     "presale_sales": 4558000,
      "total_audience": 9095,
      "total_sales": 79645060,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-09",
@@ -70119,7 +70169,7 @@
      "total_sales": 32221650,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -71166,13 +71216,13 @@
      "movie_cd": "20050082",
      "rank": 33,
      "rate": 0.0,
-     "presale_audience": 422,
-     "presale_sales": 4683250,
+     "presale_audience": 404,
+     "presale_sales": 4517550,
      "total_audience": 636526,
      "total_sales": 5173279592,
      "open_dt": "2015-11-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-01",
@@ -71301,7 +71351,7 @@
      "total_sales": 1998452250,
      "open_dt": "2025-10-22",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -71728,7 +71778,7 @@
     },
     "booking": {
      "movie_cd": "20259725",
-     "rank": 222,
+     "rank": 224,
      "rate": 0.0,
      "presale_audience": 5,
      "presale_sales": 47000,
@@ -71736,7 +71786,7 @@
      "total_sales": 12599300,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20259725",
@@ -72054,7 +72104,7 @@
     },
     "booking": {
      "movie_cd": "20243927",
-     "rank": 194,
+     "rank": 191,
      "rate": 0.0,
      "presale_audience": 12,
      "presale_sales": 102000,
@@ -72062,7 +72112,7 @@
      "total_sales": 144480850,
      "open_dt": "2026-11-04",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20243927",
@@ -72656,15 +72706,15 @@
     },
     "booking": {
      "movie_cd": "20268463",
-     "rank": 151,
+     "rank": 153,
      "rate": 0.0,
-     "presale_audience": 38,
-     "presale_sales": 411600,
+     "presale_audience": 34,
+     "presale_sales": 381600,
      "total_audience": 10075,
      "total_sales": 109086800,
      "open_dt": "2026-11-19",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -73556,7 +73606,7 @@
      "total_sales": 1477600,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -74333,7 +74383,7 @@
      "total_sales": 34666100,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -74440,7 +74490,7 @@
      "total_sales": 1537300,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -74751,7 +74801,7 @@
     },
     "booking": {
      "movie_cd": "20268559",
-     "rank": 105,
+     "rank": 104,
      "rate": 0.0,
      "presale_audience": 93,
      "presale_sales": 561000,
@@ -74759,7 +74809,7 @@
      "total_sales": 1452800,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -74900,15 +74950,15 @@
     },
     "booking": {
      "movie_cd": "20060045",
-     "rank": 154,
+     "rank": 148,
      "rate": 0.0,
-     "presale_audience": 35,
-     "presale_sales": 394000,
+     "presale_audience": 38,
+     "presale_sales": 422000,
      "total_audience": 85261,
      "total_sales": 599389250,
      "open_dt": "2025-03-26",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "lotte": {
      "movie_code": "25268",
@@ -75177,13 +75227,13 @@
      "movie_cd": "20268264",
      "rank": 5,
      "rate": 0.3,
-     "presale_audience": 5766,
-     "presale_sales": 142794000,
+     "presale_audience": 5801,
+     "presale_sales": 143633000,
      "total_audience": 136615,
      "total_sales": 3628771000,
      "open_dt": "2026-11-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "ors_ad": {
      "first_date": "2026-11-09",
@@ -75590,7 +75640,7 @@
      "total_sales": 994000,
      "open_dt": "2026-12-09",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -75982,15 +76032,15 @@
     },
     "booking": {
      "movie_cd": "20257275",
-     "rank": 101,
+     "rank": 95,
      "rate": 0.0,
-     "presale_audience": 97,
-     "presale_sales": 818000,
+     "presale_audience": 102,
+     "presale_sales": 864000,
      "total_audience": 4279,
      "total_sales": 39638200,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -76686,7 +76736,7 @@
      "total_sales": 25521550,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -77665,15 +77715,15 @@
     },
     "booking": {
      "movie_cd": "20244970",
-     "rank": 21,
+     "rank": 23,
      "rate": 0.0,
-     "presale_audience": 844,
-     "presale_sales": 6663800,
+     "presale_audience": 762,
+     "presale_sales": 6096200,
      "total_audience": 220382,
      "total_sales": 2068297190,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-11",
@@ -78039,13 +78089,13 @@
      "movie_cd": "20259200",
      "rank": 73,
      "rate": 0.0,
-     "presale_audience": 135,
-     "presale_sales": 1530500,
+     "presale_audience": 132,
+     "presale_sales": 1504500,
      "total_audience": 5791,
      "total_sales": 51577900,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -79784,15 +79834,15 @@
     },
     "booking": {
      "movie_cd": "20267121",
-     "rank": 22,
+     "rank": 24,
      "rate": 0.0,
-     "presale_audience": 817,
-     "presale_sales": 7197050,
+     "presale_audience": 721,
+     "presale_sales": 6703950,
      "total_audience": 206429,
      "total_sales": 2111780060,
      "open_dt": "2026-11-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis": {
      "movie_cd": "20267121",
@@ -80013,7 +80063,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/201810/12982_503_1.jpg",
      "exclusive": true,
      "bookable": true,
-     "booking_rate": 0.01,
+     "booking_rate": 0,
      "genre": "애니메이션",
      "kobis_open_dt": "2018-11-15",
      "runs": [
@@ -80191,7 +80241,7 @@
     },
     "booking": {
      "movie_cd": "20186822",
-     "rank": 184,
+     "rank": 182,
      "rate": 0.0,
      "presale_audience": 16,
      "presale_sales": 166700,
@@ -80199,7 +80249,7 @@
      "total_sales": 525000372,
      "open_dt": "2018-11-15",
      "rerelease_dt": "2026-11-18",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -80925,7 +80975,7 @@
      "total_sales": 113924480,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -81236,7 +81286,7 @@
     },
     "booking": {
      "movie_cd": "20265420",
-     "rank": 198,
+     "rank": 197,
      "rate": 0.0,
      "presale_audience": 10,
      "presale_sales": 105000,
@@ -81244,7 +81294,7 @@
      "total_sales": 354988110,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis": {
      "movie_cd": "20265420",
@@ -81510,15 +81560,15 @@
     },
     "booking": {
      "movie_cd": "20266962",
-     "rank": 90,
+     "rank": 91,
      "rate": 0.0,
-     "presale_audience": 107,
-     "presale_sales": 1075000,
+     "presale_audience": 106,
+     "presale_sales": 1062000,
      "total_audience": 1806,
      "total_sales": 19479600,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -82303,15 +82353,15 @@
     },
     "booking": {
      "movie_cd": "20167904",
-     "rank": 40,
+     "rank": 42,
      "rate": 0.0,
-     "presale_audience": 323,
-     "presale_sales": 3447600,
+     "presale_audience": 307,
+     "presale_sales": 3285200,
      "total_audience": 3939535,
      "total_sales": 32953425008,
      "open_dt": "2017-12-08",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20167904",
@@ -83190,15 +83240,15 @@
     },
     "booking": {
      "movie_cd": "19980040",
-     "rank": 188,
+     "rank": 197,
      "rate": 0.0,
-     "presale_audience": 14,
-     "presale_sales": 154000,
+     "presale_audience": 10,
+     "presale_sales": 110000,
      "total_audience": 451,
      "total_sales": 3766300,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -83287,7 +83337,7 @@
      "total_sales": 1865000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -83368,7 +83418,7 @@
     },
     "booking": {
      "movie_cd": "19960051",
-     "rank": 202,
+     "rank": 200,
      "rate": 0.0,
      "presale_audience": 9,
      "presale_sales": 99000,
@@ -83376,7 +83426,7 @@
      "total_sales": 3772700,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -84012,15 +84062,15 @@
     },
     "booking": {
      "movie_cd": "20266765",
-     "rank": 34,
+     "rank": 32,
      "rate": 0.0,
-     "presale_audience": 416,
-     "presale_sales": 4287900,
+     "presale_audience": 425,
+     "presale_sales": 4388400,
      "total_audience": 64706,
      "total_sales": 681418010,
      "open_dt": "2026-11-04",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20266765",
@@ -84538,15 +84588,15 @@
     },
     "booking": {
      "movie_cd": "20257409",
-     "rank": 18,
+     "rank": 20,
      "rate": 0.1,
-     "presale_audience": 941,
-     "presale_sales": 5824500,
+     "presale_audience": 881,
+     "presale_sales": 5470500,
      "total_audience": 27407,
      "total_sales": 270667100,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -84807,7 +84857,7 @@
      "total_sales": 230488960,
      "open_dt": "2026-11-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -85060,7 +85110,7 @@
     },
     "booking": {
      "movie_cd": "20231793",
-     "rank": 264,
+     "rank": 265,
      "rate": 0.0,
      "presale_audience": 1,
      "presale_sales": 10000,
@@ -85068,7 +85118,7 @@
      "total_sales": 34349000,
      "open_dt": "2026-11-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -85485,15 +85535,15 @@
     },
     "booking": {
      "movie_cd": "20040606",
-     "rank": 78,
+     "rank": 71,
      "rate": 0.0,
-     "presale_audience": 125,
-     "presale_sales": 1285100,
+     "presale_audience": 134,
+     "presale_sales": 1384600,
      "total_audience": 12900,
      "total_sales": 110183070,
      "open_dt": "2004-07-09",
      "rerelease_dt": "2026-12-02",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -86237,15 +86287,15 @@
     },
     "booking": {
      "movie_cd": "20255110",
-     "rank": 28,
+     "rank": 27,
      "rate": 0.0,
-     "presale_audience": 544,
-     "presale_sales": 5060700,
+     "presale_audience": 555,
+     "presale_sales": 5158700,
      "total_audience": 34136,
      "total_sales": 335708870,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20255110",
@@ -87926,15 +87976,15 @@
     },
     "booking": {
      "movie_cd": "20266762",
-     "rank": 67,
+     "rank": 69,
      "rate": 0.0,
-     "presale_audience": 147,
-     "presale_sales": 1273300,
+     "presale_audience": 138,
+     "presale_sales": 1208000,
      "total_audience": 11955,
      "total_sales": 116073150,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -88451,13 +88501,13 @@
      "movie_cd": "20265062",
      "rank": 69,
      "rate": 0.0,
-     "presale_audience": 144,
-     "presale_sales": 1462300,
+     "presale_audience": 138,
+     "presale_sales": 1391400,
      "total_audience": 184274,
      "total_sales": 1932993230,
      "open_dt": "2026-10-08",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "ors_ad": {
      "first_date": "2026-11-02",
@@ -88683,7 +88733,7 @@
     },
     "booking": {
      "movie_cd": "20267589",
-     "rank": 175,
+     "rank": 174,
      "rate": 0.0,
      "presale_audience": 19,
      "presale_sales": 183000,
@@ -88691,7 +88741,7 @@
      "total_sales": 23151760,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -88813,7 +88863,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/24998_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.01,
+     "booking_rate": 0.02,
      "genre": "미스터리",
      "kobis_open_dt": "2026-11-04",
      "runs": [
@@ -88981,7 +89031,7 @@
     },
     "booking": {
      "movie_cd": "20259894",
-     "rank": 239,
+     "rank": 240,
      "rate": 0.0,
      "presale_audience": 3,
      "presale_sales": 23000,
@@ -88989,7 +89039,7 @@
      "total_sales": 3413567140,
      "open_dt": "2026-11-04",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -89290,15 +89340,15 @@
     },
     "booking": {
      "movie_cd": "20078992",
-     "rank": 239,
+     "rank": 255,
      "rate": 0.0,
-     "presale_audience": 3,
-     "presale_sales": 22000,
+     "presale_audience": 2,
+     "presale_sales": 14000,
      "total_audience": 7059,
      "total_sales": 68330100,
      "open_dt": "2026-10-14",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -89772,7 +89822,7 @@
     },
     "booking": {
      "movie_cd": "20266589",
-     "rank": 45,
+     "rank": 44,
      "rate": 0.0,
      "presale_audience": 265,
      "presale_sales": 1740000,
@@ -89780,7 +89830,7 @@
      "total_sales": 249171970,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -90269,13 +90319,13 @@
      "movie_cd": "20247221",
      "rank": 3,
      "rate": 0.6,
-     "presale_audience": 10568,
-     "presale_sales": 91722100,
-     "total_audience": 1308070,
-     "total_sales": 12808761190,
+     "presale_audience": 10591,
+     "presale_sales": 91925600,
+     "total_audience": 1308068,
+     "total_sales": 12808733190,
      "open_dt": "2026-11-18",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis": {
      "movie_cd": "20247221",
@@ -90309,7 +90359,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/25121_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.36,
+     "booking_rate": 0.41,
      "genre": "미스터리",
      "kobis_open_dt": "2026-11-18",
      "runs": [
@@ -90732,15 +90782,15 @@
     },
     "booking": {
      "movie_cd": "20264957",
-     "rank": 92,
+     "rank": 99,
      "rate": 0.0,
-     "presale_audience": 106,
-     "presale_sales": 978400,
+     "presale_audience": 98,
+     "presale_sales": 903700,
      "total_audience": 304595,
      "total_sales": 3002282860,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20264957",
@@ -91201,15 +91251,15 @@
     },
     "booking": {
      "movie_cd": "20181200",
-     "rank": 175,
+     "rank": 212,
      "rate": 0.0,
-     "presale_audience": 19,
-     "presale_sales": 190000,
+     "presale_audience": 7,
+     "presale_sales": 70000,
      "total_audience": 32157,
      "total_sales": 299127669,
      "open_dt": "2019-03-14",
      "rerelease_dt": "2026-10-21",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20181200",
@@ -91416,15 +91466,15 @@
     },
     "booking": {
      "movie_cd": "20267697",
-     "rank": 180,
+     "rank": 182,
      "rate": 0.0,
-     "presale_audience": 18,
-     "presale_sales": 147000,
+     "presale_audience": 16,
+     "presale_sales": 133000,
      "total_audience": 208306,
      "total_sales": 2098781450,
      "open_dt": "2026-11-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "release_history": {
      "kobis_cd": "20267697",
@@ -92093,7 +92143,7 @@
     },
     "booking": {
      "movie_cd": "20258787",
-     "rank": 239,
+     "rank": 240,
      "rate": 0.0,
      "presale_audience": 3,
      "presale_sales": 21000,
@@ -92101,7 +92151,7 @@
      "total_sales": 7158000,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -92513,7 +92563,7 @@
     },
     "booking": {
      "movie_cd": "20263271",
-     "rank": 215,
+     "rank": 216,
      "rate": 0.0,
      "presale_audience": 6,
      "presale_sales": 52000,
@@ -92521,7 +92571,7 @@
      "total_sales": 289364720,
      "open_dt": "2026-11-25",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-01",
@@ -92788,7 +92838,7 @@
      "total_sales": 30999600,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -93247,15 +93297,15 @@
     },
     "booking": {
      "movie_cd": "20268154",
-     "rank": 136,
+     "rank": 134,
      "rate": 0.0,
-     "presale_audience": 55,
-     "presale_sales": 563600,
+     "presale_audience": 56,
+     "presale_sales": 556100,
      "total_audience": 19603,
      "total_sales": 189144800,
      "open_dt": "2026-12-02",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "boxoffice": {
      "date": "2026-12-02",
@@ -93517,7 +93567,7 @@
     },
     "booking": {
      "movie_cd": "20246087",
-     "rank": 222,
+     "rank": 224,
      "rate": 0.0,
      "presale_audience": 5,
      "presale_sales": 30000,
@@ -93525,7 +93575,7 @@
      "total_sales": 12940300,
      "open_dt": "2026-10-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -94223,7 +94273,7 @@
     },
     "booking": {
      "movie_cd": "20267548",
-     "rank": 264,
+     "rank": 265,
      "rate": 0.0,
      "presale_audience": 1,
      "presale_sales": 10000,
@@ -94231,7 +94281,7 @@
      "total_sales": 63486570,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -94385,13 +94435,13 @@
      "movie_cd": "20266189",
      "rank": 62,
      "rate": 0.0,
-     "presale_audience": 162,
-     "presale_sales": 1415000,
+     "presale_audience": 164,
+     "presale_sales": 1443000,
      "total_audience": 92835,
      "total_sales": 803070030,
      "open_dt": "2026-10-21",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20266189",
@@ -94850,7 +94900,7 @@
     },
     "booking": {
      "movie_cd": "19970084",
-     "rank": 109,
+     "rank": 110,
      "rate": 0.0,
      "presale_audience": 87,
      "presale_sales": 883000,
@@ -94858,7 +94908,7 @@
      "total_sales": 278399920,
      "open_dt": "1997-02-22",
      "rerelease_dt": "2026-10-21",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "19970084",
@@ -95486,15 +95536,15 @@
     },
     "booking": {
      "movie_cd": "20264498",
-     "rank": 192,
+     "rank": 194,
      "rate": 0.0,
-     "presale_audience": 13,
-     "presale_sales": 128000,
+     "presale_audience": 11,
+     "presale_sales": 114000,
      "total_audience": 485314,
      "total_sales": 4741336320,
      "open_dt": "2026-10-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20264498",
@@ -95696,15 +95746,15 @@
     },
     "booking": {
      "movie_cd": "20264775",
-     "rank": 140,
+     "rank": 139,
      "rate": 0.0,
-     "presale_audience": 51,
-     "presale_sales": 519000,
+     "presale_audience": 52,
+     "presale_sales": 531000,
      "total_audience": 108897,
      "total_sales": 1154363070,
      "open_dt": "2026-10-03",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20264775",
@@ -96170,15 +96220,15 @@
     },
     "booking": {
      "movie_cd": "20266423",
-     "rank": 198,
+     "rank": 191,
      "rate": 0.0,
-     "presale_audience": 10,
-     "presale_sales": 115500,
+     "presale_audience": 12,
+     "presale_sales": 135500,
      "total_audience": 22936,
      "total_sales": 229570550,
      "open_dt": "2026-10-21",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20266423",
@@ -96429,7 +96479,7 @@
      "total_sales": 109793650,
      "open_dt": "2026-10-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20246365",
@@ -97304,7 +97354,7 @@
     },
     "booking": {
      "movie_cd": "20266848",
-     "rank": 239,
+     "rank": 240,
      "rate": 0.0,
      "presale_audience": 3,
      "presale_sales": 33500,
@@ -97312,7 +97362,7 @@
      "total_sales": 15007400,
      "open_dt": "2026-10-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -98466,15 +98516,15 @@
     },
     "booking": {
      "movie_cd": "20265145",
-     "rank": 186,
+     "rank": 182,
      "rate": 0.0,
-     "presale_audience": 15,
-     "presale_sales": 142000,
+     "presale_audience": 16,
+     "presale_sales": 146000,
      "total_audience": 8120,
      "total_sales": 75048200,
      "open_dt": "2026-10-21",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20265145",
@@ -98671,15 +98721,15 @@
     },
     "booking": {
      "movie_cd": "20255033",
-     "rank": 66,
+     "rank": 65,
      "rate": 0.0,
-     "presale_audience": 149,
-     "presale_sales": 905000,
+     "presale_audience": 150,
+     "presale_sales": 915000,
      "total_audience": 3497003,
      "total_sales": 34265376770,
      "open_dt": "2026-09-23",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20255033",
@@ -99066,7 +99116,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202609/24708_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.14,
+     "booking_rate": 0.13,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-09-30",
      "runs": [
@@ -99085,15 +99135,15 @@
     },
     "booking": {
      "movie_cd": "20261807",
-     "rank": 10,
+     "rank": 12,
      "rate": 0.1,
-     "presale_audience": 1896,
-     "presale_sales": 18599200,
+     "presale_audience": 1796,
+     "presale_sales": 17635000,
      "total_audience": 3289528,
      "total_sales": 33670073480,
      "open_dt": "2026-09-30",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20261807",
@@ -101091,15 +101141,15 @@
     },
     "booking": {
      "movie_cd": "20262770",
-     "rank": 86,
+     "rank": 87,
      "rate": 0.0,
-     "presale_audience": 116,
-     "presale_sales": 1463500,
+     "presale_audience": 110,
+     "presale_sales": 1372500,
      "total_audience": 9059062,
      "total_sales": 93638801470,
      "open_dt": "2026-07-29",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -101449,15 +101499,15 @@
     },
     "booking": {
      "movie_cd": "20233219",
-     "rank": 53,
+     "rank": 51,
      "rate": 0.0,
-     "presale_audience": 186,
-     "presale_sales": 2361500,
+     "presale_audience": 189,
+     "presale_sales": 2397500,
      "total_audience": 4608555,
      "total_sales": 49314622390,
      "open_dt": "2026-07-15",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -101964,7 +102014,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202607/24128_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.02,
+     "booking_rate": 0.03,
      "genre": "액션",
      "kobis_open_dt": "2026-08-05",
      "runs": [
@@ -101983,15 +102033,15 @@
     },
     "booking": {
      "movie_cd": "20250654",
-     "rank": 32,
+     "rank": 35,
      "rate": 0.0,
-     "presale_audience": 465,
-     "presale_sales": 5045100,
+     "presale_audience": 386,
+     "presale_sales": 4184500,
      "total_audience": 12381533,
      "total_sales": 141345639120,
      "open_dt": "2026-08-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20250654",
@@ -102219,15 +102269,15 @@
     },
     "booking": {
      "movie_cd": "19869056",
-     "rank": 184,
+     "rank": 185,
      "rate": 0.0,
-     "presale_audience": 16,
-     "presale_sales": 110000,
+     "presale_audience": 15,
+     "presale_sales": 102000,
      "total_audience": 46065,
      "total_sales": 203575899,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -102742,15 +102792,15 @@
     },
     "booking": {
      "movie_cd": "20256583",
-     "rank": 239,
+     "rank": 230,
      "rate": 0.0,
-     "presale_audience": 3,
-     "presale_sales": 30000,
+     "presale_audience": 4,
+     "presale_sales": 40000,
      "total_audience": 2230,
      "total_sales": 24733400,
      "open_dt": "2026-10-28",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20256583",
@@ -103585,13 +103635,13 @@
      "movie_cd": "20150862",
      "rank": 125,
      "rate": 0.0,
-     "presale_audience": 68,
-     "presale_sales": 677900,
+     "presale_audience": 67,
+     "presale_sales": 670900,
      "total_audience": 78952,
      "total_sales": 684707720,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -108628,15 +108678,15 @@
     },
     "booking": {
      "movie_cd": "19998544",
-     "rank": 122,
+     "rank": 119,
      "rate": 0.0,
-     "presale_audience": 70,
-     "presale_sales": 791000,
+     "presale_audience": 71,
+     "presale_sales": 803000,
      "total_audience": 3345,
      "total_sales": 35471500,
      "open_dt": "2026-11-11",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -109048,15 +109098,15 @@
     },
     "booking": {
      "movie_cd": "20267412",
-     "rank": 15,
+     "rank": 16,
      "rate": 0.1,
-     "presale_audience": 1225,
-     "presale_sales": 15422850,
+     "presale_audience": 1224,
+     "presale_sales": 15433350,
      "total_audience": 107137,
      "total_sales": 1211246450,
      "open_dt": "2026-11-04",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     },
     "kobis_detail": {
      "kobis_cd": "20267412",
@@ -110144,7 +110194,7 @@
     },
     "booking": {
      "movie_cd": "20176664",
-     "rank": 239,
+     "rank": 240,
      "rate": 0.0,
      "presale_audience": 3,
      "presale_sales": 17000,
@@ -110152,7 +110202,7 @@
      "total_sales": 32977500,
      "open_dt": "2026-10-14",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -118220,7 +118270,7 @@
     },
     "booking": {
      "movie_cd": "20257288",
-     "rank": 222,
+     "rank": 224,
      "rate": 0.0,
      "presale_audience": 5,
      "presale_sales": 31000,
@@ -118228,7 +118278,7 @@
      "total_sales": 3648000,
      "open_dt": "",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -122543,7 +122593,7 @@
      "total_sales": 1105092130,
      "open_dt": "2026-07-29",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -128955,15 +129005,15 @@
     },
     "booking": {
      "movie_cd": "20267697",
-     "rank": 180,
+     "rank": 182,
      "rate": 0.0,
-     "presale_audience": 18,
-     "presale_sales": 147000,
+     "presale_audience": 16,
+     "presale_sales": 133000,
      "total_audience": 208306,
      "total_sales": 2098781450,
      "open_dt": "2026-11-05",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -134269,7 +134319,7 @@
     },
     "booking": {
      "movie_cd": "20256308",
-     "rank": 81,
+     "rank": 82,
      "rate": 0.0,
      "presale_audience": 123,
      "presale_sales": 1476000,
@@ -134277,7 +134327,7 @@
      "total_sales": 9028605800,
      "open_dt": "2026-09-16",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
@@ -134532,18 +134582,6 @@
      "modified": "2026-12-01 08:51:18",
      "poster": "https://www.kobis.or.kr/common/mast/movie/2026/10/fc3f3164c3544189b1683f814b5e351f.jpg",
      "synopsis": "촉망받던 피아니스트 이훈은 미국에서 박사과정을 밟던 중 갑작스러운 뇌졸중으로 쓰러진다. 오른손의 마비로 피아니스트로서의 꿈과 평범한 일상마저 모든게 무너지는 듯 했지만 어린 시절 피아노 스승인 전영혜 선생님을 통해 왼손만을 이용한 피아노 연주가 가능하다는 사실을 알게 되고, 다시 희망을 품는다. 어머니 풍옥희의 기도와 헌신적인 도움 속에서, 이훈은 절망을 딛고 왼손만으로 다시 자신만의 연주를 시작한다."
-    },
-    "booking": {
-     "movie_cd": "20265954",
-     "rank": 264,
-     "rate": 0.0,
-     "presale_audience": 1,
-     "presale_sales": 10000,
-     "total_audience": 629,
-     "total_sales": 2476000,
-     "open_dt": "2026-11-30",
-     "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
     }
    },
    "first_seen": {
@@ -134558,8 +134596,7 @@
     "precision": "day",
     "basis": "kobis",
     "sources": {
-     "kobis": "2026-11-30",
-     "booking": "2026-11-30"
+     "kobis": "2026-11-30"
     },
     "opened_by": "kobis",
     "p_open": 1.0,
@@ -134577,8 +134614,7 @@
    "theatrical": {
     "class": "confirmed",
     "evidence": [
-     "kobis_open",
-     "booking"
+     "kobis_open"
     ],
     "p_open": 1.0,
     "p_open_real": null,
@@ -142777,7 +142813,7 @@
      "total_sales": 2514000,
      "open_dt": "2026-08-12",
      "rerelease_dt": "",
-     "as_of": "2026-12-14 13:25"
+     "as_of": "2026-12-14 14:29"
     }
    },
    "first_seen": {
