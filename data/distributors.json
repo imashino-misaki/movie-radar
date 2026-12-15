@@ -1114,19 +1114,26 @@
     "20110854"
    ],
    "counts": {
-    "active": 11,
+    "active": 12,
     "total": 13,
     "distributor": 9,
     "applicant": 7,
-    "showing": 4,
+    "showing": 5,
     "scheduled": 3,
     "rated": 2,
     "announced": 2,
-    "released": 2
+    "released": 1
    },
    "films": [
     {
      "id": "r2588118",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2589448",
      "status": "showing",
      "roles": [
       "distributor"
@@ -1203,13 +1210,6 @@
      "status": "announced",
      "roles": [
       "applicant"
-     ]
-    },
-    {
-     "id": "r2589448",
-     "status": "released",
-     "roles": [
-      "distributor"
      ]
     },
     {
@@ -1981,119 +1981,6 @@
    ]
   },
   {
-   "id": "c20100043",
-   "name": "워너브러더스 코리아(주) Warner Bros. Korea",
-   "spellings": [
-    "워너브러더스코리아(주)",
-    "워너브러더스 코리아(주)"
-   ],
-   "kobis_codes": [
-    "20100043"
-   ],
-   "counts": {
-    "active": 7,
-    "total": 12,
-    "distributor": 12,
-    "applicant": 7,
-    "showing": 7,
-    "released": 4,
-    "dormant": 1
-   },
-   "films": [
-    {
-     "id": "k20262701",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "m36897171ac42",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "mf1fa177d686e",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2589128",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2593471",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2600135",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2605626",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2588253",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2588918",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2594369",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2596273",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20156706",
-     "status": "dormant",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "c20142968",
    "name": "(주)콘텐츠판다",
    "spellings": [
@@ -2360,6 +2247,119 @@
      "status": "released",
      "roles": [
       "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20100043",
+   "name": "워너브러더스 코리아(주) Warner Bros. Korea",
+   "spellings": [
+    "워너브러더스코리아(주)",
+    "워너브러더스 코리아(주)"
+   ],
+   "kobis_codes": [
+    "20100043"
+   ],
+   "counts": {
+    "active": 6,
+    "total": 12,
+    "distributor": 12,
+    "applicant": 7,
+    "showing": 6,
+    "released": 5,
+    "dormant": 1
+   },
+   "films": [
+    {
+     "id": "k20262701",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "m36897171ac42",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2589128",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2593471",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2600135",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2605626",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "mf1fa177d686e",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2588253",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2588918",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2594369",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2596273",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20156706",
+     "status": "dormant",
+     "roles": [
       "distributor"
      ]
     }
@@ -5677,6 +5677,48 @@
     },
     {
      "id": "k20236357",
+     "status": "dormant",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20100123",
+   "name": "(주)싸이더스",
+   "spellings": [
+    "(주)싸이더스 Sidus Corporation"
+   ],
+   "kobis_codes": [
+    "20100123"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 3,
+    "distributor": 2,
+    "applicant": 1,
+    "showing": 1,
+    "released": 1,
+    "dormant": 1
+   },
+   "films": [
+    {
+     "id": "r2589448",
+     "status": "showing",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "m3738806a349e",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20158829",
      "status": "dormant",
      "roles": [
       "distributor"
@@ -9108,47 +9150,6 @@
     },
     {
      "id": "k20136938",
-     "status": "dormant",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20100123",
-   "name": "(주)싸이더스",
-   "spellings": [
-    "(주)싸이더스 Sidus Corporation"
-   ],
-   "kobis_codes": [
-    "20100123"
-   ],
-   "counts": {
-    "active": 0,
-    "total": 3,
-    "distributor": 2,
-    "applicant": 1,
-    "released": 2,
-    "dormant": 1
-   },
-   "films": [
-    {
-     "id": "m3738806a349e",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2589448",
-     "status": "released",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "k20158829",
      "status": "dormant",
      "roles": [
       "distributor"
