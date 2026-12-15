@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "fetched_at": "2026-12-15T10:24:27Z",
+ "fetched_at": "2026-12-15T11:21:40Z",
  "interval_minutes": 60,
  "jitter": 0.1,
  "source": {
@@ -8,8 +8,8 @@
   "api": "https://api.cgv.co.kr/met/dsp/scrDsp/searchScrDspCpotDtl?coCd=A420&unitCpotRelNo=1"
  },
  "lists": {
-  "chart": 87,
-  "now": 64,
+  "chart": 86,
+  "now": 62,
   "upcoming": 47,
   "icecon": 9,
   "arthouse": 41,
@@ -1600,14 +1600,13 @@
    "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001568/30001568_320.jpg",
    "booking_rate": 0.0,
    "booking_rank": 85,
-   "bookable": true,
+   "bookable": false,
    "formats": [],
    "format_codes": [
     "01"
    ],
    "lists": [
     "chart",
-    "now",
     "arthouse"
    ],
    "labels": [
@@ -1690,33 +1689,6 @@
    ],
    "labels": [
     "arthouse"
-   ],
-   "badge": ""
-  },
-  {
-   "movie_no": "30001610",
-   "title": "명탐정 코난-30호 살인 사건",
-   "status": "now",
-   "release_date": "2026-11-05",
-   "release_month": "",
-   "first_release_date": "",
-   "rerelease": false,
-   "grade": "12세이상관람가",
-   "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001610/30001610_320.jpg",
-   "booking_rate": 0.0,
-   "booking_rank": 70,
-   "bookable": true,
-   "formats": [],
-   "format_codes": [
-    "01"
-   ],
-   "lists": [
-    "chart",
-    "now",
-    "cgv_only"
-   ],
-   "labels": [
-    "cgv_only"
    ],
    "badge": ""
   },
@@ -2911,6 +2883,31 @@
    ],
    "labels": [
     "arthouse"
+   ],
+   "badge": ""
+  },
+  {
+   "movie_no": "30001610",
+   "title": "명탐정 코난-30호 살인 사건",
+   "status": "now",
+   "release_date": "2026-11-05",
+   "release_month": "",
+   "first_release_date": "",
+   "rerelease": false,
+   "grade": "12세이상관람가",
+   "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001610/30001610_320.jpg",
+   "booking_rate": 0.0,
+   "booking_rank": 70,
+   "bookable": false,
+   "formats": [],
+   "format_codes": [
+    "01"
+   ],
+   "lists": [
+    "cgv_only"
+   ],
+   "labels": [
+    "cgv_only"
    ],
    "badge": ""
   }
