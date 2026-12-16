@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "last_run_utc": "2026-12-15T23:28:17+00:00",
+ "last_run_utc": "2026-12-16T00:24:40+00:00",
  "manual_lists": {
   "active": false,
   "blocked_names": 0,
@@ -10,10 +10,10 @@
   "records_removed": 0
  },
  "counts": {
-  "films": 1006,
+  "films": 1007,
   "with_intake": 135,
   "with_rating": 439,
-  "with_kobis": 239,
+  "with_kobis": 240,
   "with_megabox": 279,
   "with_lotte": 152,
   "with_cgv": 390,
@@ -23,7 +23,7 @@
   "with_past_rating": 210,
   "rerelease_candidates": 44,
   "chain_rereleases": 91,
-  "seen_this_run": 427,
+  "seen_this_run": 428,
   "format_groups": 9,
   "format_variants": 13,
   "format_ambiguous": 0,
@@ -73,7 +73,7 @@
  "sources": {
   "ors_intake": {
    "status": "ok",
-   "seconds": 4.2,
+   "seconds": 4.1,
    "requests": 2,
    "tabs": {
     "MV_DOM": {
@@ -83,11 +83,11 @@
      "rows": 51
     }
    },
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kmrb_rating": {
    "status": "ok",
-   "seconds": 22.3,
+   "seconds": 20.1,
    "requests": 13,
    "window": "3months",
    "general_pages": 3,
@@ -96,11 +96,11 @@
    "all_pages": 9,
    "all_declared": 823,
    "all_rows": 823,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kmrb_promo": {
    "status": "ok",
-   "seconds": 12.0,
+   "seconds": 10.5,
    "requests": 8,
    "window_days": 7,
    "trailer_rows": 135,
@@ -113,11 +113,11 @@
    "promo_only": 5,
    "promo_rerelease": 6,
    "promo_old_unmatched": 0,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "ors_ad": {
    "status": "ok",
-   "seconds": 4.6,
+   "seconds": 4.5,
    "requests": 3,
    "tabs": {
     "MVTRAIL": {
@@ -144,7 +144,7 @@
    },
    "ors_ad_folded": 0,
    "ors_ad_removed": 0,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "megabox_program": {
    "status": "error",
@@ -159,35 +159,35 @@
   },
   "kobis": {
    "status": "ok",
-   "seconds": 26.4,
-   "requests": 21,
-   "calls": 21,
+   "seconds": 52.3,
+   "requests": 22,
+   "calls": 22,
    "call_cap": 300,
    "list_rows": 2052,
    "adult_genre_dropped": 1181,
    "kept": 54,
-   "info_fetched": 0,
+   "info_fetched": 1,
    "info_deferred": 0,
    "extra_codes": 0,
-   "undated_codes": 174,
+   "undated_codes": 175,
    "kobis_matched": 57,
-   "kobis_only_published": 79,
+   "kobis_only_published": 80,
    "kobis_only_withheld": 92,
    "kobis_pending_info": 0,
    "kobis_adult_removed": 0,
    "kobis_only_deferred": 0,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "megabox": {
    "status": "error",
    "reason": "FetchError: POST https://www.megabox.co.kr/on/oh/oha/Movie/selectMovieList.do: ConnectTimeout('timed out') (3 attempts)",
-   "seconds": 46.6,
+   "seconds": 46.5,
    "requests": 3,
    "last_ok_utc": "2026-12-11T04:26:20+00:00"
   },
   "lotte": {
    "status": "ok",
-   "seconds": 2.1,
+   "seconds": 2.0,
    "requests": 2,
    "rows": 58,
    "now": 35,
@@ -197,7 +197,7 @@
    "lotte_matched_kobis_cd": 49,
    "lotte_only": 0,
    "lotte_ended": 0,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "cgv": {
    "status": "ok",
@@ -207,18 +207,18 @@
    "dropped_fields": 0,
    "now": 50,
    "upcoming": 37,
-   "fetched_at": "2026-12-15T23:27:56Z",
+   "fetched_at": "2026-12-16T00:24:17Z",
    "age_minutes": 0,
    "stale_after_minutes": 132,
    "stale": false,
    "cgv_matched": 75,
    "cgv_only": 12,
    "cgv_ended": 0,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kmrb_lookup": {
    "status": "ok",
-   "seconds": 5.4,
+   "seconds": 4.7,
    "requests": 6,
    "wanted": 529,
    "searched": 5,
@@ -226,44 +226,44 @@
    "errors": 5,
    "pending": 5,
    "past_rating": 210,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kobis_web": {
    "status": "ok",
-   "seconds": 0.0,
-   "requests": 0,
-   "codes": 343,
-   "fetched": 0,
-   "new": 0,
+   "seconds": 1.3,
+   "requests": 1,
+   "codes": 344,
+   "fetched": 1,
+   "new": 1,
    "refreshed": 0,
    "errors": 0,
    "unexplained": 2,
-   "with_history": 355,
+   "with_history": 356,
    "with_rereleases": 23,
-   "with_detail": 355,
+   "with_detail": 356,
    "dormant": 35,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "posters": {
    "status": "ok",
-   "seconds": 0.0,
-   "requests": 0,
-   "with_poster": 693,
-   "fetched": 0,
+   "seconds": 2.7,
+   "requests": 2,
+   "with_poster": 695,
+   "fetched": 2,
    "errors": 0,
    "removed": 0,
-   "files": 677,
-   "bytes": 33492758,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "files": 679,
+   "bytes": 33537600,
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kobis_schedule": {
    "status": "ok",
-   "seconds": 21.3,
+   "seconds": 19.1,
    "requests": 13,
    "months": {
     "2026-12": 43,
     "2027-01": 22,
-    "2027-02": 7,
+    "2027-02": 8,
     "2027-03": 4,
     "2027-04": 0,
     "2027-05": 3,
@@ -274,9 +274,9 @@
     "2027-10": 0,
     "2027-11": 0
    },
-   "with_schedule": 79,
+   "with_schedule": 80,
    "schedule_unmatched": 2,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kobis_companies": {
    "status": "ok",
@@ -288,35 +288,35 @@
    "found": 64,
    "verified": 61,
    "trusted": 61,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kmrb_reps": {
    "status": "ok",
-   "seconds": 3.2,
+   "seconds": 2.6,
    "requests": 1,
    "applicants": 158,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kobis_booking": {
    "status": "ok",
-   "seconds": 4.0,
+   "seconds": 3.6,
    "requests": 2,
-   "rows": 274,
-   "as_of": "2026-12-16 08:30",
-   "undated": 95,
-   "with_booking": 137,
+   "rows": 272,
+   "as_of": "2026-12-16 09:26",
+   "undated": 94,
+   "with_booking": 136,
    "booking_by_title": 45,
-   "booking_unmatched": 138,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "booking_unmatched": 137,
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kobis_upcoming": {
    "status": "ok",
-   "seconds": 52.0,
-   "requests": 27,
+   "seconds": 36.5,
+   "requests": 26,
    "개봉예정": 169,
-   "개봉준비": 86,
-   "not_adult_genre": 228,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "개봉준비": 87,
+   "not_adult_genre": 229,
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   },
   "kobis_boxoffice": {
    "status": "ok",
@@ -331,10 +331,10 @@
    "with_boxoffice": 20,
    "latest_day": "2026-12-15",
    "top10_unmatched": 0,
-   "last_ok_utc": "2026-12-15T23:28:17+00:00"
+   "last_ok_utc": "2026-12-16T00:24:40+00:00"
   }
  },
- "requests": 104,
+ "requests": 107,
  "release_model": {
   "rows": 10455,
   "rows_opened": 5783,
@@ -353,14 +353,14 @@
    "chain": 330,
    "kobis": 272,
    "model": 279,
-   "schedule": 21
+   "schedule": 22
   },
   "records_by_state_tier": {
    "ad_filing/estimate": 8,
    "bookable/estimate": 16,
    "day_announced/estimate": 34,
    "filed/estimate": 73,
-   "month_announced/estimate": 23,
+   "month_announced/estimate": 24,
    "opened/confirmed": 559,
    "passed_unverified/estimate": 2,
    "promo_after_rating/estimate": 37,
@@ -414,29 +414,29 @@
   },
   "commitments": {
    "bookable": {
-    "n": 79,
-    "opened": 69,
+    "n": 78,
+    "opened": 68,
     "hits": {
-     "3": 69,
-     "week": 69,
-     "month": 69
+     "3": 68,
+     "week": 68,
+     "month": 68
     },
     "films": {
-     "n": 77,
-     "opened": 68.0,
+     "n": 76,
+     "opened": 67.0,
      "hits": {
-      "3": 68.0,
-      "week": 68.0,
-      "month": 68.0
+      "3": 67.0,
+      "week": 67.0,
+      "month": 67.0
      }
     },
     "history_n": 0,
-    "snapshot_n": 79,
-    "q": 0.8782,
+    "snapshot_n": 78,
+    "q": 0.8766,
     "r": {
-     "3": 0.9928,
-     "week": 0.9928,
-     "month": 0.9928
+     "3": 0.9926,
+     "week": 0.9926,
+     "month": 0.9926
     },
     "provisional": true
    },
@@ -527,35 +527,35 @@
     "tier_given_open": "confirmed"
    },
    "bookable": {
-    "n": 77,
+    "n": 76,
     "rate": {
-     "3": 0.883,
-     "week": 0.883,
-     "month": 0.883
+     "3": 0.882,
+     "week": 0.882,
+     "month": 0.882
     },
     "lower": {
-     "3": 0.793,
-     "week": 0.793,
-     "month": 0.793
+     "3": 0.79,
+     "week": 0.79,
+     "month": 0.79
     },
     "tier": "estimate",
     "basis": "announced vs KOBIS opening",
     "provisional": true,
     "conditional": {
-     "n": 68.0,
+     "n": 67.0,
      "rate": {
       "3": 1.0,
       "week": 1.0,
       "month": 1.0
      },
      "lower": {
-      "3": 0.947,
-      "week": 0.947,
-      "month": 0.947
+      "3": 0.946,
+      "week": 0.946,
+      "month": 0.946
      }
     },
     "tier_given_open": "confirmed",
-    "n_announcements": 79
+    "n_announcements": 78
    },
    "day_announced": {
     "n": 387,
@@ -5442,14 +5442,14 @@
      "tier": "estimate"
     },
     "bookable": {
-     "n": 79,
-     "opened": 69,
-     "n_films": 77,
-     "brier": 0.1032,
+     "n": 78,
+     "opened": 68,
+     "n_films": 76,
+     "brier": 0.1044,
      "hit_rate": {
-      "3": 0.873,
-      "week": 0.873,
-      "month": 0.873
+      "3": 0.872,
+      "week": 0.872,
+      "month": 0.872
      },
      "tier": "estimate",
      "provisional": true
@@ -9078,7 +9078,7 @@
  },
  "theatrical": {
   "counts": {
-   "confirmed": 681,
+   "confirmed": 682,
    "candidate": 207,
    "unlikely": 97,
    "token": 0,
@@ -9096,10 +9096,10 @@
   "screening_measures": 5377
  },
  "signals": {
-  "new_signals": 0,
+  "new_signals": 4,
   "changes": 0,
-  "absent": 2,
-  "records": 1080,
-  "runs": 1001
+  "absent": 1,
+  "records": 1081,
+  "runs": 1002
  }
 }
