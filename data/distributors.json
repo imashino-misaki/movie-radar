@@ -1395,7 +1395,7 @@
     "applicant": 9,
     "showing": 1,
     "scheduled": 6,
-    "intake": 1,
+    "rated": 1,
     "announced": 2,
     "dormant": 1
    },
@@ -1451,7 +1451,7 @@
     },
     {
      "id": "r2612633",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -2675,8 +2675,7 @@
     "distributor": 2,
     "applicant": 7,
     "showing": 2,
-    "rated": 1,
-    "intake": 1,
+    "rated": 2,
     "announced": 2,
     "released": 1
    },
@@ -2705,7 +2704,7 @@
     },
     {
      "id": "r2611876",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -2735,6 +2734,64 @@
    ]
   },
   {
+   "id": "n위즈온센",
+   "name": "(주)위즈온센",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 6,
+    "total": 6,
+    "distributor": 0,
+    "applicant": 6,
+    "scheduled": 1,
+    "announced": 5
+   },
+   "films": [
+    {
+     "id": "a486a67374207",
+     "status": "scheduled",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "a76b183862737",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "a8fcb011cf3b3",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "aac4e839b7ac6",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "ab6c97b1203be",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "acdd5484d69cc",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
    "id": "c20123058",
    "name": "그린나래미디어(주)",
    "spellings": [
@@ -2750,8 +2807,7 @@
     "applicant": 4,
     "showing": 2,
     "scheduled": 1,
-    "rated": 1,
-    "intake": 1,
+    "rated": 2,
     "announced": 1
    },
    "films": [
@@ -2778,15 +2834,15 @@
      ]
     },
     {
-     "id": "r2605632",
+     "id": "a7f860b7f68e0",
      "status": "rated",
      "roles": [
       "applicant"
      ]
     },
     {
-     "id": "a7f860b7f68e0",
-     "status": "intake",
+     "id": "r2605632",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -3143,57 +3199,6 @@
      "roles": [
       "applicant",
       "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "n위즈온센",
-   "name": "(주)위즈온센",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 5,
-    "total": 5,
-    "distributor": 0,
-    "applicant": 5,
-    "scheduled": 1,
-    "announced": 4
-   },
-   "films": [
-    {
-     "id": "a486a67374207",
-     "status": "scheduled",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a76b183862737",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a8fcb011cf3b3",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "aac4e839b7ac6",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "acdd5484d69cc",
-     "status": "announced",
-     "roles": [
-      "applicant"
      ]
     }
    ]
@@ -5434,41 +5439,6 @@
    ]
   },
   {
-   "id": "c20242681",
-   "name": "재단법인 명필름문화재단",
-   "spellings": [
-    "주식회사 명필름"
-   ],
-   "kobis_codes": [
-    "20242681"
-   ],
-   "counts": {
-    "active": 2,
-    "total": 2,
-    "distributor": 2,
-    "applicant": 1,
-    "showing": 1,
-    "rated": 1
-   },
-   "films": [
-    {
-     "id": "r2600734",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2611775",
-     "status": "rated",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n태양미디어그룹",
    "name": "주식회사 태양미디어그룹",
    "spellings": [],
@@ -6188,6 +6158,41 @@
      "status": "released",
      "roles": [
       "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20242681",
+   "name": "재단법인 명필름문화재단",
+   "spellings": [
+    "주식회사 명필름"
+   ],
+   "kobis_codes": [
+    "20242681"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 1,
+    "rated": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2611775",
+     "status": "rated",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2600734",
+     "status": "released",
+     "roles": [
+      "distributor"
      ]
     }
    ]
@@ -7805,28 +7810,6 @@
    ]
   },
   {
-   "id": "n오프너필름",
-   "name": "오프너필름 주식회사",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 0,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2600734",
-     "status": "showing",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n온리컴퍼니",
    "name": "온리컴퍼니",
    "spellings": [],
@@ -7958,6 +7941,28 @@
      "status": "showing",
      "roles": [
       "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n자신감코리아",
+   "name": "자신감코리아",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 1,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "rated": 1
+   },
+   "films": [
+    {
+     "id": "r2613199",
+     "status": "rated",
+     "roles": [
+      "applicant"
      ]
     }
    ]
@@ -10085,6 +10090,28 @@
      "status": "released",
      "roles": [
       "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n오프너필름",
+   "name": "오프너필름 주식회사",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2600734",
+     "status": "released",
+     "roles": [
+      "applicant"
      ]
     }
    ]
