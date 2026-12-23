@@ -1009,13 +1009,21 @@
     "total": 23,
     "distributor": 18,
     "applicant": 16,
-    "showing": 5,
-    "scheduled": 6,
+    "showing": 6,
+    "scheduled": 5,
     "rated": 2,
     "announced": 3,
     "released": 7
    },
    "films": [
+    {
+     "id": "a096f88ea23ba",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
     {
      "id": "a88395f787024",
      "status": "showing",
@@ -1051,14 +1059,6 @@
     {
      "id": "r2601417",
      "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "a096f88ea23ba",
-     "status": "scheduled",
      "roles": [
       "applicant",
       "distributor"
@@ -4001,7 +4001,7 @@
    "counts": {
     "active": 4,
     "total": 5,
-    "distributor": 3,
+    "distributor": 4,
     "applicant": 5,
     "showing": 2,
     "scheduled": 1,
@@ -4029,7 +4029,8 @@
      "id": "r2607900",
      "status": "scheduled",
      "roles": [
-      "applicant"
+      "applicant",
+      "distributor"
      ]
     },
     {
@@ -4433,64 +4434,6 @@
      "status": "released",
      "roles": [
       "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20123217",
-   "name": "(주)시네마달",
-   "spellings": [
-    "(주)시네마달 Cinema DAL"
-   ],
-   "kobis_codes": [
-    "20123217"
-   ],
-   "counts": {
-    "active": 3,
-    "total": 5,
-    "distributor": 4,
-    "applicant": 2,
-    "showing": 1,
-    "scheduled": 1,
-    "rated": 1,
-    "released": 2
-   },
-   "films": [
-    {
-     "id": "r2603852",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "k20246331",
-     "status": "scheduled",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2613452",
-     "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "k20256583",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2590201",
-     "status": "released",
-     "roles": [
       "distributor"
      ]
     }
@@ -5143,6 +5086,57 @@
      "status": "released",
      "roles": [
       "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20123217",
+   "name": "(주)시네마달",
+   "spellings": [
+    "(주)시네마달 Cinema DAL"
+   ],
+   "kobis_codes": [
+    "20123217"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 4,
+    "distributor": 4,
+    "applicant": 2,
+    "showing": 1,
+    "scheduled": 1,
+    "released": 2
+   },
+   "films": [
+    {
+     "id": "r2603852",
+     "status": "showing",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2613452",
+     "status": "scheduled",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20256583",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2590201",
+     "status": "released",
+     "roles": [
       "distributor"
      ]
     }
