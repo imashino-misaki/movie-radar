@@ -3345,7 +3345,8 @@
     "distributor": 11,
     "applicant": 13,
     "showing": 1,
-    "rated": 3,
+    "scheduled": 1,
+    "rated": 2,
     "intake": 1,
     "released": 10
    },
@@ -3359,14 +3360,14 @@
      ]
     },
     {
-     "id": "r2591375",
-     "status": "rated",
+     "id": "r2609127",
+     "status": "scheduled",
      "roles": [
       "applicant"
      ]
     },
     {
-     "id": "r2609127",
+     "id": "r2591375",
      "status": "rated",
      "roles": [
       "applicant"
@@ -6126,13 +6127,13 @@
     "total": 3,
     "distributor": 2,
     "applicant": 3,
-    "showing": 1,
+    "scheduled": 1,
     "released": 2
    },
    "films": [
     {
      "id": "r2606082",
-     "status": "showing",
+     "status": "scheduled",
      "roles": [
       "applicant"
      ]
@@ -6977,34 +6978,6 @@
      "id": "k20264716",
      "status": "scheduled",
      "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20154728",
-   "name": "(주)씨엠닉스",
-   "spellings": [
-    "주식회사 씨엠닉스",
-    "주식회사 씨엠닉스 CMNIX"
-   ],
-   "kobis_codes": [
-    "20154728"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2593680",
-     "status": "showing",
-     "roles": [
-      "applicant",
       "distributor"
      ]
     }
@@ -9803,6 +9776,34 @@
      "id": "k20163141",
      "status": "dormant",
      "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20154728",
+   "name": "(주)씨엠닉스",
+   "spellings": [
+    "주식회사 씨엠닉스",
+    "주식회사 씨엠닉스 CMNIX"
+   ],
+   "kobis_codes": [
+    "20154728"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2593680",
+     "status": "released",
+     "roles": [
+      "applicant",
       "distributor"
      ]
     }
