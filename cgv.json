@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "fetched_at": "2026-12-28T14:50:36Z",
+ "fetched_at": "2026-12-28T15:53:42Z",
  "interval_minutes": 60,
  "jitter": 0.1,
  "source": {
@@ -8,9 +8,9 @@
   "api": "https://api.cgv.co.kr/met/dsp/scrDsp/searchScrDspCpotDtl?coCd=A420&unitCpotRelNo=1"
  },
  "lists": {
-  "chart": 60,
+  "chart": 59,
   "now": 39,
-  "upcoming": 44,
+  "upcoming": 43,
   "icecon": 7,
   "arthouse": 32,
   "cgv_only": 7
@@ -255,7 +255,7 @@
   {
    "movie_no": "30001755",
    "title": "BTS WORLD TOUR ‘ARIRANG’ IN JAKARTA- LIVE VIEWING",
-   "status": "upcoming",
+   "status": "now",
    "release_date": "2026-12-29",
    "release_month": "",
    "first_release_date": "",
@@ -271,7 +271,7 @@
    ],
    "lists": [
     "chart",
-    "upcoming",
+    "now",
     "icecon"
    ],
    "labels": [
@@ -1521,33 +1521,6 @@
    "badge": ""
   },
   {
-   "movie_no": "30002007",
-   "title": "잘못된 움직임",
-   "status": "now",
-   "release_date": "2026-12-09",
-   "release_month": "",
-   "first_release_date": "",
-   "rerelease": false,
-   "grade": "15세이상관람가",
-   "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002007/30002007_320.jpg",
-   "booking_rate": 0.0,
-   "booking_rank": 52,
-   "bookable": true,
-   "formats": [],
-   "format_codes": [
-    "01"
-   ],
-   "lists": [
-    "chart",
-    "now",
-    "arthouse"
-   ],
-   "labels": [
-    "arthouse"
-   ],
-   "badge": ""
-  },
-  {
    "movie_no": "30001579",
    "title": "장님 버드나무와 잠자는 여자",
    "status": "now",
@@ -2108,6 +2081,31 @@
     "upcoming"
    ],
    "labels": [],
+   "badge": ""
+  },
+  {
+   "movie_no": "30002007",
+   "title": "잘못된 움직임",
+   "status": "now",
+   "release_date": "2026-12-09",
+   "release_month": "",
+   "first_release_date": "",
+   "rerelease": false,
+   "grade": "15세이상관람가",
+   "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002007/30002007_320.jpg",
+   "booking_rate": 0.0,
+   "booking_rank": 52,
+   "bookable": false,
+   "formats": [],
+   "format_codes": [
+    "01"
+   ],
+   "lists": [
+    "arthouse"
+   ],
+   "labels": [
+    "arthouse"
+   ],
    "badge": ""
   }
  ]
