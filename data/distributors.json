@@ -3161,10 +3161,11 @@
    "counts": {
     "active": 6,
     "total": 7,
-    "distributor": 2,
+    "distributor": 3,
     "applicant": 7,
     "showing": 2,
-    "rated": 2,
+    "scheduled": 1,
+    "rated": 1,
     "announced": 2,
     "released": 1
    },
@@ -3185,14 +3186,15 @@
      ]
     },
     {
-     "id": "r2593604",
-     "status": "rated",
+     "id": "r2611876",
+     "status": "scheduled",
      "roles": [
-      "applicant"
+      "applicant",
+      "distributor"
      ]
     },
     {
-     "id": "r2611876",
+     "id": "r2593604",
      "status": "rated",
      "roles": [
       "applicant"
@@ -5953,41 +5955,6 @@
    ]
   },
   {
-   "id": "c20242681",
-   "name": "재단법인 명필름문화재단",
-   "spellings": [
-    "주식회사 명필름"
-   ],
-   "kobis_codes": [
-    "20242681"
-   ],
-   "counts": {
-    "active": 2,
-    "total": 2,
-    "distributor": 2,
-    "applicant": 1,
-    "showing": 1,
-    "scheduled": 1
-   },
-   "films": [
-    {
-     "id": "r2600734",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2611775",
-     "status": "scheduled",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n와우",
    "name": "주식회사 와우",
    "spellings": [],
@@ -6712,6 +6679,73 @@
      "status": "released",
      "roles": [
       "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20242681",
+   "name": "재단법인 명필름문화재단",
+   "spellings": [
+    "주식회사 명필름"
+   ],
+   "kobis_codes": [
+    "20242681"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 1,
+    "scheduled": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2611775",
+     "status": "scheduled",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2600734",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20266922",
+   "name": "주식회사 더타이틀",
+   "spellings": [],
+   "kobis_codes": [
+    "20266922"
+   ],
+   "counts": {
+    "active": 1,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 0,
+    "scheduled": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2611876",
+     "status": "scheduled",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2590044",
+     "status": "released",
+     "roles": [
+      "distributor"
      ]
     }
    ]
@@ -8292,28 +8326,6 @@
     {
      "id": "r2606978",
      "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "n오프너필름",
-   "name": "오프너필름 주식회사",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 0,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2600734",
-     "status": "showing",
      "roles": [
       "applicant"
      ]
@@ -10579,6 +10591,28 @@
    ]
   },
   {
+   "id": "n오프너필름",
+   "name": "오프너필름 주식회사",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2600734",
+     "status": "released",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
    "id": "n유노우필름",
    "name": "유노우 필름",
    "spellings": [],
@@ -10692,30 +10726,6 @@
      "status": "released",
      "roles": [
       "applicant"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20266922",
-   "name": "주식회사 더타이틀",
-   "spellings": [],
-   "kobis_codes": [
-    "20266922"
-   ],
-   "counts": {
-    "active": 0,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 0,
-    "released": 1
-   },
-   "films": [
-    {
-     "id": "r2590044",
-     "status": "released",
-     "roles": [
-      "distributor"
      ]
     }
    ]
