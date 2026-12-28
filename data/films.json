@@ -2,6 +2,176 @@
  "schema": 1,
  "films": [
   {
+   "id": "p7cc6ae3c8a7f",
+   "rcv_no": "",
+   "title": "더 엑소시스트: 순...",
+   "original_title": "The Exorci...",
+   "applicant": "유니버설픽쳐스인터내셔널코리아(유)",
+   "stages": {
+    "promo": {
+     "first_date": "2026-12-24",
+     "last_date": "2026-12-24",
+     "kinds": [
+      "trailer"
+     ],
+     "dates_seen": [
+      "2026-12-24"
+     ],
+     "prior_ratings": [],
+     "rerelease": false
+    },
+    "ors_ad": {
+     "first_date": "",
+     "last_date": "",
+     "kinds": [
+      "trailer"
+     ],
+     "count": 1,
+     "dates": [],
+     "rcv_nos": [
+      "2617410"
+     ],
+     "applicants": [
+      "유니버설픽쳐스인터내셔널코리아(유)"
+     ],
+     "open": {
+      "2617410": "신청완료"
+     },
+     "filings": {
+      "2617410": {
+       "check_date": "",
+       "progress": "신청완료",
+       "media": "국외영화예고편"
+      }
+     }
+    }
+   },
+   "first_seen": {
+    "promo": "2026-12-24",
+    "ors_ad": "2026-12-28T11:42:38+09:00"
+   },
+   "tags": [],
+   "last_seen": "2026-12-28",
+   "release": {
+    "date": "2027-02-25",
+    "precision": "estimate",
+    "basis": "model",
+    "sources": {},
+    "anchor": {
+     "kind": "promo",
+     "date": "2026-12-24"
+    },
+    "elapsed_days": 4,
+    "p_open": 0.86,
+    "within": {
+     "7": 0.0,
+     "30": 0.073,
+     "90": 0.651,
+     "180": 0.841,
+     "365": 0.86
+    },
+    "q20": [
+     "2027-01-14",
+     "2027-01-21",
+     "2027-01-27",
+     "2027-02-03",
+     "2027-02-04",
+     "2027-02-10",
+     "2027-02-11",
+     "2027-02-17",
+     "2027-02-20",
+     "2027-02-24",
+     "2027-03-03",
+     "2027-03-04",
+     "2027-03-10",
+     "2027-03-17",
+     "2027-03-24",
+     "2027-03-31",
+     "2027-04-08",
+     "2027-04-21",
+     "2027-05-12",
+     "2027-06-23"
+    ],
+    "quantiles": {
+     "p10": "2027-01-27",
+     "p50": "2027-02-25",
+     "p80": "2027-04-07",
+     "p90": "2027-04-30"
+    },
+    "by": {
+     "2026-12-31": 0.0,
+     "2027-01-31": 0.136,
+     "2027-03-28": 0.651
+    },
+    "sd_days": 40.8,
+    "model": "distributor",
+    "n_distributor": 63.8,
+    "company": "applicant",
+    "established": true,
+    "quantiles_real": {
+     "p10": "2027-01-27",
+     "p50": "2027-02-25",
+     "p80": "2027-04-02",
+     "p90": "2027-04-28"
+    },
+    "q20_real": [
+     "2027-01-14",
+     "2027-01-21",
+     "2027-01-27",
+     "2027-02-03",
+     "2027-02-03",
+     "2027-02-10",
+     "2027-02-11",
+     "2027-02-17",
+     "2027-02-19",
+     "2027-02-24",
+     "2027-03-03",
+     "2027-03-04",
+     "2027-03-10",
+     "2027-03-17",
+     "2027-03-24",
+     "2027-03-31",
+     "2027-04-07",
+     "2027-04-21",
+     "2027-05-12",
+     "2027-06-23"
+    ],
+    "within_real": {
+     "7": 0.0,
+     "30": 0.073,
+     "90": 0.656,
+     "180": 0.842,
+     "365": 0.86
+    },
+    "date_real": "2027-02-25",
+    "p_open_real": 0.86,
+    "signal_state": "ad_filing",
+    "display": {
+     "tier": "estimate",
+     "text_date": "2027-01..2027-04",
+     "p_open": 0.86,
+     "basis_state": "ad_filing",
+     "validated": true,
+     "target": "any"
+    }
+   },
+   "theatrical": {
+    "class": "candidate",
+    "evidence": [],
+    "applicant_history": {
+     "ratings": 147,
+     "opened": 146,
+     "real": 146
+    },
+    "p_open": 0.86,
+    "p_open_real": 0.86,
+    "intent": [
+     "ors_ad",
+     "promo"
+    ]
+   }
+  },
+  {
    "id": "r2611876",
    "rcv_no": "2611876",
    "title": "피오르",
@@ -622,26 +792,34 @@
      "first_date": "2026-12-24",
      "last_date": "2026-12-24",
      "kinds": [
-      "poster"
+      "poster",
+      "trailer"
      ],
-     "count": 1,
+     "count": 2,
      "dates": [
       "2026-12-24"
      ],
      "rcv_nos": [
-      "2617042"
+      "2617042",
+      "2617392"
      ],
      "applicants": [
       "(주)스튜디오 오르카"
      ],
      "open": {
-      "2617042": "진행중"
+      "2617042": "진행중",
+      "2617392": "신청완료"
      },
      "filings": {
       "2617042": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
+      },
+      "2617392": {
+       "check_date": "",
+       "progress": "신청완료",
+       "media": "국외영화예고편"
       }
      }
     }
@@ -809,13 +987,13 @@
      },
      "filings": {
       "2617041": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617048": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국외영화예고편"
       }
      }
@@ -2488,20 +2666,24 @@
      "first_date": "2026-12-23",
      "last_date": "2026-12-23",
      "kinds": [
-      "poster"
+      "poster",
+      "trailer"
      ],
-     "count": 2,
+     "count": 3,
      "dates": [
       "2026-12-23"
      ],
      "rcv_nos": [
       "2616760",
-      "2616761"
+      "2616761",
+      "2617408"
      ],
      "applicants": [
       "주식회사 모비데이즈"
      ],
-     "open": {},
+     "open": {
+      "2617408": "신청완료"
+     },
      "filings": {
       "2616760": {
        "check_date": "1798038000000",
@@ -2512,6 +2694,11 @@
        "check_date": "1798038000000",
        "progress": "등급분류번호생성",
        "media": "영화광고선전물"
+      },
+      "2617408": {
+       "check_date": "",
+       "progress": "신청완료",
+       "media": "국외영화예고편"
       }
      }
     },
@@ -2637,12 +2824,12 @@
     },
     "date_real": "2027-02-20",
     "p_open_real": 0.761,
-    "signal_state": "promo_after_rating",
+    "signal_state": "ad_filing",
     "display": {
      "tier": "estimate",
      "text_date": "2027-01..2027-03",
      "p_open": 0.773,
-     "basis_state": "promo_after_rating",
+     "basis_state": "ad_filing",
      "validated": true,
      "target": "any"
     }
@@ -3178,149 +3365,6 @@
    }
   },
   {
-   "id": "p7cc6ae3c8a7f",
-   "rcv_no": "",
-   "title": "더 엑소시스트: 순...",
-   "original_title": "The Exorci...",
-   "applicant": "유니버설픽쳐스인터내셔널코리아(유)",
-   "stages": {
-    "promo": {
-     "first_date": "2026-12-24",
-     "last_date": "2026-12-24",
-     "kinds": [
-      "trailer"
-     ],
-     "dates_seen": [
-      "2026-12-24"
-     ],
-     "prior_ratings": [],
-     "rerelease": false
-    }
-   },
-   "first_seen": {
-    "promo": "2026-12-24"
-   },
-   "tags": [],
-   "last_seen": "2026-12-28",
-   "release": {
-    "date": "2027-02-25",
-    "precision": "estimate",
-    "basis": "model",
-    "sources": {},
-    "anchor": {
-     "kind": "promo",
-     "date": "2026-12-24"
-    },
-    "elapsed_days": 4,
-    "p_open": 0.86,
-    "within": {
-     "7": 0.0,
-     "30": 0.073,
-     "90": 0.651,
-     "180": 0.841,
-     "365": 0.86
-    },
-    "q20": [
-     "2027-01-14",
-     "2027-01-21",
-     "2027-01-27",
-     "2027-02-03",
-     "2027-02-04",
-     "2027-02-10",
-     "2027-02-11",
-     "2027-02-17",
-     "2027-02-20",
-     "2027-02-24",
-     "2027-03-03",
-     "2027-03-04",
-     "2027-03-10",
-     "2027-03-17",
-     "2027-03-24",
-     "2027-03-31",
-     "2027-04-08",
-     "2027-04-21",
-     "2027-05-12",
-     "2027-06-23"
-    ],
-    "quantiles": {
-     "p10": "2027-01-27",
-     "p50": "2027-02-25",
-     "p80": "2027-04-07",
-     "p90": "2027-04-30"
-    },
-    "by": {
-     "2026-12-31": 0.0,
-     "2027-01-31": 0.136,
-     "2027-03-28": 0.651
-    },
-    "sd_days": 40.8,
-    "model": "distributor",
-    "n_distributor": 63.8,
-    "company": "applicant",
-    "established": true,
-    "quantiles_real": {
-     "p10": "2027-01-27",
-     "p50": "2027-02-25",
-     "p80": "2027-04-02",
-     "p90": "2027-04-28"
-    },
-    "q20_real": [
-     "2027-01-14",
-     "2027-01-21",
-     "2027-01-27",
-     "2027-02-03",
-     "2027-02-03",
-     "2027-02-10",
-     "2027-02-11",
-     "2027-02-17",
-     "2027-02-19",
-     "2027-02-24",
-     "2027-03-03",
-     "2027-03-04",
-     "2027-03-10",
-     "2027-03-17",
-     "2027-03-24",
-     "2027-03-31",
-     "2027-04-07",
-     "2027-04-21",
-     "2027-05-12",
-     "2027-06-23"
-    ],
-    "within_real": {
-     "7": 0.0,
-     "30": 0.073,
-     "90": 0.656,
-     "180": 0.842,
-     "365": 0.86
-    },
-    "date_real": "2027-02-25",
-    "p_open_real": 0.86,
-    "signal_state": "filed",
-    "display": {
-     "tier": "estimate",
-     "text_date": "2027-01..2027-04",
-     "p_open": 0.86,
-     "basis_state": "filed",
-     "validated": true,
-     "target": "any"
-    }
-   },
-   "theatrical": {
-    "class": "candidate",
-    "evidence": [],
-    "applicant_history": {
-     "ratings": 147,
-     "opened": 146,
-     "real": 146
-    },
-    "p_open": 0.86,
-    "p_open_real": 0.86,
-    "intent": [
-     "promo"
-    ]
-   }
-  },
-  {
    "id": "k20246317",
    "rcv_no": "",
    "stages": {
@@ -3394,13 +3438,13 @@
        "media": "영화광고선전물"
       },
       "2617141": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국외영화예고편"
       },
       "2617329": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국외영화예고편"
       }
      }
@@ -3579,8 +3623,8 @@
        "media": "영화광고선전물"
       },
       "2617222": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -3756,13 +3800,13 @@
      },
      "filings": {
       "2616830": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국내영화예고편"
       },
       "2616833": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -3933,8 +3977,8 @@
        "media": "영화광고선전물"
       },
       "2617146": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -4848,13 +4892,13 @@
        "media": "영화광고선전물"
       },
       "2617104": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국외영화예고편"
       },
       "2617108": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국외영화예고편"
       }
      }
@@ -5135,13 +5179,13 @@
        "media": "국내영화예고편"
       },
       "2617018": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국내영화예고편"
       },
       "2617019": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국내영화예고편"
       }
      }
@@ -6113,7 +6157,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202701/25401_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 3.22,
+     "booking_rate": 3.24,
      "genre": "공연",
      "kobis_open_dt": "",
      "runs": [
@@ -6659,28 +6703,28 @@
        "media": "영화광고선전물"
       },
       "2616948": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616949": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616950": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616951": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616952": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -7468,7 +7512,7 @@
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002026/30002026_320.jpg",
      "booking_rate": 0.04,
-     "booking_rank": 37,
+     "booking_rank": 38,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -10388,28 +10432,28 @@
        "media": "영화광고선전물"
       },
       "2616966": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616967": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616968": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616970": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616971": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -10777,7 +10821,7 @@
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002027/30002027_320.jpg",
      "booking_rate": 0.02,
-     "booking_rank": 41,
+     "booking_rank": 40,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -13769,8 +13813,8 @@
      "rerelease": true,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/000089/89286/89286_320.jpg",
-     "booking_rate": 0.16,
-     "booking_rank": 24,
+     "booking_rate": 0.15,
+     "booking_rank": 23,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -13961,8 +14005,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002024/30002024_320.jpg",
-     "booking_rate": 0.35,
-     "booking_rank": 15,
+     "booking_rate": 0.34,
+     "booking_rank": 16,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -14270,8 +14314,8 @@
        "media": "영화광고선전물"
       },
       "2616823": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -14318,7 +14362,7 @@
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/000081/81878/81878_320.jpg",
      "booking_rate": 0.23,
-     "booking_rank": 18,
+     "booking_rank": 19,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -15804,133 +15848,133 @@
        "media": "국내영화예고편"
       },
       "2617029": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617030": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617031": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617032": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617033": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617034": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617093": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617094": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617095": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617096": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617097": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617098": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617099": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617100": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617101": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617102": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617103": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617105": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617106": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617107": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617109": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617110": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617111": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617112": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617113": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617115": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617116": {
@@ -15944,8 +15988,8 @@
        "media": "영화광고선전물"
       },
       "2617118": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -18740,7 +18784,7 @@
      "rerelease": false,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001764/30001764_320.jpg",
-     "booking_rate": 0.06,
+     "booking_rate": 0.07,
      "booking_rank": 31,
      "bookable": true,
      "formats": [],
@@ -19714,48 +19758,48 @@
        "media": "국내영화예고편"
       },
       "2616901": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616902": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616903": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616904": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616928": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616929": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616931": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616932": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616933": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -19839,7 +19883,7 @@
       "poster",
       "trailer"
      ],
-     "count": 37,
+     "count": 38,
      "dates": [
       "2026-11-09",
       "2026-11-11",
@@ -19887,14 +19931,16 @@
       "2616792",
       "2616812",
       "2616976",
-      "2616979"
+      "2616979",
+      "2617416"
      ],
      "applicants": [
       "그린나래미디어(주)"
      ],
      "open": {
       "2616976": "진행중",
-      "2616979": "진행중"
+      "2616979": "진행중",
+      "2617416": "신청완료"
      },
      "filings": {
       "2606755": {
@@ -20073,13 +20119,18 @@
        "media": "영화광고선전물"
       },
       "2616976": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2616979": {
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
+       "media": "영화광고선전물"
+      },
+      "2617416": {
        "check_date": "",
-       "progress": "등급분류예정",
+       "progress": "신청완료",
        "media": "영화광고선전물"
       }
      }
@@ -21875,8 +21926,8 @@
        "media": "영화광고선전물"
       },
       "2617148": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -24413,7 +24464,7 @@
       "poster",
       "trailer"
      ],
-     "count": 4,
+     "count": 5,
      "dates": [
       "2026-12-03",
       "2026-12-10",
@@ -24423,13 +24474,16 @@
       "2612342",
       "2613923",
       "2614013",
-      "2616406"
+      "2616406",
+      "2617405"
      ],
      "applicants": [
       "(주)대경토탈",
       "유니버설픽쳐스인터내셔널코리아(유)"
      ],
-     "open": {},
+     "open": {
+      "2617405": "신청완료"
+     },
      "filings": {
       "2612342": {
        "check_date": "1796310000000",
@@ -24449,6 +24503,11 @@
       "2616406": {
        "check_date": "1798038000000",
        "progress": "등급분류번호생성",
+       "media": "국외영화예고편"
+      },
+      "2617405": {
+       "check_date": "",
+       "progress": "신청완료",
        "media": "국외영화예고편"
       }
      }
@@ -25557,48 +25616,48 @@
        "media": "영화광고선전물"
       },
       "2617004": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617005": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617006": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617007": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617008": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617009": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617011": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617012": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617013": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -25639,7 +25698,7 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001997/30001997_320.jpg",
-     "booking_rate": 2.61,
+     "booking_rate": 2.53,
      "booking_rank": 5,
      "bookable": true,
      "formats": [],
@@ -25746,7 +25805,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202701/25369_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 10.31,
+     "booking_rate": 10.38,
      "genre": "코미디",
      "kobis_open_dt": "2027-01-13",
      "runs": [
@@ -28233,7 +28292,7 @@
      "rerelease": false,
      "grade": "청소년관람불가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002014/30002014_320.jpg",
-     "booking_rate": 0.05,
+     "booking_rate": 0.04,
      "booking_rank": 36,
      "bookable": true,
      "formats": [],
@@ -28672,7 +28731,7 @@
      "grade": "청소년관람불가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002013/30002013_320.jpg",
      "booking_rate": 0.02,
-     "booking_rank": 40,
+     "booking_rank": 41,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -28935,8 +28994,8 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002019/30002019_320.jpg",
-     "booking_rate": 0.04,
-     "booking_rank": 38,
+     "booking_rate": 0.03,
+     "booking_rank": 39,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -29931,8 +29990,8 @@
        "media": "영화광고선전물"
       },
       "2617074": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국내영화예고편"
       }
      }
@@ -30046,7 +30105,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202701/25387_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 16.18,
+     "booking_rate": 16.53,
      "genre": "드라마",
      "kobis_open_dt": "2027-01-13",
      "runs": [
@@ -30086,8 +30145,8 @@
      "rerelease": false,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030002/30002003/30002003_320.jpg",
-     "booking_rate": 1.22,
-     "booking_rank": 6,
+     "booking_rate": 1.19,
+     "booking_rank": 7,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -30227,8 +30286,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001771/30001771_320.jpg",
-     "booking_rate": 0.23,
-     "booking_rank": 19,
+     "booking_rate": 0.28,
+     "booking_rank": 18,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -31599,33 +31658,33 @@
        "media": "영화광고선전물"
       },
       "2617036": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617037": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617038": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617039": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617152": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       },
       "2617153": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -37933,7 +37992,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202701/25317_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 2.7,
+     "booking_rate": 2.72,
      "genre": "애니메이션",
      "kobis_open_dt": "2027-01-06",
      "runs": [
@@ -40950,7 +41009,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25285_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 16.66,
+     "booking_rate": 16.37,
      "genre": "액션",
      "kobis_open_dt": "2026-12-16",
      "runs": [
@@ -40991,7 +41050,7 @@
      "rerelease": false,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001943/30001943_320.jpg",
-     "booking_rate": 31.29,
+     "booking_rate": 31.76,
      "booking_rank": 2,
      "bookable": true,
      "formats": [
@@ -42263,8 +42322,8 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001847/30001847_320.jpg",
-     "booking_rate": 0.86,
-     "booking_rank": 9,
+     "booking_rate": 0.9,
+     "booking_rank": 8,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -42463,7 +42522,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25259_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.86,
+     "booking_rate": 0.81,
      "genre": "다큐멘터리",
      "kobis_open_dt": "2026-12-09",
      "runs": [
@@ -43701,7 +43760,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25279_503_1.jpg",
      "exclusive": true,
      "bookable": true,
-     "booking_rate": 0.14,
+     "booking_rate": 0.08,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-12-09",
      "runs": [
@@ -43889,8 +43948,8 @@
        "media": "국외영화예고편"
       },
       "2616921": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "국외영화예고편"
       }
      }
@@ -44215,7 +44274,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25320_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.07,
+     "booking_rate": 0.08,
      "genre": "애니메이션",
      "kobis_open_dt": "2007-12-12",
      "runs": [
@@ -45192,7 +45251,7 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001974/30001974_320.jpg",
-     "booking_rate": 0.64,
+     "booking_rate": 0.69,
      "booking_rank": 12,
      "bookable": true,
      "formats": [],
@@ -45350,8 +45409,8 @@
        "media": "영화광고선전물"
       },
       "2617119": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -46226,7 +46285,7 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001786/30001786_320.jpg",
-     "booking_rate": 5.01,
+     "booking_rate": 4.98,
      "booking_rank": 4,
      "bookable": true,
      "formats": [],
@@ -46274,7 +46333,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25199_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 3.87,
+     "booking_rate": 3.97,
      "genre": "공포(호러)",
      "kobis_open_dt": "2026-12-30",
      "runs": [
@@ -46884,8 +46943,8 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001999/30001999_320.jpg",
-     "booking_rate": 0.02,
-     "booking_rank": 45,
+     "booking_rate": 0.01,
+     "booking_rank": 46,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -48203,8 +48262,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001934/30001934_320.jpg",
-     "booking_rate": 0.69,
-     "booking_rank": 11,
+     "booking_rate": 0.82,
+     "booking_rank": 10,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -48300,7 +48359,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25257_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 1.16,
+     "booking_rate": 1.14,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-12-24",
      "runs": [
@@ -49004,7 +49063,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202204/18601_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.01,
+     "booking_rate": 0.02,
      "genre": "드라마",
      "kobis_open_dt": "2026-12-09",
      "runs": [
@@ -49947,7 +50006,7 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001993/30001993_320.jpg",
-     "booking_rate": 0.13,
+     "booking_rate": 0.14,
      "booking_rank": 26,
      "bookable": true,
      "formats": [],
@@ -50127,8 +50186,8 @@
        "media": "영화광고선전물"
       },
       "2617028": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -51319,7 +51378,7 @@
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001932/30001932_320.jpg",
      "booking_rate": 0.0,
-     "booking_rank": 53,
+     "booking_rank": 52,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -52174,7 +52233,7 @@
      "rerelease": true,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/000085/85554/85554_320.jpg",
-     "booking_rate": 0.38,
+     "booking_rate": 0.39,
      "booking_rank": 14,
      "bookable": true,
      "formats": [],
@@ -52202,7 +52261,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/201912/15323_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.54,
+     "booking_rate": 0.55,
      "genre": "멜로/로맨스",
      "kobis_open_dt": "2003-12-05",
      "runs": [
@@ -54920,7 +54979,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202701/25168_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 1.1,
+     "booking_rate": 1.15,
      "genre": "애니메이션",
      "kobis_open_dt": "2027-01-01",
      "runs": [
@@ -54994,8 +55053,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001763/30001763_320.jpg",
-     "booking_rate": 0.33,
-     "booking_rank": 16,
+     "booking_rate": 0.35,
+     "booking_rank": 15,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -55544,7 +55603,7 @@
      "rerelease": true,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/000086/86503/86503_320.jpg",
-     "booking_rate": 0.18,
+     "booking_rate": 0.19,
      "booking_rank": 21,
      "bookable": true,
      "formats": [],
@@ -56614,7 +56673,7 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001525/30001525_320.jpg",
-     "booking_rate": 8.59,
+     "booking_rate": 8.45,
      "booking_rank": 3,
      "bookable": true,
      "formats": [],
@@ -57369,7 +57428,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25295_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 7.76,
+     "booking_rate": 7.89,
      "genre": "드라마",
      "kobis_open_dt": "2026-12-30",
      "runs": [
@@ -59299,7 +59358,7 @@
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001770/30001770_320.jpg",
      "booking_rate": 0.0,
-     "booking_rank": 54,
+     "booking_rank": 55,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -59929,7 +59988,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25355_503_1.jpg",
      "exclusive": true,
      "bookable": true,
-     "booking_rate": 0.03,
+     "booking_rate": 0.04,
      "genre": "스릴러",
      "kobis_open_dt": "2008-02-21",
      "runs": [
@@ -61699,7 +61758,7 @@
      "rerelease": false,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001790/30001790_320.jpg",
-     "booking_rate": 41.99,
+     "booking_rate": 41.31,
      "booking_rank": 1,
      "bookable": true,
      "formats": [
@@ -62958,7 +63017,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25267_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 13.25,
+     "booking_rate": 13.52,
      "genre": "액션",
      "kobis_open_dt": "2026-12-16",
      "runs": [
@@ -69370,8 +69429,8 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001950/30001950_320.jpg",
-     "booking_rate": 0.16,
-     "booking_rank": 23,
+     "booking_rate": 0.15,
+     "booking_rank": 24,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -73798,8 +73857,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001452/30001452_320.jpg",
-     "booking_rate": 0.03,
-     "booking_rank": 39,
+     "booking_rate": 0.04,
+     "booking_rank": 37,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -74427,7 +74486,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25284_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 1.93,
+     "booking_rate": 1.89,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-12-03",
      "runs": [
@@ -74448,8 +74507,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001948/30001948_320.jpg",
-     "booking_rate": 1.14,
-     "booking_rank": 7,
+     "booking_rate": 1.28,
+     "booking_rank": 6,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -85742,7 +85801,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202412/22042_503_1.jpg",
      "exclusive": true,
      "bookable": true,
-     "booking_rate": 0.48,
+     "booking_rate": 0.49,
      "genre": "멜로/로맨스",
      "kobis_open_dt": "2005-11-10",
      "runs": [
@@ -90555,7 +90614,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/25102_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0,
+     "booking_rate": 0.01,
      "genre": "드라마",
      "kobis_open_dt": "2026-11-25",
      "runs": [
@@ -97149,8 +97208,8 @@
      "rerelease": false,
      "grade": "12세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001755/30001755_320.jpg",
-     "booking_rate": 0.9,
-     "booking_rank": 8,
+     "booking_rate": 0.86,
+     "booking_rank": 9,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -98923,8 +98982,8 @@
        "media": "국내영화예고편"
       },
       "2617124": {
-       "check_date": "",
-       "progress": "등급분류예정",
+       "check_date": "1798383600000",
+       "progress": "등급분류완료",
        "media": "영화광고선전물"
       }
      }
@@ -100582,7 +100641,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/25095_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.01,
+     "booking_rate": 0.02,
      "genre": "다큐멘터리",
      "kobis_open_dt": "2026-11-11",
      "runs": [
@@ -104540,7 +104599,7 @@
      "rerelease": false,
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001643/30001643_320.jpg",
-     "booking_rate": 0.44,
+     "booking_rate": 0.46,
      "booking_rank": 13,
      "bookable": true,
      "formats": [],
@@ -104643,7 +104702,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/25121_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 0.37,
+     "booking_rate": 0.38,
      "genre": "미스터리",
      "kobis_open_dt": "2026-11-18",
      "runs": [
@@ -110347,7 +110406,7 @@
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001568/30001568_320.jpg",
      "booking_rate": 0.0,
-     "booking_rank": 55,
+     "booking_rank": 54,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -111404,7 +111463,7 @@
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001579/30001579_320.jpg",
      "booking_rate": 0.0,
-     "booking_rank": 52,
+     "booking_rank": 53,
      "bookable": true,
      "formats": [],
      "labels": [
@@ -113194,7 +113253,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202609/24708_503_1.jpg",
      "exclusive": false,
      "bookable": true,
-     "booking_rate": 1.01,
+     "booking_rate": 1.03,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-09-30",
      "runs": [
@@ -113382,8 +113441,8 @@
      "rerelease": false,
      "grade": "전체관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001367/30001367_320.jpg",
-     "booking_rate": 0.71,
-     "booking_rank": 10,
+     "booking_rate": 0.79,
+     "booking_rank": 11,
      "bookable": true,
      "formats": [],
      "labels": [],
@@ -115530,7 +115589,7 @@
      "grade": "15세이상관람가",
      "poster": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001297/30001297_320.jpg",
      "booking_rate": 0.01,
-     "booking_rank": 46,
+     "booking_rank": 45,
      "bookable": true,
      "formats": [
       "SCREENX"
@@ -122744,7 +122803,7 @@
      "poster": "http://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202611/25030_503_1.jpg",
      "exclusive": true,
      "bookable": true,
-     "booking_rate": 0.65,
+     "booking_rate": 0.61,
      "genre": "애니메이션",
      "kobis_open_dt": "2026-11-04",
      "runs": [
