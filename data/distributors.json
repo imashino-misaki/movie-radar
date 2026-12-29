@@ -1213,8 +1213,7 @@
     "distributor": 5,
     "applicant": 17,
     "scheduled": 1,
-    "rated": 3,
-    "intake": 1,
+    "rated": 4,
     "announced": 8,
     "released": 6
    },
@@ -1249,7 +1248,7 @@
     },
     {
      "id": "r2614446",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -1793,8 +1792,9 @@
     "distributor": 2,
     "applicant": 9,
     "showing": 1,
-    "scheduled": 6,
+    "scheduled": 5,
     "rated": 1,
+    "intake": 1,
     "announced": 2,
     "dormant": 1
    },
@@ -1842,15 +1842,15 @@
      ]
     },
     {
-     "id": "af437efa7f924",
-     "status": "scheduled",
+     "id": "r2612633",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
     },
     {
-     "id": "r2612633",
-     "status": "rated",
+     "id": "af437efa7f924",
+     "status": "intake",
      "roles": [
       "applicant"
      ]
@@ -1888,15 +1888,15 @@
     "20173221"
    ],
    "counts": {
-    "active": 8,
-    "total": 12,
+    "active": 9,
+    "total": 13,
     "distributor": 7,
-    "applicant": 10,
+    "applicant": 11,
     "showing": 1,
     "scheduled": 2,
     "rated": 1,
     "intake": 1,
-    "announced": 3,
+    "announced": 4,
     "released": 4
    },
    "films": [
@@ -1946,6 +1946,13 @@
     },
     {
      "id": "afdb0beb69ac3",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "p7c6854e83e9a",
      "status": "announced",
      "roles": [
       "applicant"
@@ -2105,8 +2112,8 @@
     "total": 16,
     "distributor": 6,
     "applicant": 16,
-    "rated": 2,
-    "intake": 3,
+    "rated": 4,
+    "intake": 1,
     "announced": 2,
     "released": 9
    },
@@ -2127,14 +2134,14 @@
     },
     {
      "id": "r2615557",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
     },
     {
      "id": "r2615560",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -2665,8 +2672,7 @@
     "applicant": 13,
     "showing": 1,
     "scheduled": 2,
-    "rated": 2,
-    "intake": 1,
+    "rated": 3,
     "released": 9
    },
    "films": [
@@ -2708,7 +2714,7 @@
     },
     {
      "id": "r2615651",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -3885,75 +3891,6 @@
    ]
   },
   {
-   "id": "c20100631",
-   "name": "(주)영화사진진",
-   "spellings": [
-    "(주)영화사 진진 JINJIN Pictures",
-    "(주)영화사 진진"
-   ],
-   "kobis_codes": [
-    "20100631"
-   ],
-   "counts": {
-    "active": 4,
-    "total": 6,
-    "distributor": 5,
-    "applicant": 5,
-    "showing": 1,
-    "scheduled": 2,
-    "rated": 1,
-    "released": 2
-   },
-   "films": [
-    {
-     "id": "r2592799",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2607431",
-     "status": "scheduled",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2608410",
-     "status": "scheduled",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2586389",
-     "status": "rated",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "l24696",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2586027",
-     "status": "released",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "c20100036",
    "name": "(주)인디스토리",
    "spellings": [
@@ -4205,8 +4142,7 @@
     "total": 4,
     "distributor": 0,
     "applicant": 4,
-    "rated": 2,
-    "intake": 2
+    "rated": 4
    },
    "films": [
     {
@@ -4225,14 +4161,14 @@
     },
     {
      "id": "r2615340",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
     },
     {
      "id": "r2615386",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -4422,6 +4358,74 @@
     },
     {
      "id": "r2599288",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20100631",
+   "name": "(주)영화사진진",
+   "spellings": [
+    "(주)영화사 진진 JINJIN Pictures",
+    "(주)영화사 진진"
+   ],
+   "kobis_codes": [
+    "20100631"
+   ],
+   "counts": {
+    "active": 3,
+    "total": 6,
+    "distributor": 5,
+    "applicant": 5,
+    "scheduled": 2,
+    "rated": 1,
+    "released": 3
+   },
+   "films": [
+    {
+     "id": "r2607431",
+     "status": "scheduled",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2608410",
+     "status": "scheduled",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2586389",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "l24696",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2586027",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2592799",
      "status": "released",
      "roles": [
       "applicant",
@@ -4840,42 +4844,6 @@
    ]
   },
   {
-   "id": "n대경토탈",
-   "name": "(주)대경토탈",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 3,
-    "total": 3,
-    "distributor": 0,
-    "applicant": 3,
-    "announced": 3
-   },
-   "films": [
-    {
-     "id": "a5676b5b6dd14",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "a5f829cdb578a",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "aa5b3f999810d",
-     "status": "announced",
-     "roles": [
-      "applicant"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n빅웨이브시네마",
    "name": "(주)빅웨이브시네마",
    "spellings": [],
@@ -4885,8 +4853,7 @@
     "total": 3,
     "distributor": 0,
     "applicant": 3,
-    "rated": 1,
-    "intake": 1,
+    "rated": 2,
     "announced": 1
    },
    "films": [
@@ -4899,7 +4866,7 @@
     },
     {
      "id": "r2615080",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -5239,6 +5206,55 @@
     },
     {
      "id": "r2590201",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20191941",
+   "name": "워터홀컴퍼니(주) WATERHOLE COMPANY",
+   "spellings": [
+    "워터홀컴퍼니(주)"
+   ],
+   "kobis_codes": [
+    "20191941"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 4,
+    "distributor": 4,
+    "applicant": 0,
+    "showing": 1,
+    "scheduled": 1,
+    "released": 2
+   },
+   "films": [
+    {
+     "id": "r2586813",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20269493",
+     "status": "scheduled",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2589103",
+     "status": "released",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "r2596408",
      "status": "released",
      "roles": [
       "distributor"
@@ -5605,6 +5621,35 @@
     {
      "id": "r2608200",
      "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n대경토탈",
+   "name": "(주)대경토탈",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 2,
+    "total": 2,
+    "distributor": 0,
+    "applicant": 2,
+    "announced": 2
+   },
+   "films": [
+    {
+     "id": "a5676b5b6dd14",
+     "status": "announced",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "aa5b3f999810d",
+     "status": "announced",
      "roles": [
       "applicant"
      ]
@@ -6177,54 +6222,6 @@
    ]
   },
   {
-   "id": "c20191941",
-   "name": "워터홀컴퍼니(주) WATERHOLE COMPANY",
-   "spellings": [
-    "워터홀컴퍼니(주)"
-   ],
-   "kobis_codes": [
-    "20191941"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 4,
-    "distributor": 4,
-    "applicant": 0,
-    "scheduled": 1,
-    "released": 3
-   },
-   "films": [
-    {
-     "id": "k20269493",
-     "status": "scheduled",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2586813",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2589103",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    },
-    {
-     "id": "r2596408",
-     "status": "released",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "c2019821",
    "name": "유한회사 스튜디오 획",
    "spellings": [],
@@ -6730,6 +6727,36 @@
     },
     {
      "id": "r2596294",
+     "status": "released",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n메가박스중앙플러스엠",
+   "name": "메가박스중앙(주)플러스엠",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 1,
+    "total": 2,
+    "distributor": 0,
+    "applicant": 2,
+    "showing": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2586813",
+     "status": "showing",
+     "roles": [
+      "applicant"
+     ]
+    },
+    {
+     "id": "r2596408",
      "status": "released",
      "roles": [
       "applicant"
@@ -7515,12 +7542,12 @@
     "total": 1,
     "distributor": 0,
     "applicant": 1,
-    "intake": 1
+    "rated": 1
    },
    "films": [
     {
      "id": "r2583962",
-     "status": "intake",
+     "status": "rated",
      "roles": [
       "applicant"
      ]
@@ -8649,6 +8676,28 @@
    ]
   },
   {
+   "id": "n밀리언볼트",
+   "name": "주식회사 밀리언볼트",
+   "spellings": [],
+   "kobis_codes": [],
+   "counts": {
+    "active": 1,
+    "total": 1,
+    "distributor": 0,
+    "applicant": 1,
+    "rated": 1
+   },
+   "films": [
+    {
+     "id": "r2615084",
+     "status": "rated",
+     "roles": [
+      "applicant"
+     ]
+    }
+   ]
+  },
+  {
    "id": "n브레드이발소",
    "name": "주식회사 브레드이발소",
    "spellings": [],
@@ -9081,33 +9130,6 @@
    ]
   },
   {
-   "id": "c20267001",
-   "name": "지하실 jihasil",
-   "spellings": [
-    "지하실(JIHASIL)"
-   ],
-   "kobis_codes": [
-    "20267001"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 1,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2596299",
-     "status": "showing",
-     "roles": [
-      "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n커버넌트픽처스",
    "name": "커버넌트픽처스(주)",
    "spellings": [],
@@ -9168,30 +9190,6 @@
    "films": [
     {
      "id": "p001372078594",
-     "status": "showing",
-     "roles": [
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20254384",
-   "name": "코프키노",
-   "spellings": [],
-   "kobis_codes": [
-    "20254384"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 0,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "r2596299",
      "status": "showing",
      "roles": [
       "distributor"
@@ -9731,35 +9729,6 @@
      "status": "dormant",
      "roles": [
       "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "n메가박스중앙플러스엠",
-   "name": "메가박스중앙(주)플러스엠",
-   "spellings": [],
-   "kobis_codes": [],
-   "counts": {
-    "active": 0,
-    "total": 2,
-    "distributor": 0,
-    "applicant": 2,
-    "released": 2
-   },
-   "films": [
-    {
-     "id": "r2586813",
-     "status": "released",
-     "roles": [
-      "applicant"
-     ]
-    },
-    {
-     "id": "r2596408",
-     "status": "released",
-     "roles": [
-      "applicant"
      ]
     }
    ]
@@ -10965,6 +10934,57 @@
      "status": "released",
      "roles": [
       "applicant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20267001",
+   "name": "지하실 jihasil",
+   "spellings": [
+    "지하실(JIHASIL)"
+   ],
+   "kobis_codes": [
+    "20267001"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 1,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2596299",
+     "status": "released",
+     "roles": [
+      "applicant",
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20254384",
+   "name": "코프키노",
+   "spellings": [],
+   "kobis_codes": [
+    "20254384"
+   ],
+   "counts": {
+    "active": 0,
+    "total": 1,
+    "distributor": 1,
+    "applicant": 0,
+    "released": 1
+   },
+   "films": [
+    {
+     "id": "r2596299",
+     "status": "released",
+     "roles": [
+      "distributor"
      ]
     }
    ]
