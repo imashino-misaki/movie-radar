@@ -2595,7 +2595,7 @@
    "counts": {
     "active": 7,
     "total": 7,
-    "distributor": 1,
+    "distributor": 2,
     "applicant": 7,
     "showing": 2,
     "announced": 5
@@ -2605,7 +2605,8 @@
      "id": "aadff13d839da",
      "status": "showing",
      "roles": [
-      "applicant"
+      "applicant",
+      "distributor"
      ]
     },
     {
@@ -4743,18 +4744,19 @@
    "counts": {
     "active": 3,
     "total": 4,
-    "distributor": 3,
+    "distributor": 4,
     "applicant": 2,
-    "scheduled": 1,
+    "showing": 1,
     "announced": 2,
     "released": 1
    },
    "films": [
     {
      "id": "af0f0fc0249f9",
-     "status": "scheduled",
+     "status": "showing",
      "roles": [
-      "applicant"
+      "applicant",
+      "distributor"
      ]
     },
     {
@@ -5732,6 +5734,39 @@
     {
      "id": "k20252763",
      "status": "announced",
+     "roles": [
+      "distributor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20100827",
+   "name": "(주)에스와이코마드 SYcomad",
+   "spellings": [
+    "(주)에스와이코마드"
+   ],
+   "kobis_codes": [
+    "20100827"
+   ],
+   "counts": {
+    "active": 2,
+    "total": 2,
+    "distributor": 2,
+    "applicant": 0,
+    "showing": 2
+   },
+   "films": [
+    {
+     "id": "af0f0fc0249f9",
+     "status": "showing",
+     "roles": [
+      "distributor"
+     ]
+    },
+    {
+     "id": "k20246317",
+     "status": "showing",
      "roles": [
       "distributor"
      ]
@@ -7412,32 +7447,6 @@
      "status": "showing",
      "roles": [
       "applicant",
-      "distributor"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c20100827",
-   "name": "(주)에스와이코마드",
-   "spellings": [
-    "(주)에스와이코마드 SYcomad"
-   ],
-   "kobis_codes": [
-    "20100827"
-   ],
-   "counts": {
-    "active": 1,
-    "total": 1,
-    "distributor": 1,
-    "applicant": 0,
-    "showing": 1
-   },
-   "films": [
-    {
-     "id": "k20246317",
-     "status": "showing",
-     "roles": [
       "distributor"
      ]
     }
